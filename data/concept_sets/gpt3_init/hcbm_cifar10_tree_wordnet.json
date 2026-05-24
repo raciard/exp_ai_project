@@ -1,0 +1,468 @@
+{
+  "airplane": {
+    "L0": [
+      "has wings for aerodynamic lift",
+      "has a fuselage body",
+      "has engines or propellers",
+      "has landing gear"
+    ],
+    "L1": [
+      {
+        "text": "wing sweep angle and aspect ratio",
+        "parent": "has wings for aerodynamic lift"
+      },
+      {
+        "text": "fuselage cross-section and length",
+        "parent": "has a fuselage body"
+      },
+      {
+        "text": "engine nacelle placement",
+        "parent": "has engines or propellers"
+      },
+      {
+        "text": "nose shape and cockpit glazing",
+        "parent": "has a fuselage body"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctive an aircraft that has a fixed wing and is powered by propellers or jets",
+        "parent": "wing sweep angle and aspect ratio"
+      },
+      {
+        "text": "characteristic colouration and markings of airplane",
+        "parent": "wing sweep angle and aspect ratio"
+      },
+      {
+        "text": "distinctive body size and overall silhouette of airplane",
+        "parent": "nose shape and cockpit glazing"
+      },
+      {
+        "text": "variant showing an airplane with wings that give it the appearance of an isosceles triangle",
+        "parent": "wing sweep angle and aspect ratio"
+      },
+      {
+        "text": "variant showing a military aircraft that drops bombs during flight",
+        "parent": "wing sweep angle and aspect ratio"
+      }
+    ]
+  },
+  "automobile": {
+    "L0": [
+      "has four wheels",
+      "has a rigid enclosed metal body",
+      "has windows all around",
+      "has headlights and tail-lights"
+    ],
+    "L1": [
+      {
+        "text": "body style and roofline profile",
+        "parent": "has a rigid enclosed metal body"
+      },
+      {
+        "text": "front grille design and fascia shape",
+        "parent": "has headlights and tail-lights"
+      },
+      {
+        "text": "wheel arch design and rim style",
+        "parent": "has four wheels"
+      },
+      {
+        "text": "window greenhouse proportions",
+        "parent": "has windows all around"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctive a motor vehicle with four wheels",
+        "parent": "body style and roofline profile"
+      },
+      {
+        "text": "distinctive usually propelled by an internal combustion engine",
+        "parent": "body style and roofline profile"
+      },
+      {
+        "text": "characteristic colouration and markings of automobile",
+        "parent": "body style and roofline profile"
+      },
+      {
+        "text": "distinctive body size and overall silhouette of automobile",
+        "parent": "body style and roofline profile"
+      },
+      {
+        "text": "variant showing a small low car with a high-powered engine",
+        "parent": "body style and roofline profile"
+      }
+    ]
+  },
+  "bird": {
+    "L0": [
+      "has feathers covering the body",
+      "has a beak or bill",
+      "has two wings",
+      "has two legs"
+    ],
+    "L1": [
+      {
+        "text": "plumage colouration and patterning on body",
+        "parent": "has feathers covering the body"
+      },
+      {
+        "text": "wing shape and proportion relative to body size",
+        "parent": "has two wings"
+      },
+      {
+        "text": "bill shape adapted to feeding method",
+        "parent": "has a beak or bill"
+      },
+      {
+        "text": "leg and foot structure suited to habitat",
+        "parent": "has two legs"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctive warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings",
+        "parent": "plumage colouration and patterning on body"
+      },
+      {
+        "text": "characteristic colouration and markings of bird",
+        "parent": "plumage colouration and patterning on body"
+      },
+      {
+        "text": "distinctive body size and overall silhouette of bird",
+        "parent": "wing shape and proportion relative to body size"
+      },
+      {
+        "text": "variant showing any of numerous carnivorous birds that hunt and kill other animals",
+        "parent": "plumage colouration and patterning on body"
+      }
+    ]
+  },
+  "cat": {
+    "L0": [
+      "has short dense fur",
+      "has four legs with retractable claws",
+      "has pointed triangular ears",
+      "has a long tail"
+    ],
+    "L1": [
+      {
+        "text": "coat pattern and primary colour",
+        "parent": "has short dense fur"
+      },
+      {
+        "text": "facial structure and eye colour",
+        "parent": "has pointed triangular ears"
+      },
+      {
+        "text": "body musculature and proportions",
+        "parent": "has four legs with retractable claws"
+      },
+      {
+        "text": "tail length and texture",
+        "parent": "has a long tail"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctive feline mammal usually having thick soft fur and no ability to roar: domestic cats",
+        "parent": "coat pattern and primary colour"
+      },
+      {
+        "text": "characteristic colouration and markings of cat",
+        "parent": "coat pattern and primary colour"
+      },
+      {
+        "text": "distinctive body size and overall silhouette of cat",
+        "parent": "body musculature and proportions"
+      },
+      {
+        "text": "variant showing any domesticated member of the genus felis",
+        "parent": "coat pattern and primary colour"
+      }
+    ]
+  },
+  "deer": {
+    "L0": [
+      "has fur or hair covering the body",
+      "has four limbs",
+      "has a head with eyes, ears and nose",
+      "has a tail"
+    ],
+    "L1": [
+      {
+        "text": "fur texture and colouration pattern",
+        "parent": "has fur or hair covering the body"
+      },
+      {
+        "text": "body size and overall proportions",
+        "parent": "has four limbs"
+      },
+      {
+        "text": "head and facial feature arrangement",
+        "parent": "has a head with eyes, ears and nose"
+      },
+      {
+        "text": "tail length and shape",
+        "parent": "has a tail"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctive distinguished from bovidae by the male's having solid deciduous antlers",
+        "parent": "fur texture and colouration pattern"
+      },
+      {
+        "text": "characteristic colouration and markings of deer",
+        "parent": "fur texture and colouration pattern"
+      },
+      {
+        "text": "distinctive body size and overall silhouette of deer",
+        "parent": "body size and overall proportions"
+      },
+      {
+        "text": "variant showing small asian deer with small antlers and a cry like a bark",
+        "parent": "fur texture and colouration pattern"
+      },
+      {
+        "text": "variant showing small eurasian deer",
+        "parent": "fur texture and colouration pattern"
+      }
+    ]
+  },
+  "dog": {
+    "L0": [
+      "has fur covering the body",
+      "has four legs",
+      "has a muzzle with nose",
+      "has floppy or erect ears"
+    ],
+    "L1": [
+      {
+        "text": "coat texture, length and colour pattern",
+        "parent": "has fur covering the body"
+      },
+      {
+        "text": "ear shape and natural position",
+        "parent": "has floppy or erect ears"
+      },
+      {
+        "text": "muzzle length and shape",
+        "parent": "has a muzzle with nose"
+      },
+      {
+        "text": "body size and leg proportions",
+        "parent": "has four legs"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctive occurs in many breeds",
+        "parent": "coat texture, length and colour pattern"
+      },
+      {
+        "text": "characteristic colouration and markings of dog",
+        "parent": "coat texture, length and colour pattern"
+      },
+      {
+        "text": "distinctive body size and overall silhouette of dog",
+        "parent": "body size and leg proportions"
+      },
+      {
+        "text": "variant showing a dog used in hunting game",
+        "parent": "coat texture, length and colour pattern"
+      }
+    ]
+  },
+  "frog": {
+    "L0": [
+      "has a distinct recognizable shape",
+      "has a characteristic surface texture",
+      "has a distinctive colour pattern"
+    ],
+    "L1": [
+      {
+        "text": "shape outline and silhouette",
+        "parent": "has a distinct recognizable shape"
+      },
+      {
+        "text": "surface texture details",
+        "parent": "has a characteristic surface texture"
+      },
+      {
+        "text": "colour distribution and pattern",
+        "parent": "has a distinctive colour pattern"
+      },
+      {
+        "text": "typical cold-blooded vertebrate typically living on land but breeding in water appearance",
+        "parent": "has a distinct recognizable shape"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctive any of various tailless stout-bodied amphibians with long hind limbs for leaping",
+        "parent": "shape outline and silhouette"
+      },
+      {
+        "text": "distinctive semiaquatic and terrestrial species",
+        "parent": "shape outline and silhouette"
+      },
+      {
+        "text": "characteristic colouration and markings of frog",
+        "parent": "colour distribution and pattern"
+      },
+      {
+        "text": "distinctive body size and overall silhouette of frog",
+        "parent": "shape outline and silhouette"
+      },
+      {
+        "text": "variant showing small toad of southeastern united states",
+        "parent": "shape outline and silhouette"
+      }
+    ]
+  },
+  "horse": {
+    "L0": [
+      "has fur or hair covering the body",
+      "has four limbs",
+      "has a head with eyes, ears and nose",
+      "has a tail"
+    ],
+    "L1": [
+      {
+        "text": "fur texture and colouration pattern",
+        "parent": "has fur or hair covering the body"
+      },
+      {
+        "text": "body size and overall proportions",
+        "parent": "has four limbs"
+      },
+      {
+        "text": "head and facial feature arrangement",
+        "parent": "has a head with eyes, ears and nose"
+      },
+      {
+        "text": "tail length and shape",
+        "parent": "has a tail"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctive solid-hoofed herbivorous quadruped domesticated since prehistoric times",
+        "parent": "fur texture and colouration pattern"
+      },
+      {
+        "text": "characteristic colouration and markings of horse",
+        "parent": "fur texture and colouration pattern"
+      },
+      {
+        "text": "distinctive body size and overall silhouette of horse",
+        "parent": "body size and overall proportions"
+      },
+      {
+        "text": "variant showing a horse bred for racing",
+        "parent": "fur texture and colouration pattern"
+      },
+      {
+        "text": "variant showing a word for horse used by children or in adult slang",
+        "parent": "fur texture and colouration pattern"
+      }
+    ]
+  },
+  "ship": {
+    "L0": [
+      "has a hull designed to float",
+      "has a bow and stern",
+      "has a deck surface"
+    ],
+    "L1": [
+      {
+        "text": "hull shape and freeboard height",
+        "parent": "has a hull designed to float"
+      },
+      {
+        "text": "deck layout and superstructure",
+        "parent": "has a deck surface"
+      },
+      {
+        "text": "bow shape and entry angle",
+        "parent": "has a bow and stern"
+      },
+      {
+        "text": "typical a craft designed for water transportation appearance",
+        "parent": "has a hull designed to float"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctive a vessel that carries passengers or freight",
+        "parent": "typical a craft designed for water transportation appearance"
+      },
+      {
+        "text": "characteristic colouration and markings of ship",
+        "parent": "hull shape and freeboard height"
+      },
+      {
+        "text": "distinctive body size and overall silhouette of ship",
+        "parent": "hull shape and freeboard height"
+      },
+      {
+        "text": "variant showing a ship abandoned on the high seas",
+        "parent": "typical a craft designed for water transportation appearance"
+      },
+      {
+        "text": "variant showing a ship that has been destroyed at sea",
+        "parent": "typical a craft designed for water transportation appearance"
+      }
+    ]
+  },
+  "truck": {
+    "L0": [
+      "has large wheels and raised chassis",
+      "has a cab compartment",
+      "has a cargo area or bed",
+      "has headlights and tail-lights"
+    ],
+    "L1": [
+      {
+        "text": "cab height and windshield rake angle",
+        "parent": "has a cab compartment"
+      },
+      {
+        "text": "cargo area shape and length",
+        "parent": "has a cargo area or bed"
+      },
+      {
+        "text": "wheel configuration and tyre size",
+        "parent": "has large wheels and raised chassis"
+      },
+      {
+        "text": "front grille and headlight arrangement",
+        "parent": "has headlights and tail-lights"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctive an automotive vehicle suitable for hauling",
+        "parent": "cab height and windshield rake angle"
+      },
+      {
+        "text": "characteristic colouration and markings of truck",
+        "parent": "cab height and windshield rake angle"
+      },
+      {
+        "text": "distinctive body size and overall silhouette of truck",
+        "parent": "cargo area shape and length"
+      },
+      {
+        "text": "variant showing truck whose contents can be emptied without handling",
+        "parent": "cab height and windshield rake angle"
+      },
+      {
+        "text": "variant showing a large truck designed to carry heavy loads",
+        "parent": "cab height and windshield rake angle"
+      }
+    ]
+  }
+}

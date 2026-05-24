@@ -1,0 +1,11 @@
+amphibious body
+avian body
+feline body
+front cabin section
+fuselage
+hull
+lifting_surfaces
+passenger vehicle
+quadrupedal body
+rear cargo bed section
+superstructure

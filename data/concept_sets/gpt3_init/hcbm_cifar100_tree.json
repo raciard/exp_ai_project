@@ -1,0 +1,4165 @@
+{
+  "apple": {
+    "L0": [
+      "main fruit body",
+      "apical depression zone",
+      "stem attachment point"
+    ],
+    "L1": [
+      {
+        "text": "globular rounded volume",
+        "parent": "main fruit body"
+      },
+      {
+        "text": "conical indentation at the top",
+        "parent": "apical depression zone"
+      },
+      {
+        "text": "small central protrusion",
+        "parent": "stem attachment point"
+      }
+    ],
+    "L2": [
+      {
+        "text": "smooth continuous curved surface",
+        "parent": "globular rounded volume"
+      },
+      {
+        "text": "asymmetrical color gradients or patches",
+        "parent": "globular rounded volume"
+      },
+      {
+        "text": "deep shadowed circular basin",
+        "parent": "conical indentation at the top"
+      },
+      {
+        "text": "dark thin linear stalk projection",
+        "parent": "small central protrusion"
+      }
+    ]
+  },
+  "aquarium fish": {
+    "L0": [
+      "main body volume",
+      "lateral fin zones",
+      "posterior tail section"
+    ],
+    "L1": [
+      {
+        "text": "streamlined oval or disc-shaped torso",
+        "parent": "main body volume"
+      },
+      {
+        "text": "extended fan-like lateral projections",
+        "parent": "lateral fin zones"
+      },
+      {
+        "text": "triangular or crescent-shaped trailing edge",
+        "parent": "posterior tail section"
+      }
+    ],
+    "L2": [
+      {
+        "text": "high-contrast vertical color stripes",
+        "parent": "streamlined oval or disc-shaped torso"
+      },
+      {
+        "text": "iridescent or metallic shimmering surface patches",
+        "parent": "streamlined oval or disc-shaped torso"
+      },
+      {
+        "text": "translucent membrane structure with visible rays",
+        "parent": "extended fan-like lateral projections"
+      },
+      {
+        "text": "elongated flowing ribbon-like extensions",
+        "parent": "extended fan-like lateral projections"
+      },
+      {
+        "text": "symmetrical bifurcated silhouette",
+        "parent": "triangular or crescent-shaped trailing edge"
+      },
+      {
+        "text": "bold dark margin or border along the edge",
+        "parent": "triangular or crescent-shaped trailing edge"
+      }
+    ]
+  },
+  "baby": {
+    "L0": [
+      "cranial volume",
+      "torso and limb mass",
+      "extremity zones"
+    ],
+    "L1": [
+      {
+        "text": "large rounded spherical upper mass",
+        "parent": "cranial volume"
+      },
+      {
+        "text": "soft cylindrical central volume",
+        "parent": "torso and limb mass"
+      },
+      {
+        "text": "shortened rounded appendages",
+        "parent": "extremity zones"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large forehead area relative to lower facial features",
+        "parent": "large rounded spherical upper mass"
+      },
+      {
+        "text": "prominent rounded cheek contours",
+        "parent": "large rounded spherical upper mass"
+      },
+      {
+        "text": "soft skin-tone surface without angular muscle definition",
+        "parent": "soft cylindrical central volume"
+      },
+      {
+        "text": "dimpled skin folds at joints",
+        "parent": "soft cylindrical central volume"
+      },
+      {
+        "text": "stubby rounded hand and foot shapes",
+        "parent": "shortened rounded appendages"
+      }
+    ]
+  },
+  "bear": {
+    "L0": [
+      "massive torso volume",
+      "heavy limb base",
+      "broad cranial mass"
+    ],
+    "L1": [
+      {
+        "text": "humped dorsal silhouette",
+        "parent": "massive torso volume"
+      },
+      {
+        "text": "thick columnar leg shape",
+        "parent": "heavy limb base"
+      },
+      {
+        "text": "low-profile rounded head shape",
+        "parent": "broad cranial mass"
+      }
+    ],
+    "L2": [
+      {
+        "text": "pronounced shoulder mound rising above the back line",
+        "parent": "humped dorsal silhouette"
+      },
+      {
+        "text": "dense uniform fur texture covering the entire torso",
+        "parent": "humped dorsal silhouette"
+      },
+      {
+        "text": "wide flat foot pad area at the base",
+        "parent": "thick columnar leg shape"
+      },
+      {
+        "text": "short rounded ear shapes protruding from the sides",
+        "parent": "low-profile rounded head shape"
+      },
+      {
+        "text": "short blunt muzzle projection",
+        "parent": "low-profile rounded head shape"
+      }
+    ]
+  },
+  "beaver": {
+    "L0": [
+      "bulky head and torso volume",
+      "posterior tail section",
+      "lower limb and base zone"
+    ],
+    "L1": [
+      {
+        "text": "rounded pear-shaped upper body silhouette",
+        "parent": "bulky head and torso volume"
+      },
+      {
+        "text": "broad flat horizontal paddle shape",
+        "parent": "posterior tail section"
+      },
+      {
+        "text": "low-slung thick-set base",
+        "parent": "lower limb and base zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "dense dark brown uniform fur texture",
+        "parent": "rounded pear-shaped upper body silhouette"
+      },
+      {
+        "text": "blunt rounded snout profile",
+        "parent": "rounded pear-shaped upper body silhouette"
+      },
+      {
+        "text": "distinctly wide scale-patterned surface",
+        "parent": "broad flat horizontal paddle shape"
+      },
+      {
+        "text": "smooth hairless dark grey skin patch",
+        "parent": "broad flat horizontal paddle shape"
+      },
+      {
+        "text": "short thick limbs tucked close to body mass",
+        "parent": "low-slung thick-set base"
+      }
+    ]
+  },
+  "bed": {
+    "L0": [
+      "elevated horizontal surface zone",
+      "head-end vertical volume",
+      "base support structure"
+    ],
+    "L1": [
+      {
+        "text": "large rectangular planar volume",
+        "parent": "elevated horizontal surface zone"
+      },
+      {
+        "text": "upright rectangular panel silhouette",
+        "parent": "head-end vertical volume"
+      },
+      {
+        "text": "open vertical clearance space",
+        "parent": "base support structure"
+      }
+    ],
+    "L2": [
+      {
+        "text": "soft undulating fabric surface texture",
+        "parent": "large rectangular planar volume"
+      },
+      {
+        "text": "bulky layered rectangular soft-goods stack",
+        "parent": "large rectangular planar volume"
+      },
+      {
+        "text": "prominent vertical rectangular back-board",
+        "parent": "upright rectangular panel silhouette"
+      },
+      {
+        "text": "visible gap between floor and main surface",
+        "parent": "open vertical clearance space"
+      }
+    ]
+  },
+  "bee": {
+    "L0": [
+      "head and thorax block",
+      "segmented abdomen volume",
+      "lateral wing surface"
+    ],
+    "L1": [
+      {
+        "text": "rounded compact central mass",
+        "parent": "head and thorax block"
+      },
+      {
+        "text": "tapered elongated oval shape",
+        "parent": "segmented abdomen volume"
+      },
+      {
+        "text": "broad translucent flat planes",
+        "parent": "lateral wing surface"
+      }
+    ],
+    "L2": [
+      {
+        "text": "dense fuzzy light-colored hair patches",
+        "parent": "rounded compact central mass"
+      },
+      {
+        "text": "alternating high-contrast horizontal dark and light bands",
+        "parent": "tapered elongated oval shape"
+      },
+      {
+        "text": "distinctly pointed posterior tip",
+        "parent": "tapered elongated oval shape"
+      },
+      {
+        "text": "clear membrane texture with visible vein outlines",
+        "parent": "broad translucent flat planes"
+      }
+    ]
+  },
+  "beetle": {
+    "L0": [
+      "anterior head region",
+      "central thoracic volume",
+      "posterior wing cover section"
+    ],
+    "L1": [
+      {
+        "text": "compact rounded head silhouette",
+        "parent": "anterior head region"
+      },
+      {
+        "text": "broad oval mid-body mass",
+        "parent": "central thoracic volume"
+      },
+      {
+        "text": "symmetrical dual-lobed shell surface",
+        "parent": "posterior wing cover section"
+      }
+    ],
+    "L2": [
+      {
+        "text": "prominent lateral eye patches",
+        "parent": "compact rounded head silhouette"
+      },
+      {
+        "text": "distinctive central longitudinal seam",
+        "parent": "symmetrical dual-lobed shell surface"
+      },
+      {
+        "text": "high-contrast solid color blocking on wing covers",
+        "parent": "symmetrical dual-lobed shell surface"
+      },
+      {
+        "text": "smooth convex dome-like curvature",
+        "parent": "broad oval mid-body mass"
+      }
+    ]
+  },
+  "bicycle": {
+    "L0": [
+      "central frame triangle",
+      "dual wheel assembly",
+      "steering and seating interface"
+    ],
+    "L1": [
+      {
+        "text": "interconnected thin linear bars",
+        "parent": "central frame triangle"
+      },
+      {
+        "text": "large circular open-center voids",
+        "parent": "dual wheel assembly"
+      },
+      {
+        "text": "vertical and horizontal projection points",
+        "parent": "steering and seating interface"
+      }
+    ],
+    "L2": [
+      {
+        "text": "hollow triangular negative space within the frame",
+        "parent": "interconnected thin linear bars"
+      },
+      {
+        "text": "slender diagonal top tube silhouette",
+        "parent": "interconnected thin linear bars"
+      },
+      {
+        "text": "thin circular rim outlines with central gaps",
+        "parent": "large circular open-center voids"
+      },
+      {
+        "text": "high-contrast dark circular tire bands",
+        "parent": "large circular open-center voids"
+      },
+      {
+        "text": "horizontal handlebar crossbar projection",
+        "parent": "vertical and horizontal projection points"
+      },
+      {
+        "text": "small elevated rectangular seat silhouette",
+        "parent": "vertical and horizontal projection points"
+      }
+    ]
+  },
+  "bottle": {
+    "L0": [
+      "upper constricted neck zone",
+      "central cylindrical body volume",
+      "bottom base support zone"
+    ],
+    "L1": [
+      {
+        "text": "narrow vertical protrusion",
+        "parent": "upper constricted neck zone"
+      },
+      {
+        "text": "wide elongated vertical tube",
+        "parent": "central cylindrical body volume"
+      },
+      {
+        "text": "flat circular bottom surface",
+        "parent": "bottom base support zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinct horizontal rim at the top edge",
+        "parent": "narrow vertical protrusion"
+      },
+      {
+        "text": "abrupt transition from narrow neck to wide body",
+        "parent": "narrow vertical protrusion"
+      },
+      {
+        "text": "smooth continuous vertical surface profile",
+        "parent": "wide elongated vertical tube"
+      },
+      {
+        "text": "symmetrical vertical curvature along the sides",
+        "parent": "wide elongated vertical tube"
+      },
+      {
+        "text": "stable circular footprint wider than the neck",
+        "parent": "flat circular bottom surface"
+      }
+    ]
+  },
+  "bowl": {
+    "L0": [
+      "interior concave basin",
+      "outer wall perimeter",
+      "base support zone"
+    ],
+    "L1": [
+      {
+        "text": "deep hemispherical or cylindrical void",
+        "parent": "interior concave basin"
+      },
+      {
+        "text": "continuous curved vertical rim",
+        "parent": "outer wall perimeter"
+      },
+      {
+        "text": "narrow flat or ringed foundation",
+        "parent": "base support zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "smooth uniform light-reflecting inner surface",
+        "parent": "deep hemispherical or cylindrical void"
+      },
+      {
+        "text": "sharp circular shadow line at the basin edge",
+        "parent": "deep hemispherical or cylindrical void"
+      },
+      {
+        "text": "uninterrupted curved silhouette profile",
+        "parent": "continuous curved vertical rim"
+      },
+      {
+        "text": "high-contrast color transition between inner and outer wall",
+        "parent": "continuous curved vertical rim"
+      },
+      {
+        "text": "small circular footprint distinct from the wider basin",
+        "parent": "narrow flat or ringed foundation"
+      }
+    ]
+  },
+  "boy": {
+    "L0": [
+      "upper torso and head volume",
+      "lower limb and stance zone"
+    ],
+    "L1": [
+      {
+        "text": "rounded cranial silhouette atop a narrow neck",
+        "parent": "upper torso and head volume"
+      },
+      {
+        "text": "rectangular trunk silhouette with shoulder width",
+        "parent": "upper torso and head volume"
+      },
+      {
+        "text": "elongated vertical leg columns",
+        "parent": "lower limb and stance zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "short-cropped hair volume contouring the scalp",
+        "parent": "rounded cranial silhouette atop a narrow neck"
+      },
+      {
+        "text": "straight-cut shoulder line with minimal torso curvature",
+        "parent": "rectangular trunk silhouette with shoulder width"
+      },
+      {
+        "text": "broad-cut fabric silhouette of shorts or trousers",
+        "parent": "elongated vertical leg columns"
+      },
+      {
+        "text": "visible gap between lower leg segments",
+        "parent": "elongated vertical leg columns"
+      }
+    ]
+  },
+  "bridge": {
+    "L0": [
+      "elevated horizontal span",
+      "vertical support architecture",
+      "foundation base zone"
+    ],
+    "L1": [
+      {
+        "text": "long continuous flat deck surface",
+        "parent": "elevated horizontal span"
+      },
+      {
+        "text": "tall vertical towers or arched frames",
+        "parent": "vertical support architecture"
+      },
+      {
+        "text": "wide solid pier bases at water or ground level",
+        "parent": "foundation base zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "repetitive linear railing silhouette along the edges",
+        "parent": "long continuous flat deck surface"
+      },
+      {
+        "text": "high-contrast diagonal cable patterns connecting to the deck",
+        "parent": "tall vertical towers or arched frames"
+      },
+      {
+        "text": "massive triangular truss framework",
+        "parent": "tall vertical towers or arched frames"
+      },
+      {
+        "text": "large bulky concrete or masonry column volumes",
+        "parent": "wide solid pier bases at water or ground level"
+      }
+    ]
+  },
+  "bus": {
+    "L0": [
+      "elongated main body volume",
+      "lower wheel and skirt zone",
+      "front fascia zone"
+    ],
+    "L1": [
+      {
+        "text": "long rectangular elongated silhouette",
+        "parent": "elongated main body volume"
+      },
+      {
+        "text": "continuous low-profile side paneling",
+        "parent": "lower wheel and skirt zone"
+      },
+      {
+        "text": "large panoramic flat-faced front",
+        "parent": "front fascia zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "rhythmic series of large rectangular side windows",
+        "parent": "long rectangular elongated silhouette"
+      },
+      {
+        "text": "full-length horizontal body paneling",
+        "parent": "long rectangular elongated silhouette"
+      },
+      {
+        "text": "recessed dark wheel wells integrated into the side skirt",
+        "parent": "continuous low-profile side paneling"
+      },
+      {
+        "text": "expansive single-piece windshield spanning the full width",
+        "parent": "large panoramic flat-faced front"
+      },
+      {
+        "text": "low-mounted wide-aperture entry door panel",
+        "parent": "large panoramic flat-faced front"
+      }
+    ]
+  },
+  "butterfly": {
+    "L0": [
+      "upper wing surface",
+      "central body axis",
+      "lower wing margin"
+    ],
+    "L1": [
+      {
+        "text": "broad flat symmetrical triangular plane",
+        "parent": "upper wing surface"
+      },
+      {
+        "text": "elongated thin vertical central rod",
+        "parent": "central body axis"
+      },
+      {
+        "text": "curved scalloped outer edge profile",
+        "parent": "lower wing margin"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large circular high-contrast eye-spot patches",
+        "parent": "broad flat symmetrical triangular plane"
+      },
+      {
+        "text": "bold radiating vein-like linear stripes",
+        "parent": "broad flat symmetrical triangular plane"
+      },
+      {
+        "text": "two thin extended hair-like sensory filaments",
+        "parent": "elongated thin vertical central rod"
+      },
+      {
+        "text": "distinct jagged or wavy silhouette outline",
+        "parent": "curved scalloped outer edge profile"
+      },
+      {
+        "text": "vibrant solid color blocks spanning large wing sections",
+        "parent": "curved scalloped outer edge profile"
+      }
+    ]
+  },
+  "camel": {
+    "L0": [
+      "dorsal hump volume",
+      "elongated neck and head section",
+      "lower limb and torso base"
+    ],
+    "L1": [
+      {
+        "text": "prominent rounded or peaked dorsal mass",
+        "parent": "dorsal hump volume"
+      },
+      {
+        "text": "long S-curved vertical neck profile",
+        "parent": "elongated neck and head section"
+      },
+      {
+        "text": "tall slender pillar-like leg structure",
+        "parent": "lower limb and torso base"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large central soft-edged mound silhouette",
+        "parent": "prominent rounded or peaked dorsal mass"
+      },
+      {
+        "text": "distinctive downward-curving facial profile",
+        "parent": "long S-curved vertical neck profile"
+      },
+      {
+        "text": "broad flat padded foot base",
+        "parent": "tall slender pillar-like leg structure"
+      },
+      {
+        "text": "thick shaggy fur patch on the upper neck",
+        "parent": "long S-curved vertical neck profile"
+      }
+    ]
+  },
+  "can": {
+    "L0": [
+      "cylindrical body volume",
+      "top closure surface",
+      "base perimeter"
+    ],
+    "L1": [
+      {
+        "text": "smooth vertical wall profile",
+        "parent": "cylindrical body volume"
+      },
+      {
+        "text": "flat circular top plane",
+        "parent": "top closure surface"
+      },
+      {
+        "text": "recessed concave bottom ring",
+        "parent": "base perimeter"
+      }
+    ],
+    "L2": [
+      {
+        "text": "continuous wrap-around color band",
+        "parent": "smooth vertical wall profile"
+      },
+      {
+        "text": "large high-contrast logo patch",
+        "parent": "smooth vertical wall profile"
+      },
+      {
+        "text": "small raised central protrusion",
+        "parent": "flat circular top plane"
+      },
+      {
+        "text": "distinct circular outer rim edge",
+        "parent": "flat circular top plane"
+      },
+      {
+        "text": "shadowed circular indentation",
+        "parent": "recessed concave bottom ring"
+      }
+    ]
+  },
+  "castle": {
+    "L0": [
+      "vertical tower structures",
+      "enclosing perimeter walls",
+      "central elevated keep"
+    ],
+    "L1": [
+      {
+        "text": "cylindrical or square vertical pillars",
+        "parent": "vertical tower structures"
+      },
+      {
+        "text": "long horizontal stone barriers",
+        "parent": "enclosing perimeter walls"
+      },
+      {
+        "text": "massive central block volume",
+        "parent": "central elevated keep"
+      }
+    ],
+    "L2": [
+      {
+        "text": "notched jagged top edge silhouette",
+        "parent": "cylindrical or square vertical pillars"
+      },
+      {
+        "text": "conical pointed roof peak",
+        "parent": "cylindrical or square vertical pillars"
+      },
+      {
+        "text": "large arched gateway opening",
+        "parent": "long horizontal stone barriers"
+      },
+      {
+        "text": "uniform repeating rectangular wall segments",
+        "parent": "long horizontal stone barriers"
+      },
+      {
+        "text": "steeply sloped roof geometry",
+        "parent": "massive central block volume"
+      },
+      {
+        "text": "high contrast between dark stone surfaces and narrow vertical window slits",
+        "parent": "massive central block volume"
+      }
+    ]
+  },
+  "caterpillar": {
+    "L0": [
+      "anterior head segment",
+      "elongated segmented body",
+      "ventral support zone"
+    ],
+    "L1": [
+      {
+        "text": "rounded bulbous terminal cap",
+        "parent": "anterior head segment"
+      },
+      {
+        "text": "cylindrical repeating tube structure",
+        "parent": "elongated segmented body"
+      },
+      {
+        "text": "series of short stubby protrusions",
+        "parent": "ventral support zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctly darker or colored facial patch",
+        "parent": "rounded bulbous terminal cap"
+      },
+      {
+        "text": "transverse bands of contrasting color",
+        "parent": "cylindrical repeating tube structure"
+      },
+      {
+        "text": "longitudinal stripes running the length of the body",
+        "parent": "cylindrical repeating tube structure"
+      },
+      {
+        "text": "visible gap-like creases between body segments",
+        "parent": "cylindrical repeating tube structure"
+      },
+      {
+        "text": "pairs of small fleshy mounds along the base",
+        "parent": "series of short stubby protrusions"
+      }
+    ]
+  },
+  "cattle": {
+    "L0": [
+      "massive central torso volume",
+      "upper head and neck region",
+      "lower limb support zone"
+    ],
+    "L1": [
+      {
+        "text": "rectangular barrel-shaped body mass",
+        "parent": "massive central torso volume"
+      },
+      {
+        "text": "thick horizontal neck with low-hanging skin",
+        "parent": "upper head and neck region"
+      },
+      {
+        "text": "four sturdy pillar-like vertical columns",
+        "parent": "lower limb support zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "broad flat back silhouette with minimal spinal curvature",
+        "parent": "rectangular barrel-shaped body mass"
+      },
+      {
+        "text": "large irregular patches of contrasting solid colors",
+        "parent": "rectangular barrel-shaped body mass"
+      },
+      {
+        "text": "wide lateral head profile with prominent curved horn silhouettes",
+        "parent": "thick horizontal neck with low-hanging skin"
+      },
+      {
+        "text": "pendulous skin fold extending from the chin to the chest",
+        "parent": "thick horizontal neck with low-hanging skin"
+      },
+      {
+        "text": "thick upper leg volume tapering to a blunt base",
+        "parent": "four sturdy pillar-like vertical columns"
+      }
+    ]
+  },
+  "chair": {
+    "L0": [
+      "upper backrest volume",
+      "central seating surface",
+      "lower support structure"
+    ],
+    "L1": [
+      {
+        "text": "vertical planar or curved panel",
+        "parent": "upper backrest volume"
+      },
+      {
+        "text": "horizontal flat platform",
+        "parent": "central seating surface"
+      },
+      {
+        "text": "elongated vertical leg columns",
+        "parent": "lower support structure"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large rectangular or oval solid block shape",
+        "parent": "vertical planar or curved panel"
+      },
+      {
+        "text": "open gap between backrest and seat",
+        "parent": "vertical planar or curved panel"
+      },
+      {
+        "text": "flat square or circular horizontal plane",
+        "parent": "horizontal flat platform"
+      },
+      {
+        "text": "four distinct vertical pillars extending to ground",
+        "parent": "elongated vertical leg columns"
+      },
+      {
+        "text": "symmetrical outward-angled leg silhouette",
+        "parent": "elongated vertical leg columns"
+      }
+    ]
+  },
+  "chimpanzee": {
+    "L0": [
+      "upper torso and head volume",
+      "extended limb structure",
+      "lower body and hip region"
+    ],
+    "L1": [
+      {
+        "text": "rounded head with protruding facial region",
+        "parent": "upper torso and head volume"
+      },
+      {
+        "text": "broad-shouldered thick upper torso",
+        "parent": "upper torso and head volume"
+      },
+      {
+        "text": "elongated arm silhouette reaching below knees",
+        "parent": "extended limb structure"
+      },
+      {
+        "text": "compact hip and thigh volume",
+        "parent": "lower body and hip region"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large pale or tan skin patch on face",
+        "parent": "rounded head with protruding facial region"
+      },
+      {
+        "text": "prominent dark hair covering the chest area",
+        "parent": "broad-shouldered thick upper torso"
+      },
+      {
+        "text": "long dark-haired limbs with high-contrast skin patches on hands",
+        "parent": "elongated arm silhouette reaching below knees"
+      },
+      {
+        "text": "distinctly hairless or pale skin patch on the rump",
+        "parent": "compact hip and thigh volume"
+      }
+    ]
+  },
+  "clock": {
+    "L0": [
+      "outer boundary frame",
+      "central display surface",
+      "radial indicator assembly"
+    ],
+    "L1": [
+      {
+        "text": "continuous perimeter loop",
+        "parent": "outer boundary frame"
+      },
+      {
+        "text": "flat circular or rectangular plane",
+        "parent": "central display surface"
+      },
+      {
+        "text": "converging elongated bars",
+        "parent": "radial indicator assembly"
+      }
+    ],
+    "L2": [
+      {
+        "text": "high-contrast edge border separating from wall",
+        "parent": "continuous perimeter loop"
+      },
+      {
+        "text": "symmetrical numeric or tick-mark sequence",
+        "parent": "flat circular or rectangular plane"
+      },
+      {
+        "text": "distinct central anchor point for rotating parts",
+        "parent": "flat circular or rectangular plane"
+      },
+      {
+        "text": "asymmetric length pair of thin dark pointers",
+        "parent": "converging elongated bars"
+      }
+    ]
+  },
+  "cloud": {
+    "L0": [
+      "central core volume",
+      "peripheral edge zone",
+      "underlying shadow base"
+    ],
+    "L1": [
+      {
+        "text": "dense rounded globular mass",
+        "parent": "central core volume"
+      },
+      {
+        "text": "diffuse wispy translucent boundary",
+        "parent": "peripheral edge zone"
+      },
+      {
+        "text": "flat horizontal darkened underside",
+        "parent": "underlying shadow base"
+      }
+    ],
+    "L2": [
+      {
+        "text": "bright white highlight patches",
+        "parent": "dense rounded globular mass"
+      },
+      {
+        "text": "soft overlapping layered mounds",
+        "parent": "dense rounded globular mass"
+      },
+      {
+        "text": "fading gradient into transparency",
+        "parent": "diffuse wispy translucent boundary"
+      },
+      {
+        "text": "irregular frayed fiber-like edges",
+        "parent": "diffuse wispy translucent boundary"
+      },
+      {
+        "text": "deep grey to charcoal tonal shift",
+        "parent": "flat horizontal darkened underside"
+      }
+    ]
+  },
+  "cockroach": {
+    "L0": [
+      "anterior head and shield zone",
+      "central elongated body volume",
+      "lateral leg and appendage zone"
+    ],
+    "L1": [
+      {
+        "text": "broad flattened semi-circular plate",
+        "parent": "anterior head and shield zone"
+      },
+      {
+        "text": "tapered oval segmented torso",
+        "parent": "central elongated body volume"
+      },
+      {
+        "text": "outward extending angular limb segments",
+        "parent": "lateral leg and appendage zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "translucent outer edge of the shield",
+        "parent": "broad flattened semi-circular plate"
+      },
+      {
+        "text": "smooth glossy dark brown surface patch",
+        "parent": "broad flattened semi-circular plate"
+      },
+      {
+        "text": "parallel longitudinal lines across the back",
+        "parent": "tapered oval segmented torso"
+      },
+      {
+        "text": "symmetrical dark band across the midsection",
+        "parent": "tapered oval segmented torso"
+      },
+      {
+        "text": "long thin whip-like extensions projecting forward",
+        "parent": "outward extending angular limb segments"
+      },
+      {
+        "text": "spiky high-contrast silhouette of leg joints",
+        "parent": "outward extending angular limb segments"
+      }
+    ]
+  },
+  "couch": {
+    "L0": [
+      "seating surface volume",
+      "backrest support volume",
+      "base support structure"
+    ],
+    "L1": [
+      {
+        "text": "horizontal elongated rectangular platform",
+        "parent": "seating surface volume"
+      },
+      {
+        "text": "vertical wide planar surface",
+        "parent": "backrest support volume"
+      },
+      {
+        "text": "low-profile perimeter frame",
+        "parent": "base support structure"
+      }
+    ],
+    "L2": [
+      {
+        "text": "deep central horizontal depression line",
+        "parent": "horizontal elongated rectangular platform"
+      },
+      {
+        "text": "soft rounded edge contours along the top",
+        "parent": "vertical wide planar surface"
+      },
+      {
+        "text": "lateral protruding armrest blocks",
+        "parent": "vertical wide planar surface"
+      },
+      {
+        "text": "visible gap between floor and seat base",
+        "parent": "low-profile perimeter frame"
+      }
+    ]
+  },
+  "crab": {
+    "L0": [
+      "central body mass",
+      "lateral limb array",
+      "frontal appendage pair"
+    ],
+    "L1": [
+      {
+        "text": "broad flattened oval shell",
+        "parent": "central body mass"
+      },
+      {
+        "text": "symmetrical multi-jointed leg extensions",
+        "parent": "lateral limb array"
+      },
+      {
+        "text": "large pincer-tipped arm segments",
+        "parent": "frontal appendage pair"
+      }
+    ],
+    "L2": [
+      {
+        "text": "hard rigid dorsal plate with rounded edges",
+        "parent": "broad flattened oval shell"
+      },
+      {
+        "text": "segmented angular protrusions extending sideways",
+        "parent": "symmetrical multi-jointed leg extensions"
+      },
+      {
+        "text": "distinctly thick and bulky terminal claw segments",
+        "parent": "large pincer-tipped arm segments"
+      },
+      {
+        "text": "high-contrast color banding on limb joints",
+        "parent": "symmetrical multi-jointed leg extensions"
+      }
+    ]
+  },
+  "crocodile": {
+    "L0": [
+      "elongated cranial volume",
+      "central armored torso",
+      "tapered posterior appendage"
+    ],
+    "L1": [
+      {
+        "text": "broad flattened triangular snout",
+        "parent": "elongated cranial volume"
+      },
+      {
+        "text": "low-profile rectangular trunk",
+        "parent": "central armored torso"
+      },
+      {
+        "text": "thick muscular conical tail",
+        "parent": "tapered posterior appendage"
+      }
+    ],
+    "L2": [
+      {
+        "text": "prominent raised eye ridges on dorsal surface",
+        "parent": "broad flattened triangular snout"
+      },
+      {
+        "text": "irregular jagged row of dorsal plates",
+        "parent": "low-profile rectangular trunk"
+      },
+      {
+        "text": "thick lateral skin folds along the flank",
+        "parent": "low-profile rectangular trunk"
+      },
+      {
+        "text": "distinctive serrated ridge along the tail top",
+        "parent": "thick muscular conical tail"
+      }
+    ]
+  },
+  "cup": {
+    "L0": [
+      "main vessel body",
+      "lateral handle appendage",
+      "base pedestal"
+    ],
+    "L1": [
+      {
+        "text": "upright cylindrical or conical volume",
+        "parent": "main vessel body"
+      },
+      {
+        "text": "protruding curved loop silhouette",
+        "parent": "lateral handle appendage"
+      },
+      {
+        "text": "flattened circular bottom platform",
+        "parent": "base pedestal"
+      }
+    ],
+    "L2": [
+      {
+        "text": "wide open circular top aperture",
+        "parent": "upright cylindrical or conical volume"
+      },
+      {
+        "text": "smooth continuous vertical side wall",
+        "parent": "upright cylindrical or conical volume"
+      },
+      {
+        "text": "negative space gap between loop and body",
+        "parent": "protruding curved loop silhouette"
+      },
+      {
+        "text": "arched geometric bridge shape",
+        "parent": "protruding curved loop silhouette"
+      },
+      {
+        "text": "distinct horizontal shadow line at the bottom",
+        "parent": "flattened circular bottom platform"
+      }
+    ]
+  },
+  "dinosaur": {
+    "L0": [
+      "cranial head volume",
+      "central torso mass",
+      "lower limb and tail structure"
+    ],
+    "L1": [
+      {
+        "text": "elongated snout or crest silhouette",
+        "parent": "cranial head volume"
+      },
+      {
+        "text": "bulky arched dorsal volume",
+        "parent": "central torso mass"
+      },
+      {
+        "text": "tapered elongated tail projection",
+        "parent": "lower limb and tail structure"
+      },
+      {
+        "text": "thick pillar-like vertical leg segments",
+        "parent": "lower limb and tail structure"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large distinct eye socket cavity",
+        "parent": "elongated snout or crest silhouette"
+      },
+      {
+        "text": "prominent jawline with visible tooth-like edge",
+        "parent": "elongated snout or crest silhouette"
+      },
+      {
+        "text": "broad lateral ribcage curvature",
+        "parent": "bulky arched dorsal volume"
+      },
+      {
+        "text": "tapering conical silhouette extending horizontally",
+        "parent": "tapered elongated tail projection"
+      },
+      {
+        "text": "wide muscular upper thigh mass",
+        "parent": "thick pillar-like vertical leg segments"
+      }
+    ]
+  },
+  "dolphin": {
+    "L0": [
+      "tapered main body volume",
+      "dorsal protrusion zone",
+      "terminal tail section"
+    ],
+    "L1": [
+      {
+        "text": "elongated spindle-shaped torso",
+        "parent": "tapered main body volume"
+      },
+      {
+        "text": "triangular curved fin silhouette",
+        "parent": "dorsal protrusion zone"
+      },
+      {
+        "text": "horizontal wide-span fluke shape",
+        "parent": "terminal tail section"
+      }
+    ],
+    "L2": [
+      {
+        "text": "smooth continuous gradient from dark dorsal to light ventral surface",
+        "parent": "elongated spindle-shaped torso"
+      },
+      {
+        "text": "distinctive protruding snout or beak profile",
+        "parent": "elongated spindle-shaped torso"
+      },
+      {
+        "text": "sharp backward-curving apex",
+        "parent": "triangular curved fin silhouette"
+      },
+      {
+        "text": "symmetrical lateral lobes with a central notch",
+        "parent": "horizontal wide-span fluke shape"
+      }
+    ]
+  },
+  "elephant": {
+    "L0": [
+      "head and facial volume",
+      "central torso mass",
+      "lower limb support zone"
+    ],
+    "L1": [
+      {
+        "text": "pendulous downward-curving trunk extension",
+        "parent": "head and facial volume"
+      },
+      {
+        "text": "broad fan-like lateral ear flaps",
+        "parent": "head and facial volume"
+      },
+      {
+        "text": "massive arched dorsal silhouette",
+        "parent": "central torso mass"
+      },
+      {
+        "text": "thick columnar vertical leg shapes",
+        "parent": "lower limb support zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "elongated flexible tube-like projection",
+        "parent": "pendulous downward-curving trunk extension"
+      },
+      {
+        "text": "large flat triangular skin surfaces flanking the head",
+        "parent": "broad fan-like lateral ear flaps"
+      },
+      {
+        "text": "bulky rounded midsection with high-point shoulder hump",
+        "parent": "massive arched dorsal silhouette"
+      },
+      {
+        "text": "wide heavy-set cylindrical limbs lacking visible joints",
+        "parent": "thick columnar vertical leg shapes"
+      }
+    ]
+  },
+  "flatfish": {
+    "L0": [
+      "asymmetrical main body disc",
+      "peripheral fin fringe",
+      "dorsal ocular zone"
+    ],
+    "L1": [
+      {
+        "text": "broad flattened oval silhouette",
+        "parent": "asymmetrical main body disc"
+      },
+      {
+        "text": "continuous thin undulating border",
+        "parent": "peripheral fin fringe"
+      },
+      {
+        "text": "displaced lateral eye cluster",
+        "parent": "dorsal ocular zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "mottled granular surface texture",
+        "parent": "broad flattened oval silhouette"
+      },
+      {
+        "text": "asymmetrical lateral compression",
+        "parent": "broad flattened oval silhouette"
+      },
+      {
+        "text": "tapered translucent edge strip",
+        "parent": "continuous thin undulating border"
+      },
+      {
+        "text": "paired dark circular eye patches on one side",
+        "parent": "displaced lateral eye cluster"
+      }
+    ]
+  },
+  "forest": {
+    "L0": [
+      "upper canopy volume",
+      "mid-level trunk zone",
+      "ground surface layer"
+    ],
+    "L1": [
+      {
+        "text": "dense undulating overhead mass",
+        "parent": "upper canopy volume"
+      },
+      {
+        "text": "vertical repetitive columnar array",
+        "parent": "mid-level trunk zone"
+      },
+      {
+        "text": "irregular textured horizontal plane",
+        "parent": "ground surface layer"
+      }
+    ],
+    "L2": [
+      {
+        "text": "continuous patches of dark green foliage",
+        "parent": "dense undulating overhead mass"
+      },
+      {
+        "text": "interlocking shadow patterns between leaf clusters",
+        "parent": "dense undulating overhead mass"
+      },
+      {
+        "text": "parallel vertical lines of varying brown thickness",
+        "parent": "vertical repetitive columnar array"
+      },
+      {
+        "text": "high-contrast light streaks filtering through gaps",
+        "parent": "vertical repetitive columnar array"
+      },
+      {
+        "text": "mottled brown and green ground cover",
+        "parent": "irregular textured horizontal plane"
+      },
+      {
+        "text": "scattered large organic debris shapes",
+        "parent": "irregular textured horizontal plane"
+      }
+    ]
+  },
+  "fox": {
+    "L0": [
+      "head and facial volume",
+      "torso and limb mass",
+      "posterior tail volume"
+    ],
+    "L1": [
+      {
+        "text": "triangular pointed ear silhouette",
+        "parent": "head and facial volume"
+      },
+      {
+        "text": "elongated narrow snout profile",
+        "parent": "head and facial volume"
+      },
+      {
+        "text": "slender low-slung body mass",
+        "parent": "torso and limb mass"
+      },
+      {
+        "text": "voluminous bushy cylindrical shape",
+        "parent": "posterior tail volume"
+      }
+    ],
+    "L2": [
+      {
+        "text": "dark pigment on the outer ear tips",
+        "parent": "triangular pointed ear silhouette"
+      },
+      {
+        "text": "sharp color transition between dark muzzle and lighter cheek",
+        "parent": "elongated narrow snout profile"
+      },
+      {
+        "text": "vibrant reddish-orange coat patch across the back",
+        "parent": "slender low-slung body mass"
+      },
+      {
+        "text": "distinct white-colored tip at the end of the tail",
+        "parent": "voluminous bushy cylindrical shape"
+      }
+    ]
+  },
+  "girl": {
+    "L0": [
+      "upper head and shoulder volume",
+      "central torso and arm volume",
+      "lower leg and stance volume"
+    ],
+    "L1": [
+      {
+        "text": "rounded cranial silhouette with hair volume",
+        "parent": "upper head and shoulder volume"
+      },
+      {
+        "text": "slender tapered upper body frame",
+        "parent": "central torso and arm volume"
+      },
+      {
+        "text": "elongated vertical limb structure",
+        "parent": "lower leg and stance volume"
+      }
+    ],
+    "L2": [
+      {
+        "text": "long flowing hair mass framing the face",
+        "parent": "rounded cranial silhouette with hair volume"
+      },
+      {
+        "text": "soft facial contour with lack of prominent jawline",
+        "parent": "rounded cranial silhouette with hair volume"
+      },
+      {
+        "text": "narrow shoulder-to-waist ratio silhouette",
+        "parent": "slender tapered upper body frame"
+      },
+      {
+        "text": "smooth continuous limb curvature",
+        "parent": "elongated vertical limb structure"
+      }
+    ]
+  },
+  "hamster": {
+    "L0": [
+      "rounded central torso volume",
+      "facial head region",
+      "lower limb base"
+    ],
+    "L1": [
+      {
+        "text": "spherical compact body silhouette",
+        "parent": "rounded central torso volume"
+      },
+      {
+        "text": "blunt triangular head profile",
+        "parent": "facial head region"
+      },
+      {
+        "text": "short stubby base protrusions",
+        "parent": "lower limb base"
+      }
+    ],
+    "L2": [
+      {
+        "text": "bulging mid-section volume lacking visible neck",
+        "parent": "spherical compact body silhouette"
+      },
+      {
+        "text": "uniform dense fur texture covering the entire torso",
+        "parent": "spherical compact body silhouette"
+      },
+      {
+        "text": "prominent dark circular eye patches",
+        "parent": "blunt triangular head profile"
+      },
+      {
+        "text": "small rounded ear flaps flush against the head",
+        "parent": "blunt triangular head profile"
+      },
+      {
+        "text": "minimal visible tail projection",
+        "parent": "short stubby base protrusions"
+      }
+    ]
+  },
+  "house": {
+    "L0": [
+      "roof volume",
+      "primary facade wall",
+      "ground-level foundation zone"
+    ],
+    "L1": [
+      {
+        "text": "sloped triangular peak silhouette",
+        "parent": "roof volume"
+      },
+      {
+        "text": "flat rectangular vertical plane",
+        "parent": "primary facade wall"
+      },
+      {
+        "text": "recessed entry threshold area",
+        "parent": "ground-level foundation zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large uniform dark triangular surface area",
+        "parent": "sloped triangular peak silhouette"
+      },
+      {
+        "text": "symmetrical grid of rectangular window openings",
+        "parent": "flat rectangular vertical plane"
+      },
+      {
+        "text": "distinct contrasting color border around the wall perimeter",
+        "parent": "flat rectangular vertical plane"
+      },
+      {
+        "text": "central vertical rectangular door shape",
+        "parent": "recessed entry threshold area"
+      },
+      {
+        "text": "raised horizontal platform step leading to the entrance",
+        "parent": "recessed entry threshold area"
+      }
+    ]
+  },
+  "kangaroo": {
+    "L0": [
+      "upper torso and head volume",
+      "massive lower hip and thigh zone",
+      "long tapered tail extension"
+    ],
+    "L1": [
+      {
+        "text": "upright triangular torso silhouette",
+        "parent": "upper torso and head volume"
+      },
+      {
+        "text": "bulky rounded lower body mass",
+        "parent": "massive lower hip and thigh zone"
+      },
+      {
+        "text": "thick conical base extending from rear",
+        "parent": "long tapered tail extension"
+      }
+    ],
+    "L2": [
+      {
+        "text": "elongated pointed ear silhouettes",
+        "parent": "upright triangular torso silhouette"
+      },
+      {
+        "text": "small slender forelimbs held against chest",
+        "parent": "upright triangular torso silhouette"
+      },
+      {
+        "text": "large elongated foot pads extending horizontally",
+        "parent": "bulky rounded lower body mass"
+      },
+      {
+        "text": "thick muscular thigh volume tapering to lower leg",
+        "parent": "bulky rounded lower body mass"
+      },
+      {
+        "text": "smooth uniform color gradient along length",
+        "parent": "thick conical base extending from rear"
+      }
+    ]
+  },
+  "keyboard": {
+    "L0": [
+      "main key-array surface",
+      "peripheral base frame",
+      "rear connection zone"
+    ],
+    "L1": [
+      {
+        "text": "large rectangular grid of small elevated squares",
+        "parent": "main key-array surface"
+      },
+      {
+        "text": "flat horizontal border surrounding the grid",
+        "parent": "peripheral base frame"
+      },
+      {
+        "text": "protruding cable or port housing",
+        "parent": "rear connection zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "high-contrast alphanumeric character patches on square tops",
+        "parent": "large rectangular grid of small elevated squares"
+      },
+      {
+        "text": "rhythmic pattern of repetitive small square silhouettes",
+        "parent": "large rectangular grid of small elevated squares"
+      },
+      {
+        "text": "uniform solid-colored flat surface area",
+        "parent": "flat horizontal border surrounding the grid"
+      },
+      {
+        "text": "thick cylindrical cord extending from the rear edge",
+        "parent": "protruding cable or port housing"
+      }
+    ]
+  },
+  "lamp": {
+    "L0": [
+      "upper light-diffusing volume",
+      "central support column",
+      "lower base platform"
+    ],
+    "L1": [
+      {
+        "text": "conical or cylindrical hollow shell",
+        "parent": "upper light-diffusing volume"
+      },
+      {
+        "text": "slender vertical linear rod",
+        "parent": "central support column"
+      },
+      {
+        "text": "wide flat circular or square footprint",
+        "parent": "lower base platform"
+      }
+    ],
+    "L2": [
+      {
+        "text": "translucent matte surface texture",
+        "parent": "conical or cylindrical hollow shell"
+      },
+      {
+        "text": "sharp high-contrast shadow boundary at the rim",
+        "parent": "conical or cylindrical hollow shell"
+      },
+      {
+        "text": "uniform solid vertical silhouette",
+        "parent": "slender vertical linear rod"
+      },
+      {
+        "text": "symmetrical low-profile geometry",
+        "parent": "wide flat circular or square footprint"
+      }
+    ]
+  },
+  "lawn mower": {
+    "L0": [
+      "central cutting deck volume",
+      "rear handle and control structure",
+      "lower ground contact zone"
+    ],
+    "L1": [
+      {
+        "text": "low-profile wide horizontal housing",
+        "parent": "central cutting deck volume"
+      },
+      {
+        "text": "long vertical or angled frame extension",
+        "parent": "rear handle and control structure"
+      },
+      {
+        "text": "four-point wide-set circular base",
+        "parent": "lower ground contact zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large rounded metallic or plastic dome shape",
+        "parent": "low-profile wide horizontal housing"
+      },
+      {
+        "text": "prominent rectangular discharge chute opening",
+        "parent": "low-profile wide horizontal housing"
+      },
+      {
+        "text": "high-contrast horizontal crossbar grip",
+        "parent": "long vertical or angled frame extension"
+      },
+      {
+        "text": "four distinct thin circular wheel silhouettes",
+        "parent": "four-point wide-set circular base"
+      }
+    ]
+  },
+  "leopard": {
+    "L0": [
+      "head and neck volume",
+      "elongated torso mass",
+      "extended tail appendage"
+    ],
+    "L1": [
+      {
+        "text": "rounded compact cranial profile",
+        "parent": "head and neck volume"
+      },
+      {
+        "text": "low-slung muscular rectangular body",
+        "parent": "elongated torso mass"
+      },
+      {
+        "text": "long tapering cylindrical extension",
+        "parent": "extended tail appendage"
+      }
+    ],
+    "L2": [
+      {
+        "text": "dense cluster of dark circular rosettes",
+        "parent": "rounded compact cranial profile"
+      },
+      {
+        "text": "short triangular ear silhouettes",
+        "parent": "rounded compact cranial profile"
+      },
+      {
+        "text": "large broken-ring spot patterns across the flank",
+        "parent": "low-slung muscular rectangular body"
+      },
+      {
+        "text": "sharp contrast between golden-tan base and black markings",
+        "parent": "low-slung muscular rectangular body"
+      },
+      {
+        "text": "continuous dark ring markings along the length",
+        "parent": "long tapering cylindrical extension"
+      }
+    ]
+  },
+  "lion": {
+    "L0": [
+      "cranial and neck volume",
+      "torso and midsection mass",
+      "caudal extremity"
+    ],
+    "L1": [
+      {
+        "text": "bulky rounded head silhouette",
+        "parent": "cranial and neck volume"
+      },
+      {
+        "text": "elongated muscular rectangular body",
+        "parent": "torso and midsection mass"
+      },
+      {
+        "text": "long slender tapering appendage",
+        "parent": "caudal extremity"
+      }
+    ],
+    "L2": [
+      {
+        "text": "thick expansive halo of hair surrounding the neck",
+        "parent": "bulky rounded head silhouette"
+      },
+      {
+        "text": "short uniform tawny or golden coat color",
+        "parent": "elongated muscular rectangular body"
+      },
+      {
+        "text": "broad muscular shoulder hump",
+        "parent": "elongated muscular rectangular body"
+      },
+      {
+        "text": "distinctive dark tuft of hair at the terminal end",
+        "parent": "long slender tapering appendage"
+      }
+    ]
+  },
+  "lizard": {
+    "L0": [
+      "elongated body trunk",
+      "lateral limb zone",
+      "tapered tail extension"
+    ],
+    "L1": [
+      {
+        "text": "low-profile horizontal torso",
+        "parent": "elongated body trunk"
+      },
+      {
+        "text": "splayed angular limb posture",
+        "parent": "lateral limb zone"
+      },
+      {
+        "text": "long tapering cylindrical volume",
+        "parent": "tapered tail extension"
+      }
+    ],
+    "L2": [
+      {
+        "text": "prominent longitudinal mid-back ridge",
+        "parent": "low-profile horizontal torso"
+      },
+      {
+        "text": "distinct lateral color bands along the flank",
+        "parent": "low-profile horizontal torso"
+      },
+      {
+        "text": "distinct elbow-outward bent joint shape",
+        "parent": "splayed angular limb posture"
+      },
+      {
+        "text": "gradual reduction in thickness toward the tip",
+        "parent": "long tapering cylindrical volume"
+      },
+      {
+        "text": "high-contrast mottled or spotted surface pattern",
+        "parent": "long tapering cylindrical volume"
+      }
+    ]
+  },
+  "lobster": {
+    "L0": [
+      "anterior grasping zone",
+      "central armored torso",
+      "posterior fan tail"
+    ],
+    "L1": [
+      {
+        "text": "asymmetrical oversized pincer appendages",
+        "parent": "anterior grasping zone"
+      },
+      {
+        "text": "elongated segmented cylindrical body",
+        "parent": "central armored torso"
+      },
+      {
+        "text": "broad flat triangular terminal flap",
+        "parent": "posterior fan tail"
+      }
+    ],
+    "L2": [
+      {
+        "text": "massive heavy-set crushing claw volume",
+        "parent": "asymmetrical oversized pincer appendages"
+      },
+      {
+        "text": "slender secondary cutting claw volume",
+        "parent": "asymmetrical oversized pincer appendages"
+      },
+      {
+        "text": "hard rigid arched dorsal shell plates",
+        "parent": "elongated segmented cylindrical body"
+      },
+      {
+        "text": "multi-layered overlapping tail segments",
+        "parent": "broad flat triangular terminal flap"
+      },
+      {
+        "text": "wide radiating edge pattern on tail tip",
+        "parent": "broad flat triangular terminal flap"
+      }
+    ]
+  },
+  "man": {
+    "L0": [
+      "upper torso and head volume",
+      "lower limb and pelvic volume"
+    ],
+    "L1": [
+      {
+        "text": "broad-shouldered inverted triangular torso",
+        "parent": "upper torso and head volume"
+      },
+      {
+        "text": "elongated vertical pillar-like leg structure",
+        "parent": "lower limb and pelvic volume"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctly short-cropped or angular head silhouette",
+        "parent": "broad-shouldered inverted triangular torso"
+      },
+      {
+        "text": "wide horizontal shoulder-to-waist taper",
+        "parent": "broad-shouldered inverted triangular torso"
+      },
+      {
+        "text": "straight-cut trouser leg silhouette",
+        "parent": "elongated vertical pillar-like leg structure"
+      },
+      {
+        "text": "minimal hip-to-waist curvature",
+        "parent": "elongated vertical pillar-like leg structure"
+      }
+    ]
+  },
+  "maple tree": {
+    "L0": [
+      "upper canopy volume",
+      "main trunk structure",
+      "lower root flare zone"
+    ],
+    "L1": [
+      {
+        "text": "dense rounded hemispherical mass",
+        "parent": "upper canopy volume"
+      },
+      {
+        "text": "single thick vertical central pillar",
+        "parent": "main trunk structure"
+      },
+      {
+        "text": "broad spreading base transition",
+        "parent": "lower root flare zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "broad multi-lobed leaf cluster outlines",
+        "parent": "dense rounded hemispherical mass"
+      },
+      {
+        "text": "vibrant seasonal color blocks of red or orange",
+        "parent": "dense rounded hemispherical mass"
+      },
+      {
+        "text": "vertical fissured bark texture patterns",
+        "parent": "single thick vertical central pillar"
+      },
+      {
+        "text": "gradual widening of trunk width at ground level",
+        "parent": "broad spreading base transition"
+      }
+    ]
+  },
+  "motorcycle": {
+    "L0": [
+      "front steering assembly",
+      "central body mass",
+      "rear propulsion zone"
+    ],
+    "L1": [
+      {
+        "text": "vertical elongated fork structure",
+        "parent": "front steering assembly"
+      },
+      {
+        "text": "triangular frame volume",
+        "parent": "central body mass"
+      },
+      {
+        "text": "low-profile rear wheel housing",
+        "parent": "rear propulsion zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "prominent circular headlight housing",
+        "parent": "vertical elongated fork structure"
+      },
+      {
+        "text": "wide horizontal handlebar silhouette",
+        "parent": "vertical elongated fork structure"
+      },
+      {
+        "text": "large rounded fuel tank bulge",
+        "parent": "triangular frame volume"
+      },
+      {
+        "text": "exposed mechanical engine block mass",
+        "parent": "triangular frame volume"
+      },
+      {
+        "text": "single large circular rubber tire",
+        "parent": "low-profile rear wheel housing"
+      },
+      {
+        "text": "elongated tubular exhaust pipe extension",
+        "parent": "low-profile rear wheel housing"
+      }
+    ]
+  },
+  "mountain": {
+    "L0": [
+      "upper peak volume",
+      "sloping flank mass",
+      "base transition zone"
+    ],
+    "L1": [
+      {
+        "text": "sharp triangular apex silhouette",
+        "parent": "upper peak volume"
+      },
+      {
+        "text": "broad concave surface planes",
+        "parent": "sloping flank mass"
+      },
+      {
+        "text": "wide horizontal alluvial apron",
+        "parent": "base transition zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "high-contrast bright white cap",
+        "parent": "sharp triangular apex silhouette"
+      },
+      {
+        "text": "jagged dark rocky ridge lines",
+        "parent": "sharp triangular apex silhouette"
+      },
+      {
+        "text": "deep vertical shadow-filled crevices",
+        "parent": "broad concave surface planes"
+      },
+      {
+        "text": "patchy textured vegetation color blocks",
+        "parent": "broad concave surface planes"
+      },
+      {
+        "text": "gradual color shift from dark earth to light debris",
+        "parent": "wide horizontal alluvial apron"
+      }
+    ]
+  },
+  "mouse": {
+    "L0": [
+      "tapered head region",
+      "rounded central body volume",
+      "thin trailing appendage"
+    ],
+    "L1": [
+      {
+        "text": "pointed triangular snout silhouette",
+        "parent": "tapered head region"
+      },
+      {
+        "text": "large thin circular ear flaps",
+        "parent": "tapered head region"
+      },
+      {
+        "text": "oblong bulbous torso shape",
+        "parent": "rounded central body volume"
+      },
+      {
+        "text": "elongated slender rope-like line",
+        "parent": "thin trailing appendage"
+      }
+    ],
+    "L2": [
+      {
+        "text": "dark high-contrast eye patches on sides",
+        "parent": "pointed triangular snout silhouette"
+      },
+      {
+        "text": "translucent thin skin texture on ear edges",
+        "parent": "large thin circular ear flaps"
+      },
+      {
+        "text": "uniform matte fur-textured surface",
+        "parent": "oblong bulbous torso shape"
+      },
+      {
+        "text": "smooth hairless gradient color shift",
+        "parent": "elongated slender rope-like line"
+      }
+    ]
+  },
+  "mushroom": {
+    "L0": [
+      "upper cap volume",
+      "central stalk volume",
+      "base attachment zone"
+    ],
+    "L1": [
+      {
+        "text": "broad convex dome silhouette",
+        "parent": "upper cap volume"
+      },
+      {
+        "text": "elongated vertical cylindrical column",
+        "parent": "central stalk volume"
+      },
+      {
+        "text": "flared ground-level contact patch",
+        "parent": "base attachment zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "smooth continuous curved upper surface",
+        "parent": "broad convex dome silhouette"
+      },
+      {
+        "text": "distinct color contrast between cap top and underside",
+        "parent": "broad convex dome silhouette"
+      },
+      {
+        "text": "uniform vertical thickness along the length",
+        "parent": "elongated vertical cylindrical column"
+      },
+      {
+        "text": "abrupt transition from stalk to wide cap edge",
+        "parent": "elongated vertical cylindrical column"
+      },
+      {
+        "text": "irregular widening at the point of surface contact",
+        "parent": "flared ground-level contact patch"
+      }
+    ]
+  },
+  "oak tree": {
+    "L0": [
+      "central trunk volume",
+      "expansive canopy volume",
+      "lower root flare zone"
+    ],
+    "L1": [
+      {
+        "text": "massive vertical cylindrical pillar",
+        "parent": "central trunk volume"
+      },
+      {
+        "text": "wide rounded hemispherical crown",
+        "parent": "expansive canopy volume"
+      },
+      {
+        "text": "broad irregular base spread",
+        "parent": "lower root flare zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "deeply furrowed dark grey vertical texture",
+        "parent": "massive vertical cylindrical pillar"
+      },
+      {
+        "text": "thick horizontal primary branch extensions",
+        "parent": "massive vertical cylindrical pillar"
+      },
+      {
+        "text": "dense layered clusters of dark green foliage",
+        "parent": "wide rounded hemispherical crown"
+      },
+      {
+        "text": "asymmetrical sprawling branch silhouette",
+        "parent": "wide rounded hemispherical crown"
+      },
+      {
+        "text": "mounded soil displacement around base",
+        "parent": "broad irregular base spread"
+      }
+    ]
+  },
+  "orange": {
+    "L0": [
+      "spherical main body",
+      "top attachment point",
+      "surface texture field"
+    ],
+    "L1": [
+      {
+        "text": "near-perfect circular silhouette",
+        "parent": "spherical main body"
+      },
+      {
+        "text": "small concave indentation",
+        "parent": "top attachment point"
+      },
+      {
+        "text": "uniform granular surface layer",
+        "parent": "surface texture field"
+      }
+    ],
+    "L2": [
+      {
+        "text": "saturated warm orange hue across the entire sphere",
+        "parent": "near-perfect circular silhouette"
+      },
+      {
+        "text": "subtle light-to-dark gradient indicating curvature",
+        "parent": "near-perfect circular silhouette"
+      },
+      {
+        "text": "small dark brown or green irregular patch",
+        "parent": "small concave indentation"
+      },
+      {
+        "text": "dense pattern of tiny dark circular pits",
+        "parent": "uniform granular surface layer"
+      }
+    ]
+  },
+  "orchid": {
+    "L0": [
+      "central floral display volume",
+      "supporting stem structure",
+      "basal foliage mass"
+    ],
+    "L1": [
+      {
+        "text": "asymmetrical multi-lobed silhouette",
+        "parent": "central floral display volume"
+      },
+      {
+        "text": "elongated slender vertical stalk",
+        "parent": "supporting stem structure"
+      },
+      {
+        "text": "broad flat elliptical leaf cluster",
+        "parent": "basal foliage mass"
+      }
+    ],
+    "L2": [
+      {
+        "text": "prominent enlarged central petal lip",
+        "parent": "asymmetrical multi-lobed silhouette"
+      },
+      {
+        "text": "distinctive lateral wing-like petal pair",
+        "parent": "asymmetrical multi-lobed silhouette"
+      },
+      {
+        "text": "high-contrast spotted or veined color patches",
+        "parent": "asymmetrical multi-lobed silhouette"
+      },
+      {
+        "text": "smooth arching curve without branching",
+        "parent": "elongated slender vertical stalk"
+      },
+      {
+        "text": "thick waxy uniform green surface",
+        "parent": "broad flat elliptical leaf cluster"
+      }
+    ]
+  },
+  "otter": {
+    "L0": [
+      "elongated body volume",
+      "rounded head profile",
+      "thick tapering tail base"
+    ],
+    "L1": [
+      {
+        "text": "cylindrical low-profile torso",
+        "parent": "elongated body volume"
+      },
+      {
+        "text": "compact spherical cranial shape",
+        "parent": "rounded head profile"
+      },
+      {
+        "text": "broad muscular conical extension",
+        "parent": "thick tapering tail base"
+      }
+    ],
+    "L2": [
+      {
+        "text": "uniform dense matte-textured coat",
+        "parent": "cylindrical low-profile torso"
+      },
+      {
+        "text": "short limbs tucked against the torso",
+        "parent": "cylindrical low-profile torso"
+      },
+      {
+        "text": "small rounded ears positioned laterally",
+        "parent": "compact spherical cranial shape"
+      },
+      {
+        "text": "blunt muzzle with high-contrast light-colored whiskers",
+        "parent": "compact spherical cranial shape"
+      },
+      {
+        "text": "smooth transition from torso to tail width",
+        "parent": "broad muscular conical extension"
+      }
+    ]
+  },
+  "palm tree": {
+    "L0": [
+      "central vertical trunk",
+      "upper canopy crown"
+    ],
+    "L1": [
+      {
+        "text": "single slender cylindrical column",
+        "parent": "central vertical trunk"
+      },
+      {
+        "text": "radiating fan-like cluster of long appendages",
+        "parent": "upper canopy crown"
+      }
+    ],
+    "L2": [
+      {
+        "text": "rough textured cross-hatched bark pattern",
+        "parent": "single slender cylindrical column"
+      },
+      {
+        "text": "tapered base widening at the ground contact",
+        "parent": "single slender cylindrical column"
+      },
+      {
+        "text": "large sweeping arched green silhouettes",
+        "parent": "radiating fan-like cluster of long appendages"
+      },
+      {
+        "text": "sharp high-contrast jagged edges against the sky",
+        "parent": "radiating fan-like cluster of long appendages"
+      },
+      {
+        "text": "dense overlapping layered foliage mass at the apex",
+        "parent": "radiating fan-like cluster of long appendages"
+      }
+    ]
+  },
+  "pear": {
+    "L0": [
+      "upper narrow neck zone",
+      "lower bulbous body volume",
+      "apical indentation point"
+    ],
+    "L1": [
+      {
+        "text": "tapered conical extension",
+        "parent": "upper narrow neck zone"
+      },
+      {
+        "text": "asymmetrical rounded base",
+        "parent": "lower bulbous body volume"
+      },
+      {
+        "text": "sunken central dimple",
+        "parent": "apical indentation point"
+      }
+    ],
+    "L2": [
+      {
+        "text": "thin dark vertical stem protrusion",
+        "parent": "tapered conical extension"
+      },
+      {
+        "text": "smooth gradient color transition from base to neck",
+        "parent": "asymmetrical rounded base"
+      },
+      {
+        "text": "broad curved bottom profile wider than the top",
+        "parent": "asymmetrical rounded base"
+      },
+      {
+        "text": "small dark circular shadow spot at the apex",
+        "parent": "sunken central dimple"
+      }
+    ]
+  },
+  "pickup truck": {
+    "L0": [
+      "front engine hood zone",
+      "passenger cabin volume",
+      "rear open bed section"
+    ],
+    "L1": [
+      {
+        "text": "sloped horizontal nose silhouette",
+        "parent": "front engine hood zone"
+      },
+      {
+        "text": "upright rectangular glass-enclosed cabin",
+        "parent": "passenger cabin volume"
+      },
+      {
+        "text": "low-walled rectangular storage basin",
+        "parent": "rear open bed section"
+      }
+    ],
+    "L2": [
+      {
+        "text": "prominent horizontal grille spanning the front face",
+        "parent": "sloped horizontal nose silhouette"
+      },
+      {
+        "text": "distinct vertical B-pillar separating front and rear windows",
+        "parent": "upright rectangular glass-enclosed cabin"
+      },
+      {
+        "text": "flat horizontal floor plane visible from side profile",
+        "parent": "low-walled rectangular storage basin"
+      },
+      {
+        "text": "vertical rear tailgate panel closing the cargo volume",
+        "parent": "low-walled rectangular storage basin"
+      }
+    ]
+  },
+  "pine tree": {
+    "L0": [
+      "upper canopy volume",
+      "mid-section branch structure",
+      "lower trunk base"
+    ],
+    "L1": [
+      {
+        "text": "conical triangular silhouette",
+        "parent": "upper canopy volume"
+      },
+      {
+        "text": "layered horizontal branch tiers",
+        "parent": "mid-section branch structure"
+      },
+      {
+        "text": "vertical cylindrical column",
+        "parent": "lower trunk base"
+      }
+    ],
+    "L2": [
+      {
+        "text": "dense dark green needle-textured mass",
+        "parent": "conical triangular silhouette"
+      },
+      {
+        "text": "sharp pointed apex tip",
+        "parent": "conical triangular silhouette"
+      },
+      {
+        "text": "wide spacing between distinct branch levels",
+        "parent": "layered horizontal branch tiers"
+      },
+      {
+        "text": "upward-curving branch ends",
+        "parent": "layered horizontal branch tiers"
+      },
+      {
+        "text": "rough textured grey-brown vertical surface",
+        "parent": "vertical cylindrical column"
+      }
+    ]
+  },
+  "plain": {
+    "L0": [
+      "foreground ground plane",
+      "mid-ground horizon line",
+      "upper sky volume"
+    ],
+    "L1": [
+      {
+        "text": "vast flat horizontal surface",
+        "parent": "foreground ground plane"
+      },
+      {
+        "text": "low-profile linear boundary",
+        "parent": "mid-ground horizon line"
+      },
+      {
+        "text": "expansive unobstructed overhead dome",
+        "parent": "upper sky volume"
+      }
+    ],
+    "L2": [
+      {
+        "text": "uniform monochromatic earth-toned texture",
+        "parent": "vast flat horizontal surface"
+      },
+      {
+        "text": "absence of vertical protruding silhouettes",
+        "parent": "low-profile linear boundary"
+      },
+      {
+        "text": "sharp high-contrast edge between earth and sky",
+        "parent": "low-profile linear boundary"
+      },
+      {
+        "text": "wide gradient of solid color spanning the frame",
+        "parent": "expansive unobstructed overhead dome"
+      }
+    ]
+  },
+  "plate": {
+    "L0": [
+      "central surface plane",
+      "outer perimeter rim",
+      "base support area"
+    ],
+    "L1": [
+      {
+        "text": "broad flat circular disc",
+        "parent": "central surface plane"
+      },
+      {
+        "text": "raised curved edge boundary",
+        "parent": "outer perimeter rim"
+      },
+      {
+        "text": "recessed bottom contact ring",
+        "parent": "base support area"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large uniform solid color field",
+        "parent": "broad flat circular disc"
+      },
+      {
+        "text": "concentric circular light reflection band",
+        "parent": "broad flat circular disc"
+      },
+      {
+        "text": "distinct thin colored border line",
+        "parent": "raised curved edge boundary"
+      },
+      {
+        "text": "sloped transition from flat base to vertical wall",
+        "parent": "raised curved edge boundary"
+      },
+      {
+        "text": "shadowed circular gap between surface and table",
+        "parent": "recessed bottom contact ring"
+      }
+    ]
+  },
+  "poppy": {
+    "L0": [
+      "central reproductive core",
+      "broad petal canopy",
+      "slender vertical stem"
+    ],
+    "L1": [
+      {
+        "text": "prominent dark circular center",
+        "parent": "central reproductive core"
+      },
+      {
+        "text": "thin overlapping bowl-shaped silhouette",
+        "parent": "broad petal canopy"
+      },
+      {
+        "text": "long cylindrical vertical stalk",
+        "parent": "slender vertical stem"
+      }
+    ],
+    "L2": [
+      {
+        "text": "intense black or deep purple central circular patch",
+        "parent": "prominent dark circular center"
+      },
+      {
+        "text": "four large rounded overlapping petal segments",
+        "parent": "thin overlapping bowl-shaped silhouette"
+      },
+      {
+        "text": "vibrant solid red or orange color saturation",
+        "parent": "thin overlapping bowl-shaped silhouette"
+      },
+      {
+        "text": "smooth uniform green vertical line",
+        "parent": "long cylindrical vertical stalk"
+      }
+    ]
+  },
+  "porcupine": {
+    "L0": [
+      "dorsal spike volume",
+      "central body mass",
+      "lower limb and head zone"
+    ],
+    "L1": [
+      {
+        "text": "spherical radiating silhouette",
+        "parent": "dorsal spike volume"
+      },
+      {
+        "text": "rounded low-slung oval torso",
+        "parent": "central body mass"
+      },
+      {
+        "text": "tapered protruding facial wedge",
+        "parent": "lower limb and head zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "dense field of elongated needle-like projections",
+        "parent": "spherical radiating silhouette"
+      },
+      {
+        "text": "high-contrast banded light and dark spike tips",
+        "parent": "spherical radiating silhouette"
+      },
+      {
+        "text": "bulky rounded hump profile",
+        "parent": "rounded low-slung oval torso"
+      },
+      {
+        "text": "thick coarse fur base layer",
+        "parent": "rounded low-slung oval torso"
+      },
+      {
+        "text": "short blunt snout projection",
+        "parent": "tapered protruding facial wedge"
+      },
+      {
+        "text": "small dark rounded ear silhouettes",
+        "parent": "tapered protruding facial wedge"
+      }
+    ]
+  },
+  "possum": {
+    "L0": [
+      "cranial head volume",
+      "central torso mass",
+      "posterior appendage zone"
+    ],
+    "L1": [
+      {
+        "text": "elongated tapered snout silhouette",
+        "parent": "cranial head volume"
+      },
+      {
+        "text": "rounded hunched body profile",
+        "parent": "central torso mass"
+      },
+      {
+        "text": "long thin trailing tail shape",
+        "parent": "posterior appendage zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "high-contrast white facial mask patch",
+        "parent": "elongated tapered snout silhouette"
+      },
+      {
+        "text": "large thin translucent ear flaps",
+        "parent": "elongated tapered snout silhouette"
+      },
+      {
+        "text": "coarse greyish-white fur texture",
+        "parent": "rounded hunched body profile"
+      },
+      {
+        "text": "hairless cylindrical tail surface",
+        "parent": "long thin trailing tail shape"
+      }
+    ]
+  },
+  "rabbit": {
+    "L0": [
+      "cranial head volume",
+      "central torso mass",
+      "lower limb base"
+    ],
+    "L1": [
+      {
+        "text": "elongated vertical ear silhouettes",
+        "parent": "cranial head volume"
+      },
+      {
+        "text": "rounded compact oval body mass",
+        "parent": "central torso mass"
+      },
+      {
+        "text": "folded angular hind leg profile",
+        "parent": "lower limb base"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large upright leaf-shaped appendages",
+        "parent": "elongated vertical ear silhouettes"
+      },
+      {
+        "text": "spherical volume with a hunched back contour",
+        "parent": "rounded compact oval body mass"
+      },
+      {
+        "text": "tiny fluffy circular tail protrusion",
+        "parent": "rounded compact oval body mass"
+      },
+      {
+        "text": "large elongated foot pads extending forward",
+        "parent": "folded angular hind leg profile"
+      }
+    ]
+  },
+  "raccoon": {
+    "L0": [
+      "head and facial volume",
+      "central torso mass",
+      "posterior limb and tail section"
+    ],
+    "L1": [
+      {
+        "text": "triangular pointed head silhouette",
+        "parent": "head and facial volume"
+      },
+      {
+        "text": "rounded hunched back profile",
+        "parent": "central torso mass"
+      },
+      {
+        "text": "thick elongated cylindrical tail",
+        "parent": "posterior limb and tail section"
+      }
+    ],
+    "L2": [
+      {
+        "text": "prominent dark horizontal eye mask patch",
+        "parent": "triangular pointed head silhouette"
+      },
+      {
+        "text": "sharp contrast between light snout and dark face",
+        "parent": "triangular pointed head silhouette"
+      },
+      {
+        "text": "dense mottled grey and black fur texture",
+        "parent": "rounded hunched back profile"
+      },
+      {
+        "text": "distinct alternating dark and light horizontal ring pattern",
+        "parent": "thick elongated cylindrical tail"
+      }
+    ]
+  },
+  "ray": {
+    "L0": [
+      "central disc body",
+      "trailing tail appendage",
+      "ventral underside surface"
+    ],
+    "L1": [
+      {
+        "text": "broad flattened diamond-shaped silhouette",
+        "parent": "central disc body"
+      },
+      {
+        "text": "elongated slender whip-like extension",
+        "parent": "trailing tail appendage"
+      },
+      {
+        "text": "smooth expansive pale under-panel",
+        "parent": "ventral underside surface"
+      }
+    ],
+    "L2": [
+      {
+        "text": "symmetrical wing-like lateral extensions",
+        "parent": "broad flattened diamond-shaped silhouette"
+      },
+      {
+        "text": "pointed anterior snout projection",
+        "parent": "broad flattened diamond-shaped silhouette"
+      },
+      {
+        "text": "tapering thin terminal point",
+        "parent": "elongated slender whip-like extension"
+      },
+      {
+        "text": "high-contrast light-to-dark color transition at edges",
+        "parent": "smooth expansive pale under-panel"
+      }
+    ]
+  },
+  "road": {
+    "L0": [
+      "paved surface plane",
+      "lateral boundary zone",
+      "longitudinal corridor"
+    ],
+    "L1": [
+      {
+        "text": "flat elongated rectangular expanse",
+        "parent": "paved surface plane"
+      },
+      {
+        "text": "distinct linear edge transition",
+        "parent": "lateral boundary zone"
+      },
+      {
+        "text": "continuous vanishing point path",
+        "parent": "longitudinal corridor"
+      }
+    ],
+    "L2": [
+      {
+        "text": "uniform dark grey or black monochromatic texture",
+        "parent": "flat elongated rectangular expanse"
+      },
+      {
+        "text": "high-contrast white or yellow painted striping",
+        "parent": "flat elongated rectangular expanse"
+      },
+      {
+        "text": "abrupt color shift between pavement and vegetation",
+        "parent": "distinct linear edge transition"
+      },
+      {
+        "text": "raised concrete or stone curb barrier",
+        "parent": "distinct linear edge transition"
+      },
+      {
+        "text": "converging parallel lines leading to horizon",
+        "parent": "continuous vanishing point path"
+      }
+    ]
+  },
+  "rocket": {
+    "L0": [
+      "upper nose cone volume",
+      "central cylindrical body",
+      "lower propulsion base"
+    ],
+    "L1": [
+      {
+        "text": "tapered conical apex",
+        "parent": "upper nose cone volume"
+      },
+      {
+        "text": "elongated vertical tube profile",
+        "parent": "central cylindrical body"
+      },
+      {
+        "text": "flared structural support base",
+        "parent": "lower propulsion base"
+      }
+    ],
+    "L2": [
+      {
+        "text": "sharp pointed terminal tip",
+        "parent": "tapered conical apex"
+      },
+      {
+        "text": "smooth unbroken vertical surface curvature",
+        "parent": "elongated vertical tube profile"
+      },
+      {
+        "text": "uniform solid color paint scheme",
+        "parent": "elongated vertical tube profile"
+      },
+      {
+        "text": "wide triangular fin-like projections",
+        "parent": "flared structural support base"
+      },
+      {
+        "text": "large circular nozzle openings at the bottom",
+        "parent": "flared structural support base"
+      }
+    ]
+  },
+  "rose": {
+    "L0": [
+      "central bloom volume",
+      "supporting stem structure",
+      "surrounding foliage zone"
+    ],
+    "L1": [
+      {
+        "text": "tightly packed spiraling petal layers",
+        "parent": "central bloom volume"
+      },
+      {
+        "text": "elongated vertical rigid axis",
+        "parent": "supporting stem structure"
+      },
+      {
+        "text": "broad serrated lateral leaf clusters",
+        "parent": "surrounding foliage zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "overlapping concentric petal arcs",
+        "parent": "tightly packed spiraling petal layers"
+      },
+      {
+        "text": "deep central shadow pocket in bloom core",
+        "parent": "tightly packed spiraling petal layers"
+      },
+      {
+        "text": "smooth cylindrical vertical profile",
+        "parent": "elongated vertical rigid axis"
+      },
+      {
+        "text": "distinct jagged triangular leaf edges",
+        "parent": "broad serrated lateral leaf clusters"
+      },
+      {
+        "text": "dark green uniform surface tone",
+        "parent": "broad serrated lateral leaf clusters"
+      }
+    ]
+  },
+  "sea": {
+    "L0": [
+      "surface expanse",
+      "horizon boundary",
+      "shoreline interface"
+    ],
+    "L1": [
+      {
+        "text": "vast horizontal planar field",
+        "parent": "surface expanse"
+      },
+      {
+        "text": "sharp linear separation line",
+        "parent": "horizon boundary"
+      },
+      {
+        "text": "irregular curved edge zone",
+        "parent": "shoreline interface"
+      }
+    ],
+    "L2": [
+      {
+        "text": "repetitive rhythmic white foam crests",
+        "parent": "vast horizontal planar field"
+      },
+      {
+        "text": "gradient of deep blue to turquoise color bands",
+        "parent": "vast horizontal planar field"
+      },
+      {
+        "text": "high contrast transition between water and sky",
+        "parent": "sharp linear separation line"
+      },
+      {
+        "text": "bright white linear froth along the edge",
+        "parent": "irregular curved edge zone"
+      },
+      {
+        "text": "darker textured transition zone against land",
+        "parent": "irregular curved edge zone"
+      }
+    ]
+  },
+  "seal": {
+    "L0": [
+      "tapered main body volume",
+      "front head and neck region",
+      "rear extremity zone"
+    ],
+    "L1": [
+      {
+        "text": "spindle-shaped central mass",
+        "parent": "tapered main body volume"
+      },
+      {
+        "text": "rounded blunt cranial profile",
+        "parent": "front head and neck region"
+      },
+      {
+        "text": "flattened bifurcated tail silhouette",
+        "parent": "rear extremity zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "smooth continuous convex back arch",
+        "parent": "spindle-shaped central mass"
+      },
+      {
+        "text": "mottled or spotted high-contrast skin patches",
+        "parent": "spindle-shaped central mass"
+      },
+      {
+        "text": "absence of visible external ear flaps",
+        "parent": "rounded blunt cranial profile"
+      },
+      {
+        "text": "large dark circular eye patches",
+        "parent": "rounded blunt cranial profile"
+      },
+      {
+        "text": "wide horizontal flipper spread",
+        "parent": "flattened bifurcated tail silhouette"
+      }
+    ]
+  },
+  "shark": {
+    "L0": [
+      "dorsal upper body section",
+      "lateral mid-body volume",
+      "caudal tail extremity"
+    ],
+    "L1": [
+      {
+        "text": "prominent triangular vertical fin protrusion",
+        "parent": "dorsal upper body section"
+      },
+      {
+        "text": "tapered elongated spindle-like torso",
+        "parent": "lateral mid-body volume"
+      },
+      {
+        "text": "asymmetrical crescent-shaped sweeping fin",
+        "parent": "caudal tail extremity"
+      }
+    ],
+    "L2": [
+      {
+        "text": "sharp pointed apex of the dorsal fin",
+        "parent": "prominent triangular vertical fin protrusion"
+      },
+      {
+        "text": "distinct dark-to-light gradient across the flank",
+        "parent": "tapered elongated spindle-like torso"
+      },
+      {
+        "text": "broad horizontal pectoral wing-like extensions",
+        "parent": "tapered elongated spindle-like torso"
+      },
+      {
+        "text": "elongated upper lobe extending significantly beyond the lower lobe",
+        "parent": "asymmetrical crescent-shaped sweeping fin"
+      }
+    ]
+  },
+  "shrew": {
+    "L0": [
+      "elongated head region",
+      "compact cylindrical torso",
+      "tapered posterior extremity"
+    ],
+    "L1": [
+      {
+        "text": "sharply pointed conical snout profile",
+        "parent": "elongated head region"
+      },
+      {
+        "text": "low-slung rounded body mass",
+        "parent": "compact cylindrical torso"
+      },
+      {
+        "text": "narrow tapering tail length",
+        "parent": "tapered posterior extremity"
+      }
+    ],
+    "L2": [
+      {
+        "text": "absence of visible external ear flaps",
+        "parent": "sharply pointed conical snout profile"
+      },
+      {
+        "text": "very small dark bead-like eye spots",
+        "parent": "sharply pointed conical snout profile"
+      },
+      {
+        "text": "uniform dense matte fur texture",
+        "parent": "low-slung rounded body mass"
+      },
+      {
+        "text": "short limbs hidden beneath body silhouette",
+        "parent": "low-slung rounded body mass"
+      },
+      {
+        "text": "thin hairless or sparsely covered tail line",
+        "parent": "narrow tapering tail length"
+      }
+    ]
+  },
+  "skunk": {
+    "L0": [
+      "rounded torso volume",
+      "elevated tail section",
+      "tapered head area"
+    ],
+    "L1": [
+      {
+        "text": "low-slung arched back silhouette",
+        "parent": "rounded torso volume"
+      },
+      {
+        "text": "large bushy plume shape",
+        "parent": "elevated tail section"
+      },
+      {
+        "text": "triangular pointed snout profile",
+        "parent": "tapered head area"
+      }
+    ],
+    "L2": [
+      {
+        "text": "broad white stripe extending along the dark spine",
+        "parent": "low-slung arched back silhouette"
+      },
+      {
+        "text": "solid black base color on the main body",
+        "parent": "low-slung arched back silhouette"
+      },
+      {
+        "text": "large white patch at the base of the tail",
+        "parent": "large bushy plume shape"
+      },
+      {
+        "text": "distinct white vertical stripe on the forehead",
+        "parent": "triangular pointed snout profile"
+      }
+    ]
+  },
+  "skyscraper": {
+    "L0": [
+      "base foundation zone",
+      "vertical tower shaft",
+      "top crown termination"
+    ],
+    "L1": [
+      {
+        "text": "widened structural footprint",
+        "parent": "base foundation zone"
+      },
+      {
+        "text": "elongated vertical rectangular column",
+        "parent": "vertical tower shaft"
+      },
+      {
+        "text": "tapered or stepped summit silhouette",
+        "parent": "top crown termination"
+      }
+    ],
+    "L2": [
+      {
+        "text": "massive multi-story entrance archway",
+        "parent": "widened structural footprint"
+      },
+      {
+        "text": "repetitive grid-like window pattern",
+        "parent": "elongated vertical rectangular column"
+      },
+      {
+        "text": "continuous vertical reflective surface planes",
+        "parent": "elongated vertical rectangular column"
+      },
+      {
+        "text": "abrupt narrowing of the building profile",
+        "parent": "tapered or stepped summit silhouette"
+      },
+      {
+        "text": "distinctive spire or antenna protrusion",
+        "parent": "tapered or stepped summit silhouette"
+      }
+    ]
+  },
+  "snail": {
+    "L0": [
+      "dorsal spiral volume",
+      "ventral fleshy base",
+      "anterior sensory protrusion zone"
+    ],
+    "L1": [
+      {
+        "text": "asymmetrical coiled dome silhouette",
+        "parent": "dorsal spiral volume"
+      },
+      {
+        "text": "elongated flattened muscular pad",
+        "parent": "ventral fleshy base"
+      },
+      {
+        "text": "tapered flexible stalk extensions",
+        "parent": "anterior sensory protrusion zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "concentric circular ridges forming a peak",
+        "parent": "asymmetrical coiled dome silhouette"
+      },
+      {
+        "text": "mottled color patches across the curved surface",
+        "parent": "asymmetrical coiled dome silhouette"
+      },
+      {
+        "text": "smooth continuous underside surface",
+        "parent": "elongated flattened muscular pad"
+      },
+      {
+        "text": "distinctly bifurcated or paired vertical projections",
+        "parent": "tapered flexible stalk extensions"
+      }
+    ]
+  },
+  "snake": {
+    "L0": [
+      "head extremity",
+      "elongated body trunk",
+      "tapered tail end"
+    ],
+    "L1": [
+      {
+        "text": "triangular or rounded blunt protrusion",
+        "parent": "head extremity"
+      },
+      {
+        "text": "continuous winding tubular volume",
+        "parent": "elongated body trunk"
+      },
+      {
+        "text": "gradually narrowing terminal point",
+        "parent": "tapered tail end"
+      }
+    ],
+    "L2": [
+      {
+        "text": "distinctly wider width than the neck junction",
+        "parent": "triangular or rounded blunt protrusion"
+      },
+      {
+        "text": "large dark eye-spot or sensory pit markings",
+        "parent": "triangular or rounded blunt protrusion"
+      },
+      {
+        "text": "repetitive high-contrast geometric skin banding",
+        "parent": "continuous winding tubular volume"
+      },
+      {
+        "text": "sinuous S-curve or coiled stacking silhouette",
+        "parent": "continuous winding tubular volume"
+      },
+      {
+        "text": "absence of visible limb or appendage protrusions",
+        "parent": "continuous winding tubular volume"
+      },
+      {
+        "text": "smooth continuous reduction in total diameter",
+        "parent": "gradually narrowing terminal point"
+      }
+    ]
+  },
+  "spider": {
+    "L0": [
+      "central body mass",
+      "peripheral limb array"
+    ],
+    "L1": [
+      {
+        "text": "bipartite rounded volume",
+        "parent": "central body mass"
+      },
+      {
+        "text": "radial elongated appendages",
+        "parent": "peripheral limb array"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large bulbous posterior abdominal sphere",
+        "parent": "bipartite rounded volume"
+      },
+      {
+        "text": "distinctly smaller compact anterior head-thorax block",
+        "parent": "bipartite rounded volume"
+      },
+      {
+        "text": "symmetrical outward-reaching thin dark lines",
+        "parent": "radial elongated appendages"
+      },
+      {
+        "text": "visible angular joints creating zig-zag silhouettes",
+        "parent": "radial elongated appendages"
+      }
+    ]
+  },
+  "squirrel": {
+    "L0": [
+      "cranial and torso volume",
+      "posterior appendage zone",
+      "lower limb base"
+    ],
+    "L1": [
+      {
+        "text": "compact rounded upper body mass",
+        "parent": "cranial and torso volume"
+      },
+      {
+        "text": "large arched plume silhouette",
+        "parent": "posterior appendage zone"
+      },
+      {
+        "text": "tapered limb segments",
+        "parent": "lower limb base"
+      }
+    ],
+    "L2": [
+      {
+        "text": "prominent triangular ear projections",
+        "parent": "compact rounded upper body mass"
+      },
+      {
+        "text": "distinct dark eye patch area",
+        "parent": "compact rounded upper body mass"
+      },
+      {
+        "text": "voluminous fuzzy outer contour",
+        "parent": "large arched plume silhouette"
+      },
+      {
+        "text": "long sweeping curve extending over the back",
+        "parent": "large arched plume silhouette"
+      },
+      {
+        "text": "visible jointed segments at the knee",
+        "parent": "tapered limb segments"
+      }
+    ]
+  },
+  "streetcar": {
+    "L0": [
+      "elongated main body volume",
+      "lower track-aligned base",
+      "upper roof connection zone"
+    ],
+    "L1": [
+      {
+        "text": "continuous low-profile rectangular tube",
+        "parent": "elongated main body volume"
+      },
+      {
+        "text": "recessed linear wheel housing",
+        "parent": "lower track-aligned base"
+      },
+      {
+        "text": "vertical pole or pantograph structure",
+        "parent": "upper roof connection zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large panoramic window bands spanning the length",
+        "parent": "continuous low-profile rectangular tube"
+      },
+      {
+        "text": "rounded or tapered front nose cone",
+        "parent": "continuous low-profile rectangular tube"
+      },
+      {
+        "text": "hidden wheel wells integrated into the side panel",
+        "parent": "recessed linear wheel housing"
+      },
+      {
+        "text": "prominent overhead contact arm reaching upward",
+        "parent": "vertical pole or pantograph structure"
+      }
+    ]
+  },
+  "sunflower": {
+    "L0": [
+      "central circular disk",
+      "outer petal halo",
+      "vertical stalk support"
+    ],
+    "L1": [
+      {
+        "text": "large flat dense circular plane",
+        "parent": "central circular disk"
+      },
+      {
+        "text": "radiating elongated triangular silhouette",
+        "parent": "outer petal halo"
+      },
+      {
+        "text": "thick straight cylindrical column",
+        "parent": "vertical stalk support"
+      }
+    ],
+    "L2": [
+      {
+        "text": "dark brown textured circular patch",
+        "parent": "large flat dense circular plane"
+      },
+      {
+        "text": "vibrant uniform yellow color field",
+        "parent": "radiating elongated triangular silhouette"
+      },
+      {
+        "text": "sharp pointed outer edges",
+        "parent": "radiating elongated triangular silhouette"
+      },
+      {
+        "text": "solid green vertical line",
+        "parent": "thick straight cylindrical column"
+      }
+    ]
+  },
+  "sweet pepper": {
+    "L0": [
+      "main fruit body",
+      "top stem junction"
+    ],
+    "L1": [
+      {
+        "text": "multi-lobed bulbous volume",
+        "parent": "main fruit body"
+      },
+      {
+        "text": "sunken central depression",
+        "parent": "top stem junction"
+      }
+    ],
+    "L2": [
+      {
+        "text": "deep vertical ridges separating rounded lobes",
+        "parent": "multi-lobed bulbous volume"
+      },
+      {
+        "text": "smooth uniform glossy skin surface",
+        "parent": "multi-lobed bulbous volume"
+      },
+      {
+        "text": "thick woody protruding central stalk",
+        "parent": "sunken central depression"
+      },
+      {
+        "text": "star-shaped leafy green crown base",
+        "parent": "sunken central depression"
+      }
+    ]
+  },
+  "table": {
+    "L0": [
+      "horizontal surface plane",
+      "vertical support structure",
+      "base footprint area"
+    ],
+    "L1": [
+      {
+        "text": "flat expansive top plate",
+        "parent": "horizontal surface plane"
+      },
+      {
+        "text": "elongated vertical column or leg arrangement",
+        "parent": "vertical support structure"
+      },
+      {
+        "text": "ground-level perimeter boundary",
+        "parent": "base footprint area"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large uniform solid-colored top surface",
+        "parent": "flat expansive top plate"
+      },
+      {
+        "text": "sharp right-angle edge silhouette",
+        "parent": "flat expansive top plate"
+      },
+      {
+        "text": "distinct vertical separation between surface and floor",
+        "parent": "elongated vertical column or leg arrangement"
+      },
+      {
+        "text": "symmetrical multi-leg vertical geometry",
+        "parent": "elongated vertical column or leg arrangement"
+      },
+      {
+        "text": "open negative space beneath the main surface",
+        "parent": "ground-level perimeter boundary"
+      }
+    ]
+  },
+  "tank": {
+    "L0": [
+      "lower track chassis",
+      "central rotating turret",
+      "forward projecting barrel"
+    ],
+    "L1": [
+      {
+        "text": "low-profile rectangular base",
+        "parent": "lower track chassis"
+      },
+      {
+        "text": "trapezoidal dome volume",
+        "parent": "central rotating turret"
+      },
+      {
+        "text": "long rigid cylindrical extension",
+        "parent": "forward projecting barrel"
+      }
+    ],
+    "L2": [
+      {
+        "text": "continuous dark tread pattern along the bottom edge",
+        "parent": "low-profile rectangular base"
+      },
+      {
+        "text": "angled flat armored plate surfaces",
+        "parent": "trapezoidal dome volume"
+      },
+      {
+        "text": "large circular hatch silhouette on top",
+        "parent": "trapezoidal dome volume"
+      },
+      {
+        "text": "tapered thickness from base to tip",
+        "parent": "long rigid cylindrical extension"
+      },
+      {
+        "text": "distinctly horizontal orientation relative to the ground",
+        "parent": "long rigid cylindrical extension"
+      }
+    ]
+  },
+  "telephone": {
+    "L0": [
+      "base housing volume",
+      "handset bridge section",
+      "interface control panel"
+    ],
+    "L1": [
+      {
+        "text": "sloped wedge-shaped platform",
+        "parent": "base housing volume"
+      },
+      {
+        "text": "elongated curved arched body",
+        "parent": "handset bridge section"
+      },
+      {
+        "text": "flat rectangular input grid",
+        "parent": "interface control panel"
+      }
+    ],
+    "L2": [
+      {
+        "text": "deep concave cradle depression on top",
+        "parent": "sloped wedge-shaped platform"
+      },
+      {
+        "text": "symmetrical rounded ends on the handle",
+        "parent": "elongated curved arched body"
+      },
+      {
+        "text": "high-contrast grid of large circular buttons",
+        "parent": "flat rectangular input grid"
+      },
+      {
+        "text": "visible coiled cord connection point",
+        "parent": "elongated curved arched body"
+      }
+    ]
+  },
+  "television": {
+    "L0": [
+      "front display surface",
+      "peripheral frame border",
+      "base support volume"
+    ],
+    "L1": [
+      {
+        "text": "large flat rectangular plane",
+        "parent": "front display surface"
+      },
+      {
+        "text": "thin uniform perimeter enclosure",
+        "parent": "peripheral frame border"
+      },
+      {
+        "text": "centralized bottom pedestal or side-mounted legs",
+        "parent": "base support volume"
+      }
+    ],
+    "L2": [
+      {
+        "text": "high-contrast dark reflective glass surface",
+        "parent": "large flat rectangular plane"
+      },
+      {
+        "text": "sharp right-angled corner silhouettes",
+        "parent": "large flat rectangular plane"
+      },
+      {
+        "text": "narrow solid-colored edge band surrounding the screen",
+        "parent": "thin uniform perimeter enclosure"
+      },
+      {
+        "text": "symmetrical wide-spread foot placement",
+        "parent": "centralized bottom pedestal or side-mounted legs"
+      },
+      {
+        "text": "low-profile horizontal footprint",
+        "parent": "centralized bottom pedestal or side-mounted legs"
+      }
+    ]
+  },
+  "tiger": {
+    "L0": [
+      "head and neck volume",
+      "elongated torso mass",
+      "lower limb support zone"
+    ],
+    "L1": [
+      {
+        "text": "rounded wide skull silhouette",
+        "parent": "head and neck volume"
+      },
+      {
+        "text": "long horizontal rectangular trunk",
+        "parent": "elongated torso mass"
+      },
+      {
+        "text": "thick muscular pillar-like limbs",
+        "parent": "lower limb support zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "high-contrast black vertical stripes on orange base",
+        "parent": "rounded wide skull silhouette"
+      },
+      {
+        "text": "prominent white patches around eyes and muzzle",
+        "parent": "rounded wide skull silhouette"
+      },
+      {
+        "text": "dense pattern of dark transverse stripes across the back",
+        "parent": "long horizontal rectangular trunk"
+      },
+      {
+        "text": "solid orange-gold coloration on lower flank",
+        "parent": "long horizontal rectangular trunk"
+      },
+      {
+        "text": "thick tapering tail with dark ringed bands",
+        "parent": "long horizontal rectangular trunk"
+      },
+      {
+        "text": "broad white underside extending to inner legs",
+        "parent": "thick muscular pillar-like limbs"
+      }
+    ]
+  },
+  "tractor": {
+    "L0": [
+      "front engine hood volume",
+      "central operator cabin zone",
+      "rear wheel and axle assembly"
+    ],
+    "L1": [
+      {
+        "text": "tapered elongated wedge shape",
+        "parent": "front engine hood volume"
+      },
+      {
+        "text": "upright glass-enclosed rectangular cage",
+        "parent": "central operator cabin zone"
+      },
+      {
+        "text": "asymmetrical large-to-small wheel pairing",
+        "parent": "rear wheel and axle assembly"
+      }
+    ],
+    "L2": [
+      {
+        "text": "narrow sloping top surface profile",
+        "parent": "tapered elongated wedge shape"
+      },
+      {
+        "text": "vertical front-facing radiator grille panel",
+        "parent": "tapered elongated wedge shape"
+      },
+      {
+        "text": "high-clearance transparent vertical side panels",
+        "parent": "upright glass-enclosed rectangular cage"
+      },
+      {
+        "text": "massive oversized rear tire diameter",
+        "parent": "asymmetrical large-to-small wheel pairing"
+      },
+      {
+        "text": "exposed deep-tread rubber pattern on rear wheels",
+        "parent": "asymmetrical large-to-small wheel pairing"
+      }
+    ]
+  },
+  "train": {
+    "L0": [
+      "leading locomotive volume",
+      "linear carriage sequence",
+      "lower track-contact zone"
+    ],
+    "L1": [
+      {
+        "text": "tapered or blunt heavy-duty front mass",
+        "parent": "leading locomotive volume"
+      },
+      {
+        "text": "elongated repetitive rectangular body units",
+        "parent": "linear carriage sequence"
+      },
+      {
+        "text": "low-profile linear rail-aligned base",
+        "parent": "lower track-contact zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large centered front-facing light cluster",
+        "parent": "tapered or blunt heavy-duty front mass"
+      },
+      {
+        "text": "continuous horizontal window bands",
+        "parent": "elongated repetitive rectangular body units"
+      },
+      {
+        "text": "uniform repeating vertical door segments",
+        "parent": "elongated repetitive rectangular body units"
+      },
+      {
+        "text": "narrow metallic horizontal rail tracks",
+        "parent": "low-profile linear rail-aligned base"
+      },
+      {
+        "text": "visible gap-bridging couplings between units",
+        "parent": "low-profile linear rail-aligned base"
+      }
+    ]
+  },
+  "trout": {
+    "L0": [
+      "elongated main body volume",
+      "dorsal fin and upper ridge zone",
+      "caudal tail and rear section"
+    ],
+    "L1": [
+      {
+        "text": "tapered spindle-shaped silhouette",
+        "parent": "elongated main body volume"
+      },
+      {
+        "text": "triangular upright fin projection",
+        "parent": "dorsal fin and upper ridge zone"
+      },
+      {
+        "text": "broad fan-shaped terminal edge",
+        "parent": "caudal tail and rear section"
+      }
+    ],
+    "L2": [
+      {
+        "text": "speckled dark spot pattern across the lateral surface",
+        "parent": "tapered spindle-shaped silhouette"
+      },
+      {
+        "text": "horizontal iridescent color band along the mid-body",
+        "parent": "tapered spindle-shaped silhouette"
+      },
+      {
+        "text": "distinctive small fleshy lobe behind the main fin",
+        "parent": "triangular upright fin projection"
+      },
+      {
+        "text": "squared-off vertical rear margin",
+        "parent": "broad fan-shaped terminal edge"
+      }
+    ]
+  },
+  "tulip": {
+    "L0": [
+      "upper floral head",
+      "central stem column",
+      "lower leaf base"
+    ],
+    "L1": [
+      {
+        "text": "closed cup-shaped rounded silhouette",
+        "parent": "upper floral head"
+      },
+      {
+        "text": "smooth elongated vertical cylinder",
+        "parent": "central stem column"
+      },
+      {
+        "text": "broad flat lance-shaped foliage",
+        "parent": "lower leaf base"
+      }
+    ],
+    "L2": [
+      {
+        "text": "symmetrical overlapping petal edges forming a blunt tip",
+        "parent": "closed cup-shaped rounded silhouette"
+      },
+      {
+        "text": "solid uniform color block within the petal bowl",
+        "parent": "closed cup-shaped rounded silhouette"
+      },
+      {
+        "text": "uninterrupted straight vertical line profile",
+        "parent": "smooth elongated vertical cylinder"
+      },
+      {
+        "text": "large sweeping curved plane attached directly to the stem",
+        "parent": "broad flat lance-shaped foliage"
+      }
+    ]
+  },
+  "turtle": {
+    "L0": [
+      "dorsal shell volume",
+      "ventral body periphery",
+      "protruding head and limb zone"
+    ],
+    "L1": [
+      {
+        "text": "domed oval upper surface",
+        "parent": "dorsal shell volume"
+      },
+      {
+        "text": "flat elongated lower perimeter",
+        "parent": "ventral body periphery"
+      },
+      {
+        "text": "tapered fleshy extensions",
+        "parent": "protruding head and limb zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "segmented polygonal plate pattern",
+        "parent": "domed oval upper surface"
+      },
+      {
+        "text": "hardened solid outer ridge edge",
+        "parent": "domed oval upper surface"
+      },
+      {
+        "text": "smooth continuous underbelly plate",
+        "parent": "flat elongated lower perimeter"
+      },
+      {
+        "text": "thick wrinkled skin texture",
+        "parent": "tapered fleshy extensions"
+      },
+      {
+        "text": "distinctly pointed snout shape",
+        "parent": "tapered fleshy extensions"
+      }
+    ]
+  },
+  "wardrobe": {
+    "L0": [
+      "main vertical storage volume",
+      "base support zone",
+      "front access interface"
+    ],
+    "L1": [
+      {
+        "text": "tall rectangular monolithic block",
+        "parent": "main vertical storage volume"
+      },
+      {
+        "text": "low-profile horizontal foundation",
+        "parent": "base support zone"
+      },
+      {
+        "text": "large planar surface coverage",
+        "parent": "front access interface"
+      }
+    ],
+    "L2": [
+      {
+        "text": "sharp vertical corner edges defining height",
+        "parent": "tall rectangular monolithic block"
+      },
+      {
+        "text": "continuous flat side panels spanning floor to top",
+        "parent": "tall rectangular monolithic block"
+      },
+      {
+        "text": "recessed or flush horizontal bottom ledge",
+        "parent": "low-profile horizontal foundation"
+      },
+      {
+        "text": "vertical seam lines dividing the front face",
+        "parent": "large planar surface coverage"
+      },
+      {
+        "text": "large uniform rectangular door panels",
+        "parent": "large planar surface coverage"
+      }
+    ]
+  },
+  "whale": {
+    "L0": [
+      "massive dorsal body volume",
+      "extended head and jaw zone",
+      "broad horizontal tail section"
+    ],
+    "L1": [
+      {
+        "text": "tapered elongated cylindrical torso",
+        "parent": "massive dorsal body volume"
+      },
+      {
+        "text": "blunt rounded frontal protrusion",
+        "parent": "extended head and jaw zone"
+      },
+      {
+        "text": "wide triangular lateral flukes",
+        "parent": "broad horizontal tail section"
+      }
+    ],
+    "L2": [
+      {
+        "text": "prominent central ridge along the back",
+        "parent": "tapered elongated cylindrical torso"
+      },
+      {
+        "text": "small triangular fin protruding from the mid-back",
+        "parent": "tapered elongated cylindrical torso"
+      },
+      {
+        "text": "smooth curved transition from forehead to mouth",
+        "parent": "blunt rounded frontal protrusion"
+      },
+      {
+        "text": "distinct horizontal split line across the tail",
+        "parent": "wide triangular lateral flukes"
+      },
+      {
+        "text": "sharp pointed tips on the outer edges of the tail",
+        "parent": "wide triangular lateral flukes"
+      }
+    ]
+  },
+  "willow tree": {
+    "L0": [
+      "central trunk volume",
+      "outer canopy mass",
+      "peripheral foliage fringe"
+    ],
+    "L1": [
+      {
+        "text": "thick vertical central pillar",
+        "parent": "central trunk volume"
+      },
+      {
+        "text": "broad rounded dome silhouette",
+        "parent": "outer canopy mass"
+      },
+      {
+        "text": "downward sweeping linear curtains",
+        "parent": "peripheral foliage fringe"
+      }
+    ],
+    "L2": [
+      {
+        "text": "rough textured dark grey vertical surface",
+        "parent": "thick vertical central pillar"
+      },
+      {
+        "text": "dense uniform light green rounded mass",
+        "parent": "broad rounded dome silhouette"
+      },
+      {
+        "text": "long vertical light-reflecting leaf strands",
+        "parent": "downward sweeping linear curtains"
+      },
+      {
+        "text": "tapered pointed tips extending toward the ground",
+        "parent": "downward sweeping linear curtains"
+      }
+    ]
+  },
+  "wolf": {
+    "L0": [
+      "cranial head volume",
+      "torso and shoulder mass",
+      "lower limb and tail structure"
+    ],
+    "L1": [
+      {
+        "text": "elongated wedge-shaped profile",
+        "parent": "cranial head volume"
+      },
+      {
+        "text": "broad muscular chest and back slope",
+        "parent": "torso and shoulder mass"
+      },
+      {
+        "text": "straight vertical leg alignment",
+        "parent": "lower limb and tail structure"
+      },
+      {
+        "text": "thick low-hanging tail volume",
+        "parent": "lower limb and tail structure"
+      }
+    ],
+    "L2": [
+      {
+        "text": "erect triangular ear silhouette",
+        "parent": "elongated wedge-shaped profile"
+      },
+      {
+        "text": "prominent light-colored muzzle patch",
+        "parent": "elongated wedge-shaped profile"
+      },
+      {
+        "text": "dense coarse fur texture creating a wide neck outline",
+        "parent": "broad muscular chest and back slope"
+      },
+      {
+        "text": "long straight limbs with large paw silhouettes",
+        "parent": "straight vertical leg alignment"
+      },
+      {
+        "text": "thick bushy tail extending downward",
+        "parent": "thick low-hanging tail volume"
+      }
+    ]
+  },
+  "woman": {
+    "L0": [
+      "upper torso and head zone",
+      "central pelvic and hip volume",
+      "lower limb extension zone"
+    ],
+    "L1": [
+      {
+        "text": "tapered shoulder-to-waist silhouette",
+        "parent": "upper torso and head zone"
+      },
+      {
+        "text": "curved lateral hip protrusion",
+        "parent": "central pelvic and hip volume"
+      },
+      {
+        "text": "tapered elongated vertical columns",
+        "parent": "lower limb extension zone"
+      }
+    ],
+    "L2": [
+      {
+        "text": "rounded cranial volume with variable hair mass",
+        "parent": "tapered shoulder-to-waist silhouette"
+      },
+      {
+        "text": "narrow waist-to-shoulder ratio profile",
+        "parent": "tapered shoulder-to-waist silhouette"
+      },
+      {
+        "text": "pronounced lateral curvature at the mid-section",
+        "parent": "curved lateral hip protrusion"
+      },
+      {
+        "text": "smooth transition from torso to upper leg",
+        "parent": "curved lateral hip protrusion"
+      },
+      {
+        "text": "gradual narrowing from thigh to ankle",
+        "parent": "tapered elongated vertical columns"
+      },
+      {
+        "text": "symmetrical dual-column stance",
+        "parent": "tapered elongated vertical columns"
+      }
+    ]
+  },
+  "worm": {
+    "L0": [
+      "anterior tapered end",
+      "elongated central body mass",
+      "posterior rounded terminus"
+    ],
+    "L1": [
+      {
+        "text": "pointed conical silhouette",
+        "parent": "anterior tapered end"
+      },
+      {
+        "text": "uniform cylindrical tube shape",
+        "parent": "elongated central body mass"
+      },
+      {
+        "text": "blunt hemispherical profile",
+        "parent": "posterior rounded terminus"
+      }
+    ],
+    "L2": [
+      {
+        "text": "smooth continuous surface without protrusions",
+        "parent": "pointed conical silhouette"
+      },
+      {
+        "text": "translucent skin texture showing internal dark mass",
+        "parent": "uniform cylindrical tube shape"
+      },
+      {
+        "text": "faint transverse ring-like shadows",
+        "parent": "uniform cylindrical tube shape"
+      },
+      {
+        "text": "lack of distinct appendages or limbs",
+        "parent": "blunt hemispherical profile"
+      }
+    ]
+  }
+}

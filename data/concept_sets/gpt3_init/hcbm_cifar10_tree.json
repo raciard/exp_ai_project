@@ -1,0 +1,423 @@
+{
+  "airplane": {
+    "L0": [
+      "fuselage",
+      "lifting_surfaces"
+    ],
+    "L1": [
+      {
+        "text": "elongated cylindrical tube shape",
+        "parent": "fuselage"
+      },
+      {
+        "text": "tapered pointed nose cone",
+        "parent": "fuselage"
+      },
+      {
+        "text": "broad flat horizontal wings",
+        "parent": "lifting_surfaces"
+      },
+      {
+        "text": "vertical triangular tail fin",
+        "parent": "lifting_surfaces"
+      }
+    ],
+    "L2": [
+      {
+        "text": "continuous line of small dark window squares along the side",
+        "parent": "elongated cylindrical tube shape"
+      },
+      {
+        "text": "sharp conical projection at the front",
+        "parent": "tapered pointed nose cone"
+      },
+      {
+        "text": "large circular engine pods suspended beneath the wing surface",
+        "parent": "broad flat horizontal wings"
+      },
+      {
+        "text": "swept-back triangular profile extending upward",
+        "parent": "vertical triangular tail fin"
+      }
+    ]
+  },
+  "automobile": {
+    "L0": [
+      "passenger vehicle"
+    ],
+    "L1": [
+      {
+        "text": "sloped aerodynamic front hood",
+        "parent": "passenger vehicle"
+      },
+      {
+        "text": "enclosed central cabin volume",
+        "parent": "passenger vehicle"
+      },
+      {
+        "text": "low-profile chassis with four corner wheels",
+        "parent": "passenger vehicle"
+      }
+    ],
+    "L2": [
+      {
+        "text": "horizontal rectangular headlight clusters",
+        "parent": "sloped aerodynamic front hood"
+      },
+      {
+        "text": "large transparent glass panels on sides and rear",
+        "parent": "enclosed central cabin volume"
+      },
+      {
+        "text": "continuous curved roofline silhouette",
+        "parent": "enclosed central cabin volume"
+      },
+      {
+        "text": "circular dark rubber tire voids at base corners",
+        "parent": "low-profile chassis with four corner wheels"
+      },
+      {
+        "text": "symmetrical side door panels with horizontal handles",
+        "parent": "enclosed central cabin volume"
+      }
+    ]
+  },
+  "bird": {
+    "L0": [
+      "avian body"
+    ],
+    "L1": [
+      {
+        "text": "tapered oval central torso",
+        "parent": "avian body"
+      },
+      {
+        "text": "triangular protruding head and neck",
+        "parent": "avian body"
+      },
+      {
+        "text": "extended lateral wing spans",
+        "parent": "avian body"
+      },
+      {
+        "text": "thin vertical lower appendages",
+        "parent": "avian body"
+      }
+    ],
+    "L2": [
+      {
+        "text": "smooth rounded belly volume",
+        "parent": "tapered oval central torso"
+      },
+      {
+        "text": "sharp pointed facial protrusion",
+        "parent": "triangular protruding head and neck"
+      },
+      {
+        "text": "broad flat surface area with layered edge texture",
+        "parent": "extended lateral wing spans"
+      },
+      {
+        "text": "high-contrast color patch on wing leading edge",
+        "parent": "extended lateral wing spans"
+      },
+      {
+        "text": "segmented thin vertical lines",
+        "parent": "thin vertical lower appendages"
+      }
+    ]
+  },
+  "cat": {
+    "L0": [
+      "feline body"
+    ],
+    "L1": [
+      {
+        "text": "triangular pointed cranial silhouette",
+        "parent": "feline body"
+      },
+      {
+        "text": "compact curved torso volume",
+        "parent": "feline body"
+      },
+      {
+        "text": "elongated tapering tail extension",
+        "parent": "feline body"
+      }
+    ],
+    "L2": [
+      {
+        "text": "two distinct upright pointed ear peaks",
+        "parent": "triangular pointed cranial silhouette"
+      },
+      {
+        "text": "low-set horizontal muzzle patch",
+        "parent": "triangular pointed cranial silhouette"
+      },
+      {
+        "text": "arched spine silhouette when standing",
+        "parent": "compact curved torso volume"
+      },
+      {
+        "text": "tucked limb positioning near the chest",
+        "parent": "compact curved torso volume"
+      },
+      {
+        "text": "flexible serpentine curve shape",
+        "parent": "elongated tapering tail extension"
+      }
+    ]
+  },
+  "deer": {
+    "L0": [
+      "quadrupedal body"
+    ],
+    "L1": [
+      {
+        "text": "slender elongated neck and head silhouette",
+        "parent": "quadrupedal body"
+      },
+      {
+        "text": "compact muscular torso with thin limbs",
+        "parent": "quadrupedal body"
+      },
+      {
+        "text": "upward-branching cranial protrusions",
+        "parent": "quadrupedal body"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large oval-shaped ears positioned at the top of the head",
+        "parent": "slender elongated neck and head silhouette"
+      },
+      {
+        "text": "tapered muzzle area with dark nose patch",
+        "parent": "slender elongated neck and head silhouette"
+      },
+      {
+        "text": "solid tan or brown coat covering the side profile",
+        "parent": "compact muscular torso with thin limbs"
+      },
+      {
+        "text": "distinct white patch on the underside of the tail",
+        "parent": "compact muscular torso with thin limbs"
+      },
+      {
+        "text": "symmetrical multi-pronged antler structure",
+        "parent": "upward-branching cranial protrusions"
+      }
+    ]
+  },
+  "dog": {
+    "L0": [
+      "quadrupedal body"
+    ],
+    "L1": [
+      {
+        "text": "upright triangular or drooping ear silhouettes",
+        "parent": "quadrupedal body"
+      },
+      {
+        "text": "elongated horizontal torso with distinct neck",
+        "parent": "quadrupedal body"
+      },
+      {
+        "text": "articulated four-legged stance",
+        "parent": "quadrupedal body"
+      },
+      {
+        "text": "projecting posterior tail volume",
+        "parent": "quadrupedal body"
+      }
+    ],
+    "L2": [
+      {
+        "text": "symmetrical pair of soft-edged head appendages",
+        "parent": "upright triangular or drooping ear silhouettes"
+      },
+      {
+        "text": "tapered transition from thick chest to narrow waist",
+        "parent": "elongated horizontal torso with distinct neck"
+      },
+      {
+        "text": "visible jointed limb segments with rounded paws",
+        "parent": "articulated four-legged stance"
+      },
+      {
+        "text": "distinctive brush-like or curved mass extending from the rear",
+        "parent": "projecting posterior tail volume"
+      },
+      {
+        "text": "darkened muzzle area contrasting with facial fur",
+        "parent": "upright triangular or drooping ear silhouettes"
+      }
+    ]
+  },
+  "frog": {
+    "L0": [
+      "amphibious body"
+    ],
+    "L1": [
+      {
+        "text": "triangular head with protruding lateral masses",
+        "parent": "amphibious body"
+      },
+      {
+        "text": "compact hunched torso silhouette",
+        "parent": "amphibious body"
+      },
+      {
+        "text": "folded multi-segment limb structures",
+        "parent": "amphibious body"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large circular dark patches behind eye position",
+        "parent": "triangular head with protruding lateral masses"
+      },
+      {
+        "text": "bulging hemispherical eye shapes on top of head",
+        "parent": "triangular head with protruding lateral masses"
+      },
+      {
+        "text": "smooth continuous convex arched back",
+        "parent": "compact hunched torso silhouette"
+      },
+      {
+        "text": "distinctly long angular rear leg segments",
+        "parent": "folded multi-segment limb structures"
+      },
+      {
+        "text": "wide flattened foot pads at limb extremities",
+        "parent": "folded multi-segment limb structures"
+      }
+    ]
+  },
+  "horse": {
+    "L0": [
+      "quadrupedal body"
+    ],
+    "L1": [
+      {
+        "text": "elongated arched neck silhouette",
+        "parent": "quadrupedal body"
+      },
+      {
+        "text": "bulky muscular torso mass",
+        "parent": "quadrupedal body"
+      },
+      {
+        "text": "thin vertical limb structure",
+        "parent": "quadrupedal body"
+      }
+    ],
+    "L2": [
+      {
+        "text": "long flowing hair patch along the upper neck ridge",
+        "parent": "elongated arched neck silhouette"
+      },
+      {
+        "text": "prominent triangular ear shapes at the top of the head",
+        "parent": "elongated arched neck silhouette"
+      },
+      {
+        "text": "large rounded hindquarter volume",
+        "parent": "bulky muscular torso mass"
+      },
+      {
+        "text": "long trailing hair tuft extending from the rear",
+        "parent": "bulky muscular torso mass"
+      },
+      {
+        "text": "distinctly straight and slender leg profile",
+        "parent": "thin vertical limb structure"
+      }
+    ]
+  },
+  "ship": {
+    "L0": [
+      "hull",
+      "superstructure"
+    ],
+    "L1": [
+      {
+        "text": "elongated tapered wedge base",
+        "parent": "hull"
+      },
+      {
+        "text": "vertical tiered block assembly",
+        "parent": "superstructure"
+      },
+      {
+        "text": "flat horizontal deck plane",
+        "parent": "hull"
+      }
+    ],
+    "L2": [
+      {
+        "text": "sharp pointed forward prow silhouette",
+        "parent": "elongated tapered wedge base"
+      },
+      {
+        "text": "distinct waterline color contrast band",
+        "parent": "elongated tapered wedge base"
+      },
+      {
+        "text": "stacked rectangular levels with window rows",
+        "parent": "vertical tiered block assembly"
+      },
+      {
+        "text": "prominent vertical chimney or mast protrusion",
+        "parent": "vertical tiered block assembly"
+      },
+      {
+        "text": "expansive open flat surface area",
+        "parent": "flat horizontal deck plane"
+      }
+    ]
+  },
+  "truck": {
+    "L0": [
+      "front cabin section",
+      "rear cargo bed section"
+    ],
+    "L1": [
+      {
+        "text": "elevated rectangular cabin silhouette",
+        "parent": "front cabin section"
+      },
+      {
+        "text": "low-profile horizontal platform",
+        "parent": "rear cargo bed section"
+      },
+      {
+        "text": "high-clearance wheel housing",
+        "parent": "front cabin section"
+      }
+    ],
+    "L2": [
+      {
+        "text": "large vertical windshield pane",
+        "parent": "elevated rectangular cabin silhouette"
+      },
+      {
+        "text": "prominent front-facing horizontal grille panel",
+        "parent": "elevated rectangular cabin silhouette"
+      },
+      {
+        "text": "deep open rectangular storage volume",
+        "parent": "low-profile horizontal platform"
+      },
+      {
+        "text": "distinct vertical side-wall panels",
+        "parent": "low-profile horizontal platform"
+      },
+      {
+        "text": "large circular black tire voids",
+        "parent": "high-clearance wheel housing"
+      }
+    ]
+  }
+}

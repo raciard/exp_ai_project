@@ -1,0 +1,238 @@
+anterior grasping zone
+anterior head and shield zone
+anterior head region
+anterior head segment
+anterior sensory protrusion zone
+anterior tapered end
+apical depression zone
+apical indentation point
+asymmetrical main body disc
+backrest support volume
+basal foliage mass
+base attachment zone
+base footprint area
+base foundation zone
+base housing volume
+base pedestal
+base perimeter
+base support area
+base support structure
+base support volume
+base support zone
+base transition zone
+broad cranial mass
+broad horizontal tail section
+broad petal canopy
+bulky head and torso volume
+caudal tail and rear section
+caudal tail extremity
+central armored torso
+central bloom volume
+central body axis
+central body mass
+central circular disk
+central core volume
+central cutting deck volume
+central cylindrical body
+central cylindrical body volume
+central disc body
+central display surface
+central elevated keep
+central elongated body volume
+central floral display volume
+central frame triangle
+central operator cabin zone
+central pelvic and hip volume
+central reproductive core
+central rotating turret
+central seating surface
+central stalk volume
+central stem column
+central support column
+central surface plane
+central thoracic volume
+central torso and arm volume
+central torso mass
+central trunk volume
+central vertical trunk
+compact cylindrical torso
+cranial and torso volume
+dorsal fin and upper ridge zone
+dorsal hump volume
+dorsal ocular zone
+dorsal protrusion zone
+dorsal shell volume
+dorsal spike volume
+dorsal spiral volume
+dorsal upper body section
+dual wheel assembly
+elevated horizontal span
+elevated horizontal surface zone
+elevated tail section
+elongated body trunk
+elongated central body mass
+elongated cranial volume
+elongated head region
+elongated main body volume
+elongated neck and head section
+elongated segmented body
+elongated torso mass
+enclosing perimeter walls
+expansive canopy volume
+extended head and jaw zone
+extended limb structure
+extended tail appendage
+facial head region
+foreground ground plane
+forward projecting barrel
+front access interface
+front display surface
+front engine hood volume
+front engine hood zone
+front fascia zone
+front head and neck region
+front steering assembly
+frontal appendage pair
+ground surface layer
+ground-level foundation zone
+handset bridge section
+head and facial volume
+head and neck volume
+head and thorax block
+head extremity
+head-end vertical volume
+heavy limb base
+horizon boundary
+horizontal surface plane
+interface control panel
+interior concave basin
+lateral boundary zone
+lateral fin zones
+lateral handle appendage
+lateral leg and appendage zone
+lateral limb array
+lateral limb zone
+lateral mid-body volume
+lateral wing surface
+leading locomotive volume
+linear carriage sequence
+longitudinal corridor
+lower base platform
+lower body and hip region
+lower bulbous body volume
+lower ground contact zone
+lower leaf base
+lower leg and stance volume
+lower limb and base zone
+lower limb and head zone
+lower limb and pelvic volume
+lower limb and stance zone
+lower limb and tail structure
+lower limb and torso base
+lower limb support zone
+lower propulsion base
+lower root flare zone
+lower support structure
+lower track chassis
+lower track-aligned base
+lower track-contact zone
+lower trunk base
+lower wheel and skirt zone
+lower wing margin
+main body volume
+main fruit body
+main key-array surface
+main trunk structure
+main vertical storage volume
+main vessel body
+massive central torso volume
+massive dorsal body volume
+massive lower hip and thigh zone
+mid-ground horizon line
+mid-level trunk zone
+mid-section branch structure
+outer boundary frame
+outer canopy mass
+outer perimeter rim
+outer petal halo
+outer wall perimeter
+passenger cabin volume
+paved surface plane
+peripheral base frame
+peripheral edge zone
+peripheral fin fringe
+peripheral foliage fringe
+peripheral frame border
+peripheral limb array
+posterior appendage zone
+posterior fan tail
+posterior limb and tail section
+posterior rounded terminus
+posterior tail section
+posterior tail volume
+posterior wing cover section
+primary facade wall
+protruding head and limb zone
+radial indicator assembly
+rear connection zone
+rear extremity zone
+rear handle and control structure
+rear open bed section
+rear propulsion zone
+rear wheel and axle assembly
+roof volume
+rounded central body volume
+rounded head profile
+rounded torso volume
+seating surface volume
+segmented abdomen volume
+shoreline interface
+slender vertical stem
+sloping flank mass
+spherical main body
+steering and seating interface
+stem attachment point
+supporting stem structure
+surface expanse
+surface texture field
+surrounding foliage zone
+tapered head region
+tapered main body volume
+tapered posterior appendage
+tapered posterior extremity
+tapered tail end
+terminal tail section
+thick tapering tail base
+thin trailing appendage
+top attachment point
+top closure surface
+top crown termination
+top stem junction
+torso and limb mass
+torso and midsection mass
+torso and shoulder mass
+underlying shadow base
+upper backrest volume
+upper canopy crown
+upper canopy volume
+upper cap volume
+upper constricted neck zone
+upper floral head
+upper head and shoulder volume
+upper light-diffusing volume
+upper narrow neck zone
+upper nose cone volume
+upper peak volume
+upper roof connection zone
+upper sky volume
+upper torso and head volume
+upper torso and head zone
+upper wing surface
+ventral body periphery
+ventral fleshy base
+ventral support zone
+ventral underside surface
+vertical stalk support
+vertical support structure
+vertical tower shaft
+vertical tower structures

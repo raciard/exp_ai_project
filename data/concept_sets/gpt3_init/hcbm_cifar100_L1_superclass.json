@@ -1,0 +1,530 @@
+{
+    "apple": [
+        "edible",
+        "food",
+        "fruit",
+        "plant"
+    ],
+    "aquarium fish": [
+        "animal",
+        "fish",
+        "vertebrate"
+    ],
+    "baby": [
+        "child",
+        "human",
+        "infant",
+        "person"
+    ],
+    "bear": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "beaver": [
+        "animal",
+        "mammal",
+        "rodent"
+    ],
+    "bed": [
+        "furniture",
+        "item",
+        "object"
+    ],
+    "bee": [
+        "animal",
+        "arthropod",
+        "insect",
+        "invertebrate"
+    ],
+    "beetle": [
+        "animal",
+        "insect",
+        "invertebrate"
+    ],
+    "bicycle": [
+        "mode of transportation",
+        "object",
+        "transportation device",
+        "vehicle"
+    ],
+    "bottle": [
+        "container",
+        "object",
+        "vessel"
+    ],
+    "bowl": [
+        "container",
+        "dish",
+        "object"
+    ],
+    "boy": [
+        "child",
+        "human",
+        "person"
+    ],
+    "bridge": [
+        "building",
+        "construction",
+        "object",
+        "structure"
+    ],
+    "bus": [
+        "object",
+        "transportation",
+        "vehicle"
+    ],
+    "butterfly": [
+        "animal",
+        "arthropod",
+        "insect",
+        "invertebrate"
+    ],
+    "camel": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "can": [
+        "container",
+        "item",
+        "object"
+    ],
+    "castle": [
+        "building",
+        "fortification",
+        "fortress",
+        "structure"
+    ],
+    "caterpillar": [
+        "animal",
+        "insect",
+        "invertebrate"
+    ],
+    "cattle": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "chair": [
+        "furniture",
+        "item",
+        "object"
+    ],
+    "chimpanzee": [
+        "animal",
+        "ape",
+        "mammal",
+        "primate"
+    ],
+    "clock": [
+        "device",
+        "object",
+        "timepiece"
+    ],
+    "cloud": [
+        "atmosphere",
+        "meteorology",
+        "sky",
+        "weather"
+    ],
+    "cockroach": [
+        "animal",
+        "arthropod",
+        "insect",
+        "invertebrate"
+    ],
+    "couch": [
+        "furniture",
+        "item",
+        "object"
+    ],
+    "crab": [
+        "animal",
+        "crustacean",
+        "invertebrate"
+    ],
+    "crocodile": [
+        "animal",
+        "reptile",
+        "vertebrate"
+    ],
+    "cup": [
+        "container",
+        "object",
+        "vessel"
+    ],
+    "dinosaur": [
+        "animal",
+        "reptile",
+        "vertebrate"
+    ],
+    "dolphin": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "elephant": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "flatfish": [
+        "animal",
+        "fish",
+        "vertebrate"
+    ],
+    "forest": [
+        "biome",
+        "ecosystem",
+        "landmass",
+        "natural feature",
+        "vegetation"
+    ],
+    "fox": [
+        "animal",
+        "carnivore",
+        "mammal",
+        "vertebrate"
+    ],
+    "girl": [
+        "human",
+        "individual",
+        "person"
+    ],
+    "hamster": [
+        "animal",
+        "mammal",
+        "rodent"
+    ],
+    "house": [
+        "building",
+        "dwelling",
+        "object",
+        "structure"
+    ],
+    "kangaroo": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "keyboard": [
+        "device",
+        "electronic device",
+        "instrument",
+        "object"
+    ],
+    "lamp": [
+        "furniture",
+        "light fixture",
+        "lighting fixture",
+        "object"
+    ],
+    "lawn mower": [
+        "equipment",
+        "machine",
+        "tool"
+    ],
+    "leopard": [
+        "animal",
+        "carnivore",
+        "mammal"
+    ],
+    "lion": [
+        "animal",
+        "carnivore",
+        "mammal"
+    ],
+    "lizard": [
+        "animal",
+        "reptile",
+        "vertebrate"
+    ],
+    "lobster": [
+        "animal",
+        "crustacean",
+        "invertebrate",
+        "seafood"
+    ],
+    "man": [
+        "adult",
+        "human",
+        "organism",
+        "person"
+    ],
+    "maple tree": [
+        "organism",
+        "plant",
+        "tree"
+    ],
+    "motorcycle": [
+        "motorized vehicle",
+        "transportation device",
+        "vehicle"
+    ],
+    "mountain": [
+        "geographical feature",
+        "landform",
+        "natural feature"
+    ],
+    "mouse": [
+        "animal",
+        "mammal",
+        "rodent"
+    ],
+    "mushroom": [
+        "fungus",
+        "organism",
+        "plant"
+    ],
+    "oak tree": [
+        "organism",
+        "plant",
+        "tree"
+    ],
+    "orange": [
+        "food",
+        "fruit",
+        "plant"
+    ],
+    "orchid": [
+        "flower",
+        "organism",
+        "plant"
+    ],
+    "otter": [
+        "animal",
+        "carnivore",
+        "mammal",
+        "vertebrate"
+    ],
+    "palm tree": [
+        "organism",
+        "plant",
+        "tree"
+    ],
+    "pear": [
+        "fruit",
+        "organism",
+        "plant"
+    ],
+    "pickup truck": [
+        "automobile",
+        "truck",
+        "vehicle"
+    ],
+    "pine tree": [
+        "organism",
+        "plant",
+        "tree"
+    ],
+    "plain": [
+        "basic",
+        "clear",
+        "simple",
+        "unadorned"
+    ],
+    "plate": [
+        "container",
+        "dish",
+        "object"
+    ],
+    "poppy": [
+        "flower",
+        "organism",
+        "plant"
+    ],
+    "porcupine": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "possum": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "rabbit": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "raccoon": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "ray": [
+        "animal",
+        "fish",
+        "vertebrate"
+    ],
+    "road": [
+        "infrastructure",
+        "path",
+        "street",
+        "structure",
+        "way"
+    ],
+    "rocket": [
+        "aerospace technology",
+        "object",
+        "vehicle"
+    ],
+    "rose": [
+        "flower",
+        "organism",
+        "plant"
+    ],
+    "sea": [
+        "body of water",
+        "environment",
+        "ocean",
+        "water"
+    ],
+    "seal": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "shark": [
+        "animal",
+        "fish",
+        "vertebrate"
+    ],
+    "shrew": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "skunk": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "skyscraper": [
+        "building",
+        "object",
+        "structure"
+    ],
+    "snail": [
+        "animal",
+        "invertebrate"
+    ],
+    "snake": [
+        "animal",
+        "reptile",
+        "vertebrate"
+    ],
+    "spider": [
+        "animal",
+        "arachnid",
+        "invertebrate"
+    ],
+    "squirrel": [
+        "animal",
+        "mammal",
+        "rodent",
+        "vertebrate"
+    ],
+    "streetcar": [
+        "object",
+        "transportation",
+        "vehicle"
+    ],
+    "sunflower": [
+        "flower",
+        "organism",
+        "plant"
+    ],
+    "sweet pepper": [
+        "food",
+        "plant",
+        "vegetable"
+    ],
+    "table": [
+        "furniture",
+        "item",
+        "object",
+        "surface"
+    ],
+    "tank": [
+        "container",
+        "object",
+        "vehicle"
+    ],
+    "telephone": [
+        "communication device",
+        "electronic device",
+        "object",
+        "technology"
+    ],
+    "television": [
+        "appliance",
+        "electronic device",
+        "object",
+        "technology"
+    ],
+    "tiger": [
+        "animal",
+        "carnivore",
+        "mammal"
+    ],
+    "tractor": [
+        "equipment",
+        "machine",
+        "vehicle"
+    ],
+    "train": [
+        "mode of transportation",
+        "object",
+        "transportation",
+        "vehicle"
+    ],
+    "trout": [
+        "animal",
+        "fish",
+        "vertebrate"
+    ],
+    "tulip": [
+        "flower",
+        "organism",
+        "plant"
+    ],
+    "turtle": [
+        "animal",
+        "reptile",
+        "vertebrate"
+    ],
+    "wardrobe": [
+        "container",
+        "furniture",
+        "object",
+        "storage"
+    ],
+    "whale": [
+        "animal",
+        "mammal",
+        "vertebrate"
+    ],
+    "willow tree": [
+        "organism",
+        "plant",
+        "tree"
+    ],
+    "wolf": [
+        "animal",
+        "carnivore",
+        "mammal"
+    ],
+    "woman": [
+        "adult",
+        "human",
+        "person"
+    ],
+    "worm": [
+        "animal",
+        "invertebrate",
+        "organism"
+    ]
+}

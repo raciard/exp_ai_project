@@ -1,0 +1,28 @@
+quadrupedal body
+lifting_surfaces
+quadrupedal body
+feline body
+amphibious body
+quadrupedal body
+front cabin section
+quadrupedal body
+fuselage
+hull
+feline body
+passenger vehicle
+avian body
+hull
+amphibious body
+front cabin section
+rear cargo bed section
+quadrupedal body
+passenger vehicle
+avian body
+fuselage
+quadrupedal body
+avian body
+feline body
+avian body
+quadrupedal body
+superstructure
+lifting_surfaces
