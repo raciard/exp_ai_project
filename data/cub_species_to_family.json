@@ -1,0 +1,802 @@
+{
+  "Black footed Albatross": {
+    "family": "Albatross",
+    "family_idx": 0
+  },
+  "Laysan Albatross": {
+    "family": "Albatross",
+    "family_idx": 0
+  },
+  "Sooty Albatross": {
+    "family": "Albatross",
+    "family_idx": 0
+  },
+  "Groove billed Ani": {
+    "family": "Ani",
+    "family_idx": 1
+  },
+  "Crested Auklet": {
+    "family": "Auklet",
+    "family_idx": 2
+  },
+  "Least Auklet": {
+    "family": "Auklet",
+    "family_idx": 2
+  },
+  "Parakeet Auklet": {
+    "family": "Auklet",
+    "family_idx": 2
+  },
+  "Rhinoceros Auklet": {
+    "family": "Auklet",
+    "family_idx": 2
+  },
+  "Brewer Blackbird": {
+    "family": "Blackbird",
+    "family_idx": 3
+  },
+  "Red winged Blackbird": {
+    "family": "Blackbird",
+    "family_idx": 3
+  },
+  "Rusty Blackbird": {
+    "family": "Blackbird",
+    "family_idx": 3
+  },
+  "Yellow headed Blackbird": {
+    "family": "Blackbird",
+    "family_idx": 3
+  },
+  "Bobolink": {
+    "family": "Bobolink",
+    "family_idx": 4
+  },
+  "Indigo Bunting": {
+    "family": "Bunting",
+    "family_idx": 5
+  },
+  "Lazuli Bunting": {
+    "family": "Bunting",
+    "family_idx": 5
+  },
+  "Painted Bunting": {
+    "family": "Bunting",
+    "family_idx": 5
+  },
+  "Cardinal": {
+    "family": "Cardinal",
+    "family_idx": 6
+  },
+  "Spotted Catbird": {
+    "family": "Catbird",
+    "family_idx": 7
+  },
+  "Gray Catbird": {
+    "family": "Catbird",
+    "family_idx": 7
+  },
+  "Yellow breasted Chat": {
+    "family": "Chat",
+    "family_idx": 8
+  },
+  "Eastern Towhee": {
+    "family": "Towhee",
+    "family_idx": 59
+  },
+  "Chuck will Widow": {
+    "family": "Widow",
+    "family_idx": 65
+  },
+  "Brandt Cormorant": {
+    "family": "Cormorant",
+    "family_idx": 9
+  },
+  "Red faced Cormorant": {
+    "family": "Cormorant",
+    "family_idx": 9
+  },
+  "Pelagic Cormorant": {
+    "family": "Cormorant",
+    "family_idx": 9
+  },
+  "Bronzed Cowbird": {
+    "family": "Cowbird",
+    "family_idx": 10
+  },
+  "Shiny Cowbird": {
+    "family": "Cowbird",
+    "family_idx": 10
+  },
+  "Brown Creeper": {
+    "family": "Creeper",
+    "family_idx": 11
+  },
+  "American Crow": {
+    "family": "Crow",
+    "family_idx": 12
+  },
+  "Fish Crow": {
+    "family": "Crow",
+    "family_idx": 12
+  },
+  "Black billed Cuckoo": {
+    "family": "Cuckoo",
+    "family_idx": 13
+  },
+  "Mangrove Cuckoo": {
+    "family": "Cuckoo",
+    "family_idx": 13
+  },
+  "Yellow billed Cuckoo": {
+    "family": "Cuckoo",
+    "family_idx": 13
+  },
+  "Gray crowned Rosy Finch": {
+    "family": "Finch",
+    "family_idx": 14
+  },
+  "Purple Finch": {
+    "family": "Finch",
+    "family_idx": 14
+  },
+  "Northern Flicker": {
+    "family": "Flicker",
+    "family_idx": 15
+  },
+  "Acadian Flycatcher": {
+    "family": "Flycatcher",
+    "family_idx": 16
+  },
+  "Great Crested Flycatcher": {
+    "family": "Flycatcher",
+    "family_idx": 16
+  },
+  "Least Flycatcher": {
+    "family": "Flycatcher",
+    "family_idx": 16
+  },
+  "Olive sided Flycatcher": {
+    "family": "Flycatcher",
+    "family_idx": 16
+  },
+  "Scissor tailed Flycatcher": {
+    "family": "Flycatcher",
+    "family_idx": 16
+  },
+  "Vermilion Flycatcher": {
+    "family": "Flycatcher",
+    "family_idx": 16
+  },
+  "Yellow bellied Flycatcher": {
+    "family": "Flycatcher",
+    "family_idx": 16
+  },
+  "Frigatebird": {
+    "family": "Frigatebird",
+    "family_idx": 17
+  },
+  "Northern Fulmar": {
+    "family": "Fulmar",
+    "family_idx": 18
+  },
+  "Gadwall": {
+    "family": "Gadwall",
+    "family_idx": 19
+  },
+  "American Goldfinch": {
+    "family": "Goldfinch",
+    "family_idx": 21
+  },
+  "European Goldfinch": {
+    "family": "Goldfinch",
+    "family_idx": 21
+  },
+  "Boat tailed Grackle": {
+    "family": "Grackle",
+    "family_idx": 22
+  },
+  "Eared Grebe": {
+    "family": "Grebe",
+    "family_idx": 23
+  },
+  "Horned Grebe": {
+    "family": "Grebe",
+    "family_idx": 23
+  },
+  "Pied billed Grebe": {
+    "family": "Grebe",
+    "family_idx": 23
+  },
+  "Western Grebe": {
+    "family": "Grebe",
+    "family_idx": 23
+  },
+  "Blue Grosbeak": {
+    "family": "Grosbeak",
+    "family_idx": 24
+  },
+  "Evening Grosbeak": {
+    "family": "Grosbeak",
+    "family_idx": 24
+  },
+  "Pine Grosbeak": {
+    "family": "Grosbeak",
+    "family_idx": 24
+  },
+  "Rose breasted Grosbeak": {
+    "family": "Grosbeak",
+    "family_idx": 24
+  },
+  "Pigeon Guillemot": {
+    "family": "Guillemot",
+    "family_idx": 25
+  },
+  "California Gull": {
+    "family": "Gull",
+    "family_idx": 26
+  },
+  "Glaucous winged Gull": {
+    "family": "Gull",
+    "family_idx": 26
+  },
+  "Heermann Gull": {
+    "family": "Gull",
+    "family_idx": 26
+  },
+  "Herring Gull": {
+    "family": "Gull",
+    "family_idx": 26
+  },
+  "Ivory Gull": {
+    "family": "Gull",
+    "family_idx": 26
+  },
+  "Ring billed Gull": {
+    "family": "Gull",
+    "family_idx": 26
+  },
+  "Slaty backed Gull": {
+    "family": "Gull",
+    "family_idx": 26
+  },
+  "Western Gull": {
+    "family": "Gull",
+    "family_idx": 26
+  },
+  "Anna Hummingbird": {
+    "family": "Hummingbird",
+    "family_idx": 27
+  },
+  "Ruby throated Hummingbird": {
+    "family": "Hummingbird",
+    "family_idx": 27
+  },
+  "Rufous Hummingbird": {
+    "family": "Hummingbird",
+    "family_idx": 27
+  },
+  "Green Violetear": {
+    "family": "Violetear",
+    "family_idx": 60
+  },
+  "Long tailed Jaeger": {
+    "family": "Jaeger",
+    "family_idx": 28
+  },
+  "Pomarine Jaeger": {
+    "family": "Jaeger",
+    "family_idx": 28
+  },
+  "Blue Jay": {
+    "family": "Jay",
+    "family_idx": 29
+  },
+  "Florida Jay": {
+    "family": "Jay",
+    "family_idx": 29
+  },
+  "Green Jay": {
+    "family": "Jay",
+    "family_idx": 29
+  },
+  "Dark eyed Junco": {
+    "family": "Junco",
+    "family_idx": 30
+  },
+  "Tropical Kingbird": {
+    "family": "Kingbird",
+    "family_idx": 31
+  },
+  "Gray Kingbird": {
+    "family": "Kingbird",
+    "family_idx": 31
+  },
+  "Belted Kingfisher": {
+    "family": "Kingfisher",
+    "family_idx": 32
+  },
+  "Green Kingfisher": {
+    "family": "Kingfisher",
+    "family_idx": 32
+  },
+  "Pied Kingfisher": {
+    "family": "Kingfisher",
+    "family_idx": 32
+  },
+  "Ringed Kingfisher": {
+    "family": "Kingfisher",
+    "family_idx": 32
+  },
+  "White breasted Kingfisher": {
+    "family": "Kingfisher",
+    "family_idx": 32
+  },
+  "Red legged Kittiwake": {
+    "family": "Kittiwake",
+    "family_idx": 33
+  },
+  "Horned Lark": {
+    "family": "Lark",
+    "family_idx": 34
+  },
+  "Pacific Loon": {
+    "family": "Loon",
+    "family_idx": 35
+  },
+  "Mallard": {
+    "family": "Mallard",
+    "family_idx": 36
+  },
+  "Western Meadowlark": {
+    "family": "Meadowlark",
+    "family_idx": 37
+  },
+  "Hooded Merganser": {
+    "family": "Merganser",
+    "family_idx": 38
+  },
+  "Red breasted Merganser": {
+    "family": "Merganser",
+    "family_idx": 38
+  },
+  "Mockingbird": {
+    "family": "Mockingbird",
+    "family_idx": 39
+  },
+  "Nighthawk": {
+    "family": "Nighthawk",
+    "family_idx": 40
+  },
+  "Clark Nutcracker": {
+    "family": "Nutcracker",
+    "family_idx": 41
+  },
+  "White breasted Nuthatch": {
+    "family": "Nuthatch",
+    "family_idx": 42
+  },
+  "Baltimore Oriole": {
+    "family": "Oriole",
+    "family_idx": 43
+  },
+  "Hooded Oriole": {
+    "family": "Oriole",
+    "family_idx": 43
+  },
+  "Orchard Oriole": {
+    "family": "Oriole",
+    "family_idx": 43
+  },
+  "Scott Oriole": {
+    "family": "Oriole",
+    "family_idx": 43
+  },
+  "Ovenbird": {
+    "family": "Ovenbird",
+    "family_idx": 44
+  },
+  "Brown Pelican": {
+    "family": "Pelican",
+    "family_idx": 45
+  },
+  "White Pelican": {
+    "family": "Pelican",
+    "family_idx": 45
+  },
+  "Western Wood Pewee": {
+    "family": "Pewee",
+    "family_idx": 46
+  },
+  "Sayornis": {
+    "family": "Sayornis",
+    "family_idx": 51
+  },
+  "American Pipit": {
+    "family": "Pipit",
+    "family_idx": 47
+  },
+  "Whip poor Will": {
+    "family": "Will",
+    "family_idx": 66
+  },
+  "Horned Puffin": {
+    "family": "Puffin",
+    "family_idx": 48
+  },
+  "Common Raven": {
+    "family": "Raven",
+    "family_idx": 49
+  },
+  "White necked Raven": {
+    "family": "Raven",
+    "family_idx": 49
+  },
+  "American Redstart": {
+    "family": "Redstart",
+    "family_idx": 50
+  },
+  "Geococcyx": {
+    "family": "Geococcyx",
+    "family_idx": 20
+  },
+  "Loggerhead Shrike": {
+    "family": "Shrike",
+    "family_idx": 52
+  },
+  "Great Grey Shrike": {
+    "family": "Shrike",
+    "family_idx": 52
+  },
+  "Baird Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Black throated Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Brewer Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Chipping Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Clay colored Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "House Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Field Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Fox Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Grasshopper Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Harris Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Henslow Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Le Conte Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Lincoln Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Nelson Sharp tailed Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Savannah Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Seaside Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Song Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Tree Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Vesper Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "White crowned Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "White throated Sparrow": {
+    "family": "Sparrow",
+    "family_idx": 53
+  },
+  "Cape Glossy Starling": {
+    "family": "Starling",
+    "family_idx": 54
+  },
+  "Bank Swallow": {
+    "family": "Swallow",
+    "family_idx": 55
+  },
+  "Barn Swallow": {
+    "family": "Swallow",
+    "family_idx": 55
+  },
+  "Cliff Swallow": {
+    "family": "Swallow",
+    "family_idx": 55
+  },
+  "Tree Swallow": {
+    "family": "Swallow",
+    "family_idx": 55
+  },
+  "Scarlet Tanager": {
+    "family": "Tanager",
+    "family_idx": 56
+  },
+  "Summer Tanager": {
+    "family": "Tanager",
+    "family_idx": 56
+  },
+  "Artic Tern": {
+    "family": "Tern",
+    "family_idx": 57
+  },
+  "Black Tern": {
+    "family": "Tern",
+    "family_idx": 57
+  },
+  "Caspian Tern": {
+    "family": "Tern",
+    "family_idx": 57
+  },
+  "Common Tern": {
+    "family": "Tern",
+    "family_idx": 57
+  },
+  "Elegant Tern": {
+    "family": "Tern",
+    "family_idx": 57
+  },
+  "Forsters Tern": {
+    "family": "Tern",
+    "family_idx": 57
+  },
+  "Least Tern": {
+    "family": "Tern",
+    "family_idx": 57
+  },
+  "Green tailed Towhee": {
+    "family": "Towhee",
+    "family_idx": 59
+  },
+  "Brown Thrasher": {
+    "family": "Thrasher",
+    "family_idx": 58
+  },
+  "Sage Thrasher": {
+    "family": "Thrasher",
+    "family_idx": 58
+  },
+  "Black capped Vireo": {
+    "family": "Vireo",
+    "family_idx": 61
+  },
+  "Blue headed Vireo": {
+    "family": "Vireo",
+    "family_idx": 61
+  },
+  "Philadelphia Vireo": {
+    "family": "Vireo",
+    "family_idx": 61
+  },
+  "Red eyed Vireo": {
+    "family": "Vireo",
+    "family_idx": 61
+  },
+  "Warbling Vireo": {
+    "family": "Vireo",
+    "family_idx": 61
+  },
+  "White eyed Vireo": {
+    "family": "Vireo",
+    "family_idx": 61
+  },
+  "Yellow throated Vireo": {
+    "family": "Vireo",
+    "family_idx": 61
+  },
+  "Bay breasted Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Black and white Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Black throated Blue Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Blue winged Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Canada Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Cape May Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Cerulean Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Chestnut sided Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Golden winged Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Hooded Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Kentucky Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Magnolia Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Mourning Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Myrtle Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Nashville Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Orange crowned Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Palm Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Pine Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Prairie Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Prothonotary Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Swainson Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Tennessee Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Wilson Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Worm eating Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Yellow Warbler": {
+    "family": "Warbler",
+    "family_idx": 62
+  },
+  "Northern Waterthrush": {
+    "family": "Waterthrush",
+    "family_idx": 63
+  },
+  "Louisiana Waterthrush": {
+    "family": "Waterthrush",
+    "family_idx": 63
+  },
+  "Bohemian Waxwing": {
+    "family": "Waxwing",
+    "family_idx": 64
+  },
+  "Cedar Waxwing": {
+    "family": "Waxwing",
+    "family_idx": 64
+  },
+  "American Three toed Woodpecker": {
+    "family": "Woodpecker",
+    "family_idx": 67
+  },
+  "Pileated Woodpecker": {
+    "family": "Woodpecker",
+    "family_idx": 67
+  },
+  "Red bellied Woodpecker": {
+    "family": "Woodpecker",
+    "family_idx": 67
+  },
+  "Red cockaded Woodpecker": {
+    "family": "Woodpecker",
+    "family_idx": 67
+  },
+  "Red headed Woodpecker": {
+    "family": "Woodpecker",
+    "family_idx": 67
+  },
+  "Downy Woodpecker": {
+    "family": "Woodpecker",
+    "family_idx": 67
+  },
+  "Bewick Wren": {
+    "family": "Wren",
+    "family_idx": 68
+  },
+  "Cactus Wren": {
+    "family": "Wren",
+    "family_idx": 68
+  },
+  "Carolina Wren": {
+    "family": "Wren",
+    "family_idx": 68
+  },
+  "House Wren": {
+    "family": "Wren",
+    "family_idx": 68
+  },
+  "Marsh Wren": {
+    "family": "Wren",
+    "family_idx": 68
+  },
+  "Rock Wren": {
+    "family": "Wren",
+    "family_idx": 68
+  },
+  "Winter Wren": {
+    "family": "Wren",
+    "family_idx": 68
+  },
+  "Common Yellowthroat": {
+    "family": "Yellowthroat",
+    "family_idx": 69
+  }
+}

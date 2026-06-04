@@ -1,287 +1,300 @@
-active foraging behavior
-adaptations for nighttime activity
-adapted feeding mechanism
-adapted for cold environments
-adapted for foraging insects
-adapted for hunting fish
-adapted for seed eating
-adapted for swimming
-black and white patterned wings
-black body and wings
-black cap on head in males
-black mask around the eyes
-black throat patch
-blue-grey wings and back
-bright blue upperparts
-bright blue wings and back
-bright iridescent upperparts
-bright red and yellow shoulder patches
-bright yellow and black plumage
-bright yellow plumage in breeding males
-bright yellow upperparts
-broad wings for soaring
-brown, streaked plumage
-camouflaged plumage
-climbing ability on tree trunks
-climbing behavior on tree trunks
-colorful plumage with waxy tips
-compact body shape
-compact body with a rounded shape
-compact body with a short neck
-compact body with a stout build
-conical beak shape
-contrasting black wings and tail
-cryptic coloration for camouflage
-cryptic plumage coloration
-dabbling duck profile
-dark brown and white coloration
-dark brown and white plumage
-dark olive-green upperparts
-dark plumage
-dark plumage in breeding season
-dark plumage with iridescent sheen
-dark plumage with white accents
-dark plumage with white spots
-dark wings with contrasting markings
-distinctive black and orange coloration
-distinctive black and orange plumage
-distinctive black and white coloration
-distinctive black and white crown
-distinctive black and white head pattern
-distinctive black bill
-distinctive black cap on the head
-distinctive black crown
-distinctive black hood and tail
-distinctive black mask
-distinctive black mask across the eyes
-distinctive black plumage
-distinctive black ring on head
-distinctive black throat
-distinctive black wing and tail markings
-distinctive blue wing patches
-distinctive blue-grey crown
-distinctive call and song
-distinctive color pattern
-distinctive coloration
-distinctive colorful beak
-distinctive crest on the head
-distinctive crested head
-distinctive crown coloration
-distinctive dark head
-distinctive ear tufts
-distinctive facial markings
-distinctive grayish-brown coloration
-distinctive groove on the bill
-distinctive head coloration
-distinctive head markings
-distinctive head pattern
-distinctive head pattern with a crown
-distinctive hooded coloration
-distinctive horn-like bill structure
-distinctive male and female plumage
-distinctive olive-green back
-distinctive olive-green coloration
-distinctive olive-green upperparts
-distinctive plumage patterns
-distinctive red crest
-distinctive red crown
-distinctive red eyes
-distinctive red facial skin
-distinctive red head
-distinctive red legs
-distinctive rusty-colored plumage
-distinctive singing behavior
-distinctive slaty-grey back
-distinctive spotted plumage
-distinctive streaked breast
-distinctive streaked plumage
-distinctive tail feathers
-distinctive tail movement
-distinctive tail shape
-distinctive tail with white edges
-distinctive throat pouch
-distinctive vocalizations
-distinctive white and dark plumage
-distinctive white eye
-distinctive white neck patch
-distinctive white throat and chest
-distinctive wing markings
-distinctive yellow and brown coloration
-distinctive yellow belly
-distinctive yellow bill
-distinctive yellow breast coloration
-distinctive yellow breast with black V
-distinctive yellow head and neck
-distinctive yellow plumage
-distinctive yellow throat and chest
+absence of distinct neck ruff or hackles
+absence of red or white facial stripes
+absence of white or yellow wing patches
+bicolored bill with pale lower mandible
+black and white barred tail feathers
+black facial mask bordering the crest
+black tail with white outer corners
+black tail with white terminal spots
+black upper and lower tail coverts
+blackish legs and feet
+bluish-violet sheen on head and body
+bold black collar encircling the throat
+bold black eye line extending from bill
+bold black mask extending from the eye
+bold black-bordered white eyebrow stripe
+bold white wing bars
+bold white wing bars on dark gray wings
+bright azure blue head and upperparts
+bright chartreuse-yellow leg coloration
+bright lemon-yellow throat and chest
+bright olive-green back and crown
+bright orange-red feet and legs
+bright red bill with minimal curvature
+bright red feet and legs
+bright white throat and chest patch
+bright yellow bill color
+bright yellow bill with black tip
+bright yellow crown patch
+bright yellow legs and feet
+bright yellow outer tail feathers
+bright yellow rump patch
+bright yellow terminal tail band
+bright yellow throat and underparts
+broad tail with a dark subterminal band
+broad white tips on outer tail feathers
+broken eye ring with diffuse yellow face
+broken white eye ring
+chestnut brown patch on wing coverts
+chestnut-toned lower belly and undertail
+cinnamon-toned undertail coverts
+clean white throat and underparts
+curled central tail feathers
+dark black throat and chest area
+dark brown and gray mottled plumage
+dark charcoal-colored legs and feet
+dark charcoal-colored neck and head
+dark gray legs and feet
+dark gray wingtips lacking white mirrors
+dark grayish-brown legs and feet
+dark mask extending through the eye
+dark metallic olive-green upperparts
+dark reddish-brown overall coloration
+dark slate-colored mantle and back
+dark tail with slightly notched tip
+darker coloration on the bill base
+darker metallic green back and flanks
+deep black tail and flight feathers
+deep chestnut-red neck and flanks
+deep chocolate-brown head and underparts
+deep cinnamon-toned underbelly
+deep indigo blue upperparts
+deep rosy-pink wash on wings and rump
+deep violet-blue belly patch
+deeply forked tail silhouette
+delicate dark needle-like beak
+delicate needle-like beak for gleaning
+delicate needle-like bill structure
+delicate needle-like black bill
+dense dark barring on flanks and belly
+distinct black V-shaped chest patch
+distinct black spot on white cheek patch
+distinctive bright rufous crown patch
+distinctive chestnut-colored rump patch
+distinctive cinnamon-orange breast patch
+distinctive pinkish-colored bill
+distinctive rufous-toned tail feathers
+distinctive tail-flicking stance
 distinctive yellow underparts
-diving ability
-drumming behavior on trees
-elongated neck
-fishing behavior
-flat spatulate bill
-foraging behavior in dense vegetation
-foraging behavior in trees
-foraging behavior on tree trunks
-gray and white plumage
-greenish-yellow underparts
-grey wings with white tips
-ground-dwelling behavior
-highly maneuverable flight
-hooked beak
-hooked beak for predation
-hooked bill
-insectivorous beak shape
-insectivorous diet
-insectivorous feeding adaptation
-iridescent blue-green upperparts
-iridescent plumage
-large body size
-large eyes
-large size
-large size with long wingspan
-large size with robust body
-large size with robust build
-large wingspan
-large woodpecker body shape
-large, pointed bill
-light underparts
-light yellow underparts
-long legs adapted for wading
-long slender bill
-long slender tail feathers
-long tail for balance
-long tail for stability
-long tail with a slight curve
-long tail with a slight fork
-long tail with pointed tips
-long tail with white edges
-long tail with white wing patches
-long wings for gliding
-long, forked tail
-long, pointed tail
-long, pointed wings
-long, powerful legs
-long, slender neck
-long, slender wings
-long, straight bill
-long, wedge-shaped tail
-medium to large body size
-medium-sized body
-medium-sized body with long tail
-medium-sized gull body
-medium-sized passerine body shape
-medium-sized sparrow body
-migratory behavior
-mottled camouflage pattern
-narrow, elongated bill
-nesting in cavities
-olive-brown upperparts
-perched hunting posture
-perching and climbing ability
-perching behavior
-perching behavior in grasslands
-perching behavior in trees
-perching on water surface
-perching posture on branches
-pouch for fishing
-predominantly white plumage
-prominent bill shape
-prominent blue coloration
-prominent eye-ring
-prominent long tail
-prominent white eye-ring
-prominent white wing patch
-prominent wing structure
-prominent yellow eye
-rapid wing beats
-rapid wingbeat for hovering
-relatively long tail
-robust body shape
-robust body with a large head
-robust body with a stout build
-robust body with a thick neck
-robust body with strong legs
-rocky habitat preference
-seed-eating diet
-sharp, slender bill
-shiny black plumage
-short broad bill
-short hooked bill
-short slender curved bill
-short tail
-short tail held upright
-short, conical seed-eating beak
-short, pointed beak
-short, stout beak
-short, stout beak for foraging
-short, stout beak for fruit
-short, stout bill
-short, straight beak
-short, thick bill
-sleek, plump body shape
-slender body with a short tail
-slender pointed bill
-slender, curved beak
-slender, elongated body shape
-slender, medium-sized body
-small conical beak
-small finch body shape
-small hummingbird body shape
-small size
-small size compared to other birds
-small size with a compact body
-small size with a slender build
-small size with slender body
-small to medium size
-small warbler body shape
-small-sized body
-social behavior in flocks
-social behavior in groups
-social feeding behavior
-social nesting behavior
-stocky body shape
-stocky body with a large head
-stout body with a short tail
-streaked brown and green plumage
-streaked brown and grey body
-streamlined body shape
-striped black and white plumage
-strong chisel-like beak
-strong climbing feet
-strong flight capabilities
-strong flying ability
-strong seed-eating beak
-strong, curved beak
-strong, curved bill
-strong, hooked beak
-strong, straight bill
-strong, thick conical beak
-strong, webbed feet for swimming
-sturdy body with a long tail
-sturdy body with distinctive markings
-sturdy, compact body
-sturdy, strong beak
-subtle coloration
-tail with noticeable flicking behavior
-thin, pointed bill
-three toes on each foot
-vibrant orange and black plumage
-vivid blue plumage
-vivid blue plumage in males
-vivid coloration
-vivid orange-yellow plumage
-vivid plumage coloration
-vivid red plumage
-vocal and social behavior
-vocal mimicry ability
-waterfowl body shape
-webbed feet
-webbed foot arrangement
-white body with grey wings
-white outer tail feathers
-white plumage with black wingtips
-white underparts
-wide, flat beak
-yellow underparts with dark streaks
-zygodactyl foot structure
+distinctive yellow wash on the flanks
+distinctly pale lower mandible base
+distinctly pale yellowish-white eye ring
+distinctly small and narrow bill
+double black breast bands in males
+dull grayish-brown bill and pouch
+dull grayish-green underparts
+dull rose-red plumage in males
+entirely black back and mantle
+entirely dark bill lacking pale markings
+erect pointed crest
+erectable blue and white feathered crest
+exceptionally long and heavy bill base
+exceptionally long and heavy dark bill
+exceptionally thick and heavy bill
+extensive deep chestnut underparts
+faint and indistinct pale eyebrow stripe
+faint dark streaking on underparts
+faint greenish wash across the breast
+faint pale supercilium above the eye
+fiery red-orange throat gorget
+fine dark barring on wings and tail
+fine dark streaks along white flanks
+fine pointed bill optimized for gleaning
+fine pointed bill suited for gleaning
+finely barred dark brown tail feathers
+glossy black upperparts in males
+grayish face and neck sides
+grayish underparts with faint streaking
+grayish-brown body coloration
+heavier and longer bill structure
+heavily barred tail feathers
+heavy black bib patch on the upper chest
+heavy dark brown streaking on flanks
+horizontal black and white barred back
+intense flame-orange breast and belly
+intense golden-orange head and breast
+intense scarlet red crown and underparts
+iridescent dark blue back and crown
+iridescent dark blue upperparts
+lack of black crest or white wing bars
+lack of black wing or tail feathers
+lack of bold eye-ring or facial markings
+lack of dark throat patch or breast band
+lack of wing bars or shoulder patches
+lack of wing bars or tail spots
+large bristles surrounding base of mouth
+large bulky frame with thick neck
+large crow-sized body silhouette
+large heavy bill with pale base
+large retractable white-centered crest
+large zygodactyl foot structure
+long thin bill colored entirely red
+longer and more robust bill structure
+massive bill with pale base and dark tip
+massive pale lime-green bill
+muted whitish wing bars
+narrow dark blue band across white chest
+narrow red orbital ring around the eye
+narrow white wing bars on dark wings
+narrow yellow ring around the eye
+narrower wing shape during flight
+notched tail silhouette when perched
+olive-gray back lacking bold wing bars
+olive-green dorsal plumage
+olive-green wash across back and wings
+olive-green wash on head and nape
+pale gray mantle and upperwings
+pale ivory-colored bill
+pale pinkish bill with dark tip
+pale pinkish legs and feet
+pale yellow eye iris
+pale yellowish-horn bill color
+pinkish-flesh colored legs
+plain unstreaked buffy-brown breast
+pointed, stiff-looking tail feathers
+prominent black throat and chest patch
+prominent bulbous forehead profile
+prominent chestnut brown wing bars
+prominent chestnut-colored ear patch
+prominent creamy white forehead patch
+prominent dark central breast spot
+prominent forward-curving forehead plume
+prominent glossy black crown patch
+prominent pale buffy wing bar
+prominent pale median crown stripe
+prominent shaggy crest on crown
+prominent shaggy crest on top of head
+prominent shaggy throat feathers
+prominent triangular red crest on crown
+prominent white and yellow wing markings
+prominent white eye ring
+prominent white secondary wing patches
+prominent white spots on underparts
+proportionally smaller overall body size
+proportionately short and narrow bill
+red patch on the nape of the neck
+rich reddish-brown upperparts
+rich rufous-brown upperparts
+rich rufous-colored flanks
+rounded body profile with short neck
+rounded tail feathers without white tips
+rounded tail silhouette
+rufous chest band present in males
+rufous-colored crown and ear patch
+rusty-red throat and forehead patches
+shaggy black crest extending to the nape
+shaggy crest with slate-blue coloration
+sharp terminal hook on upper mandible
+sharp white central crown stripe
+sharp, stiff, pointed rectrices
+short and notched tail silhouette
+short bristles at the base of the bill
+short narrow dark bill
+short stubby bill with curved culmen
+short tail with shallow fork
+short thick blunt bill
+short, thick, gray-toned conical bill
+shorter and broader wing profile
+shorter and more slender bill structure
+shorter and thinner bill profile
+silver-gray base of the thick bill
+slate-blue upperparts with white collar
+slate-gray body plumage with darker back
+slender bill profile with less curvature
+slightly decurved thin bill
+slightly elongated tail feathers
+slightly graduated tail silhouette
+slightly more rounded tail corners
+slightly notched tail tip
+small and slender bill shape
+small black bill lacking heavy curvature
+small yellow crown patch in males
+small, delicate, dark-tipped bill
+small, slender, and delicate bill shape
+smooth unstreaked grayish-brown back
+soft pale gray back and head
+solid black back and throat patch
+solid black bill lacking a pale base
+solid black cap extending to the eye
+solid black cap extending to the nape
+solid black head and throat patch
+solid black head and upper back
+solid black throat and side patches
+solid black wing feathers
+solid chestnut-brown crown patch
+solid matte black body feathers
+solid pinkish-orange bill color
+solid slate-blue breast band
+sparse dark brown flank streaking
+square-shaped tail silhouette
+stout and relatively thick bill base
+stout black bill with sharp culmen
+stout dark bill suited for probing
+stout, blunt, and unstreaked bill
+straight black bill of moderate length
+straight slender black bill
+straight thin bill lacking thick base
+streaked brown and white plumage pattern
+strongly decurved and thin bill profile
+subtle vermiculated gray body feathers
+tapered tail with rufous-edged feathers
+thick bill with pale base
+thick bill with pale lower mandible
+thick gray-blue bill base
+thick orange-red bill
+thick-set, bulky body profile
+thinner leg appearance
+two crisp white wing bars on dark wings
+two distinct thin white wing bars
+under-tail coverts appearing white
+uniform ash-gray body coloration
+uniform dark eye color lacking pale iris
+uniform grayish-brown bill color
+uniform olive-green back and wings
+uniform olive-yellow upperparts
+uniform pale ash-gray upperparts
+uniform slate-blue upperparts
+uniformly dark sooty-brown plumage
+unmarked buffy underparts
+unstreaked buffy breast and flanks
+unstreaked clean white throat
+unstreaked grayish-white underparts
+unstreaked plain gray underparts
+unusually short and stubby yellow bill
+upward-curved bright red bill
+very small and slender bill
+vibrant deep red bill coloration
+vibrant emerald green body coloration
+vibrant lemon-yellow underparts
+vibrant lime-green back and wing coverts
+vibrant olive-green back and wings
+vibrant red bill
+vibrant sky-blue upperparts
+vibrant yellow forehead and eyebrow area
+vibrant yellow underparts and crown
+vibrant yellow underparts and lower back
+vivid orange-buff face and breast
+warm brown flanks and mantle
+warm buff-colored throat and chest
+warm buff-orange wash on the underparts
+white belly contrasting with dark breast
+white border line above the black mask
+white collar encircling the neck
+white crescent patch behind the eye
+white outer tail feather patches
+white patches on the outer tail feathers
+white rump patch visible above tail
+white spotting on dark wing coverts
+white wing bar edges on black coverts
+white wing bar visible on folded wing
+white wing bars on dark wing feathers
+white wing patch visible during flight
+white-tipped tail feathers
+yellow patch at the bend of the wing
+yellow patches on inner tail feathers
+yellow patches on the flanks
+yellow spot between the eye and bill
+yellow-green back with black streaking
+yellowish collar on the nape
+yellowish crown and white neck markings
+yellowish or buff-toned eyebrow stripe

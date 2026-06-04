@@ -1,0 +1,6115 @@
+{
+  "Black footed Albatross": {
+    "L0": [
+      "massive hooked bill with tubular nostrils",
+      "extremely long narrow wings",
+      "stout body with short tail",
+      "large webbed feet"
+    ],
+    "L1": [
+      {
+        "text": "uniformly dark sooty-brown plumage across entire body",
+        "parent": "stout body with short tail"
+      },
+      {
+        "text": "distinct white patch at the base of the bill",
+        "parent": "massive hooked bill with tubular nostrils"
+      },
+      {
+        "text": "dark brown underwing coverts contrasting with flight feathers",
+        "parent": "extremely long narrow wings"
+      },
+      {
+        "text": "prominent white area around the eye and forehead",
+        "parent": "stout body with short tail"
+      },
+      {
+        "text": "dark grayish-brown legs and feet",
+        "parent": "large webbed feet"
+      }
+    ]
+  },
+  "Laysan Albatross": {
+    "L0": [
+      "extremely long narrow wingspan",
+      "stout hooked bill with prominent nostrils",
+      "large heavy-set body",
+      "short wedge-shaped tail"
+    ],
+    "L1": [
+      {
+        "text": "distinctive dark eye patch contrasting with white head",
+        "parent": "large heavy-set body"
+      },
+      {
+        "text": "pale pinkish bill with dark tip",
+        "parent": "stout hooked bill with prominent nostrils"
+      },
+      {
+        "text": "white underwing coverts with dark trailing edges",
+        "parent": "extremely long narrow wingspan"
+      },
+      {
+        "text": "sharp demarcation between dark back and white underparts",
+        "parent": "large heavy-set body"
+      },
+      {
+        "text": "white rump patch visible above tail",
+        "parent": "short wedge-shaped tail"
+      }
+    ]
+  },
+  "Sooty Albatross": {
+    "L0": [
+      "massive wingspan with narrow wing profile",
+      "heavy hooked bill with distinct plate structure",
+      "large robust body",
+      "short tail"
+    ],
+    "L1": [
+      {
+        "text": "uniformly dark sooty-brown plumage",
+        "parent": "large robust body"
+      },
+      {
+        "text": "prominent white crescent-shaped mark behind the eye",
+        "parent": "large robust body"
+      },
+      {
+        "text": "wedge-shaped elongated central tail feathers",
+        "parent": "short tail"
+      },
+      {
+        "text": "black bill featuring a bright yellow or orange longitudinal groove",
+        "parent": "heavy hooked bill with distinct plate structure"
+      },
+      {
+        "text": "entirely dark underwing surface lacking white patches",
+        "parent": "massive wingspan with narrow wing profile"
+      }
+    ]
+  },
+  "Groove billed Ani": {
+    "L0": [
+      "all-black plumage",
+      "long graduated tail",
+      "deeply arched bill",
+      "rounded wing silhouette"
+    ],
+    "L1": [
+      {
+        "text": "multiple distinct vertical ridges on the upper mandible",
+        "parent": "deeply arched bill"
+      },
+      {
+        "text": "iridescent metallic sheen on wing coverts",
+        "parent": "all-black plumage"
+      },
+      {
+        "text": "elongated tail feathers with broad rounded tips",
+        "parent": "long graduated tail"
+      },
+      {
+        "text": "short and wide wing shape with blunt primary tips",
+        "parent": "rounded wing silhouette"
+      }
+    ]
+  },
+  "Crested Auklet": {
+    "L0": [
+      "compact rounded body",
+      "short stubby bill",
+      "short stiff tail",
+      "dark plumage coloration",
+      "small rounded head"
+    ],
+    "L1": [
+      {
+        "text": "prominent forward-curving forehead plume",
+        "parent": "small rounded head"
+      },
+      {
+        "text": "bright orange bill with reddish-orange plates",
+        "parent": "short stubby bill"
+      },
+      {
+        "text": "distinctive white facial plume behind the eye",
+        "parent": "small rounded head"
+      },
+      {
+        "text": "slate-gray body plumage with darker back",
+        "parent": "dark plumage coloration"
+      },
+      {
+        "text": "pale yellow eye iris",
+        "parent": "small rounded head"
+      }
+    ]
+  },
+  "Least Auklet": {
+    "L0": [
+      "compact rounded body",
+      "short stubby bill",
+      "stout legs positioned far back",
+      "short pointed wings"
+    ],
+    "L1": [
+      {
+        "text": "tiny overall size compared to larger relatives",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "bright red bill with minimal curvature",
+        "parent": "short stubby bill"
+      },
+      {
+        "text": "prominent white facial plumes behind the eye",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "pale gray breast contrasting with darker throat",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "white wing bar visible on folded wing",
+        "parent": "short pointed wings"
+      }
+    ]
+  },
+  "Parakeet Auklet": {
+    "L0": [
+      "compact rounded body",
+      "short stubby tail",
+      "thick heavy bill",
+      "dark upperparts",
+      "short wings"
+    ],
+    "L1": [
+      {
+        "text": "upward-curved bright red bill",
+        "parent": "thick heavy bill"
+      },
+      {
+        "text": "white crescent patch behind the eye",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "distinctive white underbelly contrasting with dark chest",
+        "parent": "dark upperparts"
+      },
+      {
+        "text": "absence of prominent facial plumes or crests",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "lack of elongated horn-like bill appendages",
+        "parent": "thick heavy bill"
+      }
+    ]
+  },
+  "Rhinoceros Auklet": {
+    "L0": [
+      "compact rounded body",
+      "short stiff wings",
+      "stout heavy bill",
+      "dark plumage coloration",
+      "short tail"
+    ],
+    "L1": [
+      {
+        "text": "prominent upright horn-like projection at the base of the upper mandible",
+        "parent": "stout heavy bill"
+      },
+      {
+        "text": "two distinct white facial plumes extending from the eye and throat",
+        "parent": "dark plumage coloration"
+      },
+      {
+        "text": "larger overall silhouette compared to smaller relatives",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "uniform charcoal-gray body lacking ornate crests or colorful facial plates",
+        "parent": "dark plumage coloration"
+      },
+      {
+        "text": "dull yellow-orange bill color lacking bright red or white patches",
+        "parent": "stout heavy bill"
+      }
+    ]
+  },
+  "Brewer Blackbird": {
+    "L0": [
+      "conical pointed bill",
+      "compact rounded body",
+      "medium-length tail",
+      "dark plumage coloration"
+    ],
+    "L1": [
+      {
+        "text": "iridescent purple-blue sheen on head and body",
+        "parent": "dark plumage coloration"
+      },
+      {
+        "text": "bright pale yellow eye contrasting with dark head",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "absence of shoulder patches or colored wing bars",
+        "parent": "dark plumage coloration"
+      },
+      {
+        "text": "uniform dark bill lacking contrasting yellow or red panels",
+        "parent": "conical pointed bill"
+      },
+      {
+        "text": "slightly graduated tail silhouette",
+        "parent": "medium-length tail"
+      }
+    ]
+  },
+  "Red winged Blackbird": {
+    "L0": [
+      "conical sharp-tipped bill",
+      "compact rounded body silhouette",
+      "medium-length tail",
+      "dark plumage coloration"
+    ],
+    "L1": [
+      {
+        "text": "vibrant red shoulder patch bordered by yellow",
+        "parent": "dark plumage coloration"
+      },
+      {
+        "text": "solid matte black body feathers",
+        "parent": "dark plumage coloration"
+      },
+      {
+        "text": "straight-edged bill lacking heavy curvature",
+        "parent": "conical sharp-tipped bill"
+      },
+      {
+        "text": "medium-length tail with slightly rounded tip",
+        "parent": "medium-length tail"
+      },
+      {
+        "text": "streamlined profile without oversized head features",
+        "parent": "compact rounded body silhouette"
+      }
+    ]
+  },
+  "Rusty Blackbird": {
+    "L0": [
+      "conical pointed bill",
+      "compact rounded silhouette",
+      "dark plumage coloration",
+      "medium-length tail",
+      "stout legs"
+    ],
+    "L1": [
+      {
+        "text": "slender, sharp-tipped bill lacking heavy base",
+        "parent": "conical pointed bill"
+      },
+      {
+        "text": "pale yellow iris contrasting with dark head",
+        "parent": "compact rounded silhouette"
+      },
+      {
+        "text": "brownish-edged feathers creating a mottled appearance",
+        "parent": "dark plumage coloration"
+      },
+      {
+        "text": "absence of bright shoulder patches or colored head masks",
+        "parent": "dark plumage coloration"
+      },
+      {
+        "text": "uniform dark body without iridescent sheen",
+        "parent": "dark plumage coloration"
+      }
+    ]
+  },
+  "Yellow headed Blackbird": {
+    "L0": [
+      "conical sharp-tipped bill",
+      "compact rounded body",
+      "dark plumage base",
+      "medium-length tail",
+      "sturdy legs"
+    ],
+    "L1": [
+      {
+        "text": "vibrant yellow coloration covering the entire head and throat",
+        "parent": "dark plumage base"
+      },
+      {
+        "text": "prominent white wing patch visible on folded wings",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "sharp contrast between golden head and solid black body",
+        "parent": "dark plumage base"
+      },
+      {
+        "text": "deep black bill lacking any red or iridescent sheen",
+        "parent": "conical sharp-tipped bill"
+      },
+      {
+        "text": "yellow extending down to the upper chest area",
+        "parent": "compact rounded body"
+      }
+    ]
+  },
+  "Bobolink": {
+    "L0": [
+      "conical seed-cracking bill",
+      "stout body silhouette",
+      "pointed tail feathers",
+      "rounded wing shape"
+    ],
+    "L1": [
+      {
+        "text": "short, thick, gray-toned conical bill",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "striking black underparts contrasting with creamy nape",
+        "parent": "stout body silhouette"
+      },
+      {
+        "text": "sharp, stiff, pointed rectrices",
+        "parent": "pointed tail feathers"
+      },
+      {
+        "text": "prominent white patches on rump and scapulars",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "bold, high-contrast black, white, and buff plumage pattern",
+        "parent": "stout body silhouette"
+      }
+    ]
+  },
+  "Indigo Bunting": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body shape",
+      "short notched tail",
+      "pointed wing silhouette"
+    ],
+    "L1": [
+      {
+        "text": "uniform deep blue plumage lacking contrasting patches",
+        "parent": "compact rounded body shape"
+      },
+      {
+        "text": "dark gray beak lacking bright orange or pink base",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "absence of distinct chestnut or red breast coloration",
+        "parent": "compact rounded body shape"
+      },
+      {
+        "text": "lack of white wing bars or secondary wing patches",
+        "parent": "pointed wing silhouette"
+      },
+      {
+        "text": "monochromatic blue tail feathers without colorful edges",
+        "parent": "short notched tail"
+      }
+    ]
+  },
+  "Lazuli Bunting": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short notched tail",
+      "pointed wings"
+    ],
+    "L1": [
+      {
+        "text": "bright azure blue head and upperparts",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "distinctive cinnamon-orange breast patch",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "prominent white wing bar on dark wing feathers",
+        "parent": "pointed wings"
+      },
+      {
+        "text": "sharp transition between blue throat and orange chest",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "pale white belly contrasting with orange chest",
+        "parent": "compact rounded body"
+      }
+    ]
+  },
+  "Painted Bunting": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short tail",
+      "small size"
+    ],
+    "L1": [
+      {
+        "text": "vibrant multi-colored plumage featuring red underparts and blue head",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "distinctive lime-green back and shoulder patches",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "dark gray bill lacking metallic blue sheen",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "solid red eye-ring contrasting with facial colors",
+        "parent": "small size"
+      },
+      {
+        "text": "uniform dark tail feathers without white wing bars",
+        "parent": "short tail"
+      }
+    ]
+  },
+  "Cardinal": {
+    "L0": [
+      "conical seed-cracking bill",
+      "prominent head crest",
+      "long rounded tail",
+      "robust body silhouette"
+    ],
+    "L1": [
+      {
+        "text": "vibrant red plumage with black facial mask",
+        "parent": "robust body silhouette"
+      },
+      {
+        "text": "thick orange-red bill",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "erect pointed crest",
+        "parent": "prominent head crest"
+      },
+      {
+        "text": "elongated tail feathers with rounded tips",
+        "parent": "long rounded tail"
+      }
+    ]
+  },
+  "Spotted Catbird": {
+    "L0": [
+      "slender passerine silhouette",
+      "rounded wing shape",
+      "long graduated tail",
+      "short dark bill",
+      "uniform plumage tone"
+    ],
+    "L1": [
+      {
+        "text": "prominent white spots on underparts",
+        "parent": "uniform plumage tone"
+      },
+      {
+        "text": "olive-green wash across back and wings",
+        "parent": "uniform plumage tone"
+      },
+      {
+        "text": "darker slate-gray crown contrasting with lighter face",
+        "parent": "slender passerine silhouette"
+      },
+      {
+        "text": "white-tipped tail feathers",
+        "parent": "long graduated tail"
+      },
+      {
+        "text": "pale eye-ring visible against dark facial feathers",
+        "parent": "slender passerine silhouette"
+      }
+    ]
+  },
+  "Gray Catbird": {
+    "L0": [
+      "rounded wing shape",
+      "long graduated tail",
+      "slender pointed bill",
+      "sturdy legs and feet"
+    ],
+    "L1": [
+      {
+        "text": "uniform slate-gray plumage across entire body",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "distinctive black cap contrasting with gray crown",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "deep chestnut-red patch under the tail base",
+        "parent": "long graduated tail"
+      },
+      {
+        "text": "solid black tail feathers lacking white spots",
+        "parent": "long graduated tail"
+      },
+      {
+        "text": "entirely dark bill lacking pale markings",
+        "parent": "slender pointed bill"
+      }
+    ]
+  },
+  "Yellow breasted Chat": {
+    "L0": [
+      "stout conical bill",
+      "rounded wing silhouette",
+      "long tail relative to body",
+      "prominent eye ring",
+      "vibrant ventral coloration"
+    ],
+    "L1": [
+      {
+        "text": "heavy black bill with slight downward curve",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "bright lemon-yellow throat and chest",
+        "parent": "vibrant ventral coloration"
+      },
+      {
+        "text": "bold white spectacles surrounding the eye",
+        "parent": "prominent eye ring"
+      },
+      {
+        "text": "olive-green dorsal plumage",
+        "parent": "rounded wing silhouette"
+      },
+      {
+        "text": "white belly contrasting with yellow breast",
+        "parent": "vibrant ventral coloration"
+      },
+      {
+        "text": "long rounded tail with olive-brown feathers",
+        "parent": "long tail relative to body"
+      }
+    ]
+  },
+  "Eastern Towhee": {
+    "L0": [
+      "stout conical bill",
+      "long rounded tail",
+      "bicolored plumage pattern",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "jet black upperparts contrasting with white belly",
+        "parent": "bicolored plumage pattern"
+      },
+      {
+        "text": "rich rufous-colored flanks",
+        "parent": "bicolored plumage pattern"
+      },
+      {
+        "text": "large white patches visible on outer tail feathers",
+        "parent": "long rounded tail"
+      },
+      {
+        "text": "dark black throat and chest area",
+        "parent": "bicolored plumage pattern"
+      },
+      {
+        "text": "sturdy dark bill lacking olive-green tones",
+        "parent": "stout conical bill"
+      }
+    ]
+  },
+  "Chuck will Widow": {
+    "L0": [
+      "cryptic mottled brown plumage",
+      "broad rounded wings",
+      "short inconspicuous legs",
+      "extremely wide flattened bill",
+      "elongated tail feathers"
+    ],
+    "L1": [
+      {
+        "text": "intricate black and buff streaking across mantle",
+        "parent": "cryptic mottled brown plumage"
+      },
+      {
+        "text": "prominent white throat patch bordered by dark band",
+        "parent": "cryptic mottled brown plumage"
+      },
+      {
+        "text": "long primary feathers extending past tail tip",
+        "parent": "broad rounded wings"
+      },
+      {
+        "text": "large bristles surrounding base of mouth",
+        "parent": "extremely wide flattened bill"
+      },
+      {
+        "text": "rounded tail with white terminal patches on outer feathers",
+        "parent": "elongated tail feathers"
+      }
+    ]
+  },
+  "Brandt Cormorant": {
+    "L0": [
+      "elongated slender neck",
+      "hooked tip on long bill",
+      "stiff wedge-shaped tail",
+      "dark iridescent plumage",
+      "fully webbed feet"
+    ],
+    "L1": [
+      {
+        "text": "uniform matte black feathering across entire body",
+        "parent": "dark iridescent plumage"
+      },
+      {
+        "text": "prominent pale blue throat patch during breeding",
+        "parent": "elongated slender neck"
+      },
+      {
+        "text": "lack of white flank patches or facial skin coloration",
+        "parent": "dark iridescent plumage"
+      },
+      {
+        "text": "thickened base of bill without contrasting skin colors",
+        "parent": "hooked tip on long bill"
+      },
+      {
+        "text": "stout silhouette lacking slender neck profile of relatives",
+        "parent": "elongated slender neck"
+      }
+    ]
+  },
+  "Red faced Cormorant": {
+    "L0": [
+      "long slender neck",
+      "hooked tip on bill",
+      "stiff wedge-shaped tail",
+      "dark iridescent plumage",
+      "large webbed feet"
+    ],
+    "L1": [
+      {
+        "text": "extensive bare red skin patch surrounding the eye",
+        "parent": "long slender neck"
+      },
+      {
+        "text": "brightly colored yellow-orange base of bill",
+        "parent": "hooked tip on bill"
+      },
+      {
+        "text": "prominent white flank patch during breeding season",
+        "parent": "dark iridescent plumage"
+      },
+      {
+        "text": "pale bill color contrasting with dark facial skin",
+        "parent": "hooked tip on bill"
+      },
+      {
+        "text": "distinctly thick neck silhouette compared to smaller relatives",
+        "parent": "long slender neck"
+      }
+    ]
+  },
+  "Pelagic Cormorant": {
+    "L0": [
+      "elongated slender neck",
+      "long stiff wedge-shaped tail",
+      "hooked tip on bill",
+      "dark iridescent plumage",
+      "fully webbed feet"
+    ],
+    "L1": [
+      {
+        "text": "exceptionally thin and graceful neck profile",
+        "parent": "elongated slender neck"
+      },
+      {
+        "text": "very slender and needle-like bill structure",
+        "parent": "hooked tip on bill"
+      },
+      {
+        "text": "small white flank patch visible during breeding",
+        "parent": "dark iridescent plumage"
+      },
+      {
+        "text": "dark facial skin lacking bright colored gular pouch",
+        "parent": "dark iridescent plumage"
+      },
+      {
+        "text": "deeply tapered and narrow tail silhouette",
+        "parent": "long stiff wedge-shaped tail"
+      }
+    ]
+  },
+  "Bronzed Cowbird": {
+    "L0": [
+      "compact passerine silhouette",
+      "stout conical bill",
+      "dark iridescent plumage",
+      "short tail"
+    ],
+    "L1": [
+      {
+        "text": "prominent ruff of neck feathers creating a thick-necked appearance",
+        "parent": "compact passerine silhouette"
+      },
+      {
+        "text": "thickened base of the bill tapering sharply to a point",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "bronze-green metallic sheen across the back and wings",
+        "parent": "dark iridescent plumage"
+      },
+      {
+        "text": "distinctive blood-red iris visible in bright light",
+        "parent": "compact passerine silhouette"
+      },
+      {
+        "text": "pronounced purple-bronze gloss on the breast feathers",
+        "parent": "dark iridescent plumage"
+      }
+    ]
+  },
+  "Shiny Cowbird": {
+    "L0": [
+      "compact passerine silhouette",
+      "stout conical bill",
+      "short rounded tail",
+      "dark iridescent plumage"
+    ],
+    "L1": [
+      {
+        "text": "shorter and thinner bill profile",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "bluish-violet sheen on head and body",
+        "parent": "dark iridescent plumage"
+      },
+      {
+        "text": "absence of distinct neck ruff or hackles",
+        "parent": "compact passerine silhouette"
+      },
+      {
+        "text": "uniform dark eye color lacking pale iris",
+        "parent": "compact passerine silhouette"
+      },
+      {
+        "text": "lack of visible pale wing patch or shoulder contrast",
+        "parent": "dark iridescent plumage"
+      }
+    ]
+  },
+  "Brown Creeper": {
+    "L0": [
+      "downward-curved slender bill",
+      "stiff pointed tail feathers",
+      "cryptic mottled brown plumage",
+      "small compact body silhouette"
+    ],
+    "L1": [
+      {
+        "text": "pronounced white supercilium above the eye",
+        "parent": "cryptic mottled brown plumage"
+      },
+      {
+        "text": "prominent pale buffy wing bar",
+        "parent": "cryptic mottled brown plumage"
+      },
+      {
+        "text": "extremely thin and elongated bill curvature",
+        "parent": "downward-curved slender bill"
+      },
+      {
+        "text": "sharp rigid tail structure for vertical support",
+        "parent": "stiff pointed tail feathers"
+      },
+      {
+        "text": "clean white underparts contrasting with dark upperparts",
+        "parent": "small compact body silhouette"
+      }
+    ]
+  },
+  "American Crow": {
+    "L0": [
+      "solid black plumage",
+      "stout heavy bill",
+      "broad rounded wings",
+      "square-ended tail",
+      "sturdy dark legs"
+    ],
+    "L1": [
+      {
+        "text": "larger overall body size relative to similar dark-plumaged kin",
+        "parent": "solid black plumage"
+      },
+      {
+        "text": "proportionally longer and thicker bill structure",
+        "parent": "stout heavy bill"
+      },
+      {
+        "text": "longer primary feathers creating a more elongated wing silhouette",
+        "parent": "broad rounded wings"
+      },
+      {
+        "text": "longer tail length relative to total body size",
+        "parent": "square-ended tail"
+      },
+      {
+        "text": "longer tarsus length visible in standing posture",
+        "parent": "sturdy dark legs"
+      }
+    ]
+  },
+  "Fish Crow": {
+    "L0": [
+      "all-black plumage",
+      "stout heavy bill",
+      "broad rounded wings",
+      "square-ended tail",
+      "sturdy legs"
+    ],
+    "L1": [
+      {
+        "text": "slender bill profile with less curvature",
+        "parent": "stout heavy bill"
+      },
+      {
+        "text": "proportionally smaller overall body size",
+        "parent": "all-black plumage"
+      },
+      {
+        "text": "narrower wing shape during flight",
+        "parent": "broad rounded wings"
+      },
+      {
+        "text": "thinner leg appearance",
+        "parent": "sturdy legs"
+      },
+      {
+        "text": "slightly more rounded tail corners",
+        "parent": "square-ended tail"
+      }
+    ]
+  },
+  "Black billed Cuckoo": {
+    "L0": [
+      "slender elongated body silhouette",
+      "long graduated tail with white spots",
+      "downcurved pointed bill",
+      "brownish upperparts and pale underparts"
+    ],
+    "L1": [
+      {
+        "text": "entirely black bill lacking yellow coloration",
+        "parent": "downcurved pointed bill"
+      },
+      {
+        "text": "narrow red orbital ring around the eye",
+        "parent": "slender elongated body silhouette"
+      },
+      {
+        "text": "tail feathers featuring small white tips rather than large patches",
+        "parent": "long graduated tail with white spots"
+      },
+      {
+        "text": "uniform grayish-brown back without cinnamon wing patches",
+        "parent": "brownish upperparts and pale underparts"
+      },
+      {
+        "text": "absence of buffy or ochre tones on the throat and breast",
+        "parent": "brownish upperparts and pale underparts"
+      }
+    ]
+  },
+  "Mangrove Cuckoo": {
+    "L0": [
+      "slender elongated body silhouette",
+      "long graduated tail with white spots",
+      "slightly downcurved bill",
+      "prominent eye ring",
+      "brownish upperparts and pale underparts"
+    ],
+    "L1": [
+      {
+        "text": "warm buff-colored throat and chest",
+        "parent": "brownish upperparts and pale underparts"
+      },
+      {
+        "text": "dark mask extending through the eye",
+        "parent": "prominent eye ring"
+      },
+      {
+        "text": "bicolored bill with black upper mandible and yellow lower base",
+        "parent": "slightly downcurved bill"
+      },
+      {
+        "text": "dark gray tail feathers with bold white terminal tips",
+        "parent": "long graduated tail with white spots"
+      },
+      {
+        "text": "deep cinnamon-toned underbelly",
+        "parent": "brownish upperparts and pale underparts"
+      }
+    ]
+  },
+  "Yellow billed Cuckoo": {
+    "L0": [
+      "slender elongated body silhouette",
+      "long graduated tail with white spots",
+      "downward curved bill",
+      "brownish upperparts and white underparts"
+    ],
+    "L1": [
+      {
+        "text": "bicolored bill with distinct yellow lower mandible",
+        "parent": "downward curved bill"
+      },
+      {
+        "text": "prominent rufous patches on primary wing feathers",
+        "parent": "brownish upperparts and white underparts"
+      },
+      {
+        "text": "large bold white circular spots on underside of tail",
+        "parent": "long graduated tail with white spots"
+      },
+      {
+        "text": "clean white throat and breast lacking buffy or gray wash",
+        "parent": "brownish upperparts and white underparts"
+      },
+      {
+        "text": "narrow yellow ring around the eye",
+        "parent": "slender elongated body silhouette"
+      }
+    ]
+  },
+  "Gray crowned Rosy Finch": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short notched tail",
+      "pointed wing shape"
+    ],
+    "L1": [
+      {
+        "text": "prominent slate-gray patch covering the crown",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "dark brown facial mask contrasting with gray crown",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "deep rosy-pink wash on wings and rump",
+        "parent": "pointed wing shape"
+      },
+      {
+        "text": "small black bill lacking heavy curvature",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "uniform dark brown plumage on the chest and belly",
+        "parent": "compact rounded body"
+      }
+    ]
+  },
+  "Purple Finch": {
+    "L0": [
+      "stout conical bill",
+      "compact rounded body",
+      "short notched tail",
+      "streaked plumage pattern"
+    ],
+    "L1": [
+      {
+        "text": "deep raspberry-red suffusion across head and breast",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "lack of distinct gray crown or facial patch",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "heavy bill lacking sharp contrast with facial color",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "brownish-olive wings with faint white wing bars",
+        "parent": "streaked plumage pattern"
+      },
+      {
+        "text": "uniform reddish-brown tail without pale edging",
+        "parent": "short notched tail"
+      }
+    ]
+  },
+  "Northern Flicker": {
+    "L0": [
+      "stiff pointed tail feathers",
+      "stout chisel-shaped bill",
+      "rounded head profile",
+      "patterned plumage with spots and bars",
+      "short legs with zygodactyl toe arrangement"
+    ],
+    "L1": [
+      {
+        "text": "prominent black crescent patch on upper chest",
+        "parent": "patterned plumage with spots and bars"
+      },
+      {
+        "text": "vivid yellow or red shafts visible on flight feathers",
+        "parent": "patterned plumage with spots and bars"
+      },
+      {
+        "text": "distinct white patch on the rump visible during flight",
+        "parent": "stiff pointed tail feathers"
+      },
+      {
+        "text": "black malar stripe extending from the base of the bill",
+        "parent": "stout chisel-shaped bill"
+      },
+      {
+        "text": "red patch on the nape of the neck",
+        "parent": "rounded head profile"
+      }
+    ]
+  },
+  "Acadian Flycatcher": {
+    "L0": [
+      "upright perching posture",
+      "broad flattened bill",
+      "prominent wing bars",
+      "rounded wing shape",
+      "dull olive-brown plumage"
+    ],
+    "L1": [
+      {
+        "text": "distinctly pale yellowish-white eye ring",
+        "parent": "dull olive-brown plumage"
+      },
+      {
+        "text": "bicolored bill with pale lower mandible",
+        "parent": "broad flattened bill"
+      },
+      {
+        "text": "long primary projection extending beyond wing coverts",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "faint greenish wash across the breast",
+        "parent": "dull olive-brown plumage"
+      },
+      {
+        "text": "prominent white wing bars contrasting with dark wings",
+        "parent": "prominent wing bars"
+      }
+    ]
+  },
+  "Great Crested Flycatcher": {
+    "L0": [
+      "upright perching posture",
+      "broad flattened bill",
+      "rounded wing shape",
+      "distinctive eye ring or facial pattern",
+      "slender body silhouette"
+    ],
+    "L1": [
+      {
+        "text": "prominent shaggy crest on top of head",
+        "parent": "upright perching posture"
+      },
+      {
+        "text": "vibrant lemon-yellow belly and under-tail coverts",
+        "parent": "slender body silhouette"
+      },
+      {
+        "text": "rufous-brown coloration on primary wing feathers and tail",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "bicolored bill with dark upper and pale lower mandible",
+        "parent": "broad flattened bill"
+      },
+      {
+        "text": "grayish-brown throat and breast contrasting with yellow belly",
+        "parent": "slender body silhouette"
+      }
+    ]
+  },
+  "Least Flycatcher": {
+    "L0": [
+      "upright perching posture",
+      "broad flattened bill base",
+      "prominent wing bars",
+      "rounded head silhouette",
+      "compact body shape"
+    ],
+    "L1": [
+      {
+        "text": "very short primary projection beyond secondaries",
+        "parent": "compact body shape"
+      },
+      {
+        "text": "distinctly small and narrow bill",
+        "parent": "broad flattened bill base"
+      },
+      {
+        "text": "bold white eye ring contrasting with dark face",
+        "parent": "rounded head silhouette"
+      },
+      {
+        "text": "two crisp white wing bars on dark wings",
+        "parent": "prominent wing bars"
+      },
+      {
+        "text": "olive-gray upperparts with minimal yellow wash",
+        "parent": "compact body shape"
+      }
+    ]
+  },
+  "Olive sided Flycatcher": {
+    "L0": [
+      "upright perching posture",
+      "broad flattened bill",
+      "prominent wing bars",
+      "rounded head silhouette"
+    ],
+    "L1": [
+      {
+        "text": "dark olive-gray vest-like patches on white flanks",
+        "parent": "upright perching posture"
+      },
+      {
+        "text": "large heavy bill with pale yellow-orange lower mandible",
+        "parent": "broad flattened bill"
+      },
+      {
+        "text": "conspicuous white tuft of feathers visible above the folded wing",
+        "parent": "prominent wing bars"
+      },
+      {
+        "text": "large head with thick neck giving a bulky appearance",
+        "parent": "rounded head silhouette"
+      },
+      {
+        "text": "dark brownish-gray upperparts with muted contrast",
+        "parent": "upright perching posture"
+      }
+    ]
+  },
+  "Scissor tailed Flycatcher": {
+    "L0": [
+      "upright perching posture",
+      "short flat triangular bill",
+      "rounded wing shape",
+      "proportionally large head",
+      "distinctive plumage coloration"
+    ],
+    "L1": [
+      {
+        "text": "extremely elongated deeply forked tail streamers",
+        "parent": "distinctive plumage coloration"
+      },
+      {
+        "text": "soft pale gray back and head",
+        "parent": "distinctive plumage coloration"
+      },
+      {
+        "text": "vibrant salmon-pink patches under the wings",
+        "parent": "distinctive plumage coloration"
+      },
+      {
+        "text": "slender silhouette with exceptionally long tail feathers",
+        "parent": "upright perching posture"
+      },
+      {
+        "text": "white underparts contrasting with dark wing edges",
+        "parent": "rounded wing shape"
+      }
+    ]
+  },
+  "Vermilion Flycatcher": {
+    "L0": [
+      "upright perching posture",
+      "broad flattened bill",
+      "rounded wing silhouette",
+      "short slender legs",
+      "prominent eye region"
+    ],
+    "L1": [
+      {
+        "text": "intense scarlet red crown and underparts",
+        "parent": "upright perching posture"
+      },
+      {
+        "text": "dark brown mask extending from bill to ear coverts",
+        "parent": "prominent eye region"
+      },
+      {
+        "text": "short black bill lacking prominent bristles",
+        "parent": "broad flattened bill"
+      },
+      {
+        "text": "dark grayish-brown upperparts contrasting with vivid underparts",
+        "parent": "rounded wing silhouette"
+      },
+      {
+        "text": "dark charcoal-colored legs and feet",
+        "parent": "short slender legs"
+      }
+    ]
+  },
+  "Yellow bellied Flycatcher": {
+    "L0": [
+      "upright perching posture",
+      "broad flattened bill",
+      "prominent wing bars",
+      "rounded wing shape",
+      "dull plumage coloration"
+    ],
+    "L1": [
+      {
+        "text": "vibrant sulfur-yellow wash across throat and breast",
+        "parent": "dull plumage coloration"
+      },
+      {
+        "text": "distinctive pale yellowish-white eye ring",
+        "parent": "dull plumage coloration"
+      },
+      {
+        "text": "short primary projection relative to wing length",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "bicolored bill with pale orange-yellow lower mandible",
+        "parent": "broad flattened bill"
+      },
+      {
+        "text": "olive-green upperparts blending into darker wings",
+        "parent": "dull plumage coloration"
+      }
+    ]
+  },
+  "Frigatebird": {
+    "L0": [
+      "extremely long angular wingspan",
+      "deeply forked tail silhouette",
+      "long slender hooked bill",
+      "very short legs",
+      "large throat pouch structure"
+    ],
+    "L1": [
+      {
+        "text": "prominent expansive red inflatable gular sac",
+        "parent": "large throat pouch structure"
+      },
+      {
+        "text": "iridescent dark plumage with metallic sheen",
+        "parent": "extremely long angular wingspan"
+      },
+      {
+        "text": "sharply pointed wing tips with high aspect ratio",
+        "parent": "extremely long angular wingspan"
+      },
+      {
+        "text": "distinctive scissor-like tail bifurcation",
+        "parent": "deeply forked tail silhouette"
+      },
+      {
+        "text": "narrow bill with pronounced terminal hook",
+        "parent": "long slender hooked bill"
+      }
+    ]
+  },
+  "Northern Fulmar": {
+    "L0": [
+      "stout tubular nostrils on top of bill",
+      "thick neck and robust chest",
+      "long stiff wings with rounded tips",
+      "short rounded tail",
+      "heavy hooked bill"
+    ],
+    "L1": [
+      {
+        "text": "distinctive raised tube structure on dorsal bill surface",
+        "parent": "stout tubular nostrils on top of bill"
+      },
+      {
+        "text": "prominent bulbous forehead profile",
+        "parent": "thick neck and robust chest"
+      },
+      {
+        "text": "large white patch on inner primary wing feathers",
+        "parent": "long stiff wings with rounded tips"
+      },
+      {
+        "text": "uniform gray or white-headed color morphs",
+        "parent": "thick neck and robust chest"
+      },
+      {
+        "text": "sharp terminal hook on upper mandible",
+        "parent": "heavy hooked bill"
+      }
+    ]
+  },
+  "Gadwall": {
+    "L0": [
+      "compact rounded body silhouette",
+      "broad flat bill",
+      "short neck profile",
+      "medium length tail",
+      "patterned plumage texture"
+    ],
+    "L1": [
+      {
+        "text": "subtle vermiculated gray body feathers",
+        "parent": "patterned plumage texture"
+      },
+      {
+        "text": "distinctive white speculum on trailing edge of wing",
+        "parent": "compact rounded body silhouette"
+      },
+      {
+        "text": "uniform dark gray bill lacking bright coloration",
+        "parent": "broad flat bill"
+      },
+      {
+        "text": "black upper and lower tail coverts",
+        "parent": "medium length tail"
+      },
+      {
+        "text": "chestnut brown patch on wing coverts",
+        "parent": "compact rounded body silhouette"
+      }
+    ]
+  },
+  "American Goldfinch": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short notched tail",
+      "vibrant plumage patches"
+    ],
+    "L1": [
+      {
+        "text": "plain orange-yellow bill lacking dark markings",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "solid bright yellow body without facial mask",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "black forehead patch contrasting with yellow crown",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "white wing bars on dark wing feathers",
+        "parent": "vibrant plumage patches"
+      },
+      {
+        "text": "white rump patch visible above tail",
+        "parent": "short notched tail"
+      }
+    ]
+  },
+  "European Goldfinch": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short notched tail",
+      "striking wing pattern"
+    ],
+    "L1": [
+      {
+        "text": "vivid red face mask bordered by white and black",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "broad bright yellow wing bar on black flight feathers",
+        "parent": "striking wing pattern"
+      },
+      {
+        "text": "pale ivory-colored bill",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "warm brown flanks and mantle",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "black tail with white terminal spots",
+        "parent": "short notched tail"
+      }
+    ]
+  },
+  "Boat tailed Grackle": {
+    "L0": [
+      "iridescent dark plumage",
+      "stout conical bill",
+      "elongated tail structure",
+      "prominent pale eye",
+      "robust legs and feet"
+    ],
+    "L1": [
+      {
+        "text": "deeply V-shaped keel along the underside of the tail",
+        "parent": "elongated tail structure"
+      },
+      {
+        "text": "pronounced metallic blue-violet sheen on head and neck",
+        "parent": "iridescent dark plumage"
+      },
+      {
+        "text": "exceptionally long and heavy bill base",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "bright yellow iris contrasting with dark facial feathers",
+        "parent": "prominent pale eye"
+      },
+      {
+        "text": "large body size with elongated silhouette",
+        "parent": "robust legs and feet"
+      }
+    ]
+  },
+  "Eared Grebe": {
+    "L0": [
+      "compact rounded body",
+      "slender pointed bill",
+      "lobed feet positioned far back on body",
+      "short tail",
+      "elongated neck"
+    ],
+    "L1": [
+      {
+        "text": "upturned bill profile with thin needle-like appearance",
+        "parent": "slender pointed bill"
+      },
+      {
+        "text": "golden fan-shaped plumage patch extending behind the eye",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "dark charcoal-colored neck and head",
+        "parent": "elongated neck"
+      },
+      {
+        "text": "red iris contrasting with dark facial feathers",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "lack of white secondary wing patches visible at rest",
+        "parent": "short tail"
+      }
+    ]
+  },
+  "Horned Grebe": {
+    "L0": [
+      "compact rounded body silhouette",
+      "sharp pointed bill",
+      "lobed feet positioned far back",
+      "short neck",
+      "dense water-resistant plumage"
+    ],
+    "L1": [
+      {
+        "text": "straight thin bill lacking thick base",
+        "parent": "sharp pointed bill"
+      },
+      {
+        "text": "prominent golden-yellow feather tufts extending behind eyes",
+        "parent": "compact rounded body silhouette"
+      },
+      {
+        "text": "distinct white patch on the trailing edge of the wing",
+        "parent": "dense water-resistant plumage"
+      },
+      {
+        "text": "deep chestnut-red neck and flanks",
+        "parent": "short neck"
+      },
+      {
+        "text": "sharp demarcation between black crown and white throat",
+        "parent": "compact rounded body silhouette"
+      }
+    ]
+  },
+  "Pied billed Grebe": {
+    "L0": [
+      "compact rounded body silhouette",
+      "pointed needle-like bill",
+      "short tail feathers",
+      "long slender neck",
+      "lobate feet positioned far back"
+    ],
+    "L1": [
+      {
+        "text": "short thick blunt bill",
+        "parent": "pointed needle-like bill"
+      },
+      {
+        "text": "prominent black vertical band across the mid-bill",
+        "parent": "pointed needle-like bill"
+      },
+      {
+        "text": "uniform brownish-gray plumage lacking bright crests or plumes",
+        "parent": "compact rounded body silhouette"
+      },
+      {
+        "text": "black throat patch during breeding plumage",
+        "parent": "long slender neck"
+      },
+      {
+        "text": "absence of elongated neck or head feathers",
+        "parent": "long slender neck"
+      }
+    ]
+  },
+  "Western Grebe": {
+    "L0": [
+      "elongated neck silhouette",
+      "pointed bill",
+      "compact body shape",
+      "lobed feet",
+      "eyes positioned high on head"
+    ],
+    "L1": [
+      {
+        "text": "very long slender neck compared to smaller counterparts",
+        "parent": "elongated neck silhouette"
+      },
+      {
+        "text": "sharp yellow-green bill lacking dark bands or patches",
+        "parent": "pointed bill"
+      },
+      {
+        "text": "distinctive sharp line of separation between dark crown and white throat",
+        "parent": "compact body shape"
+      },
+      {
+        "text": "large size relative to smaller, stockier relatives",
+        "parent": "compact body shape"
+      },
+      {
+        "text": "bright red iris set within the dark plumage of the crown",
+        "parent": "eyes positioned high on head"
+      }
+    ]
+  },
+  "Blue Grosbeak": {
+    "L0": [
+      "heavy conical bill",
+      "stout compact body",
+      "rounded wing shape",
+      "medium length tail"
+    ],
+    "L1": [
+      {
+        "text": "deep indigo blue plumage across entire body",
+        "parent": "stout compact body"
+      },
+      {
+        "text": "prominent chestnut brown wing bars",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "silver-gray base of the thick bill",
+        "parent": "heavy conical bill"
+      },
+      {
+        "text": "lack of bold white or yellow patches on wings",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "solid dark tail without white outer feathers",
+        "parent": "medium length tail"
+      }
+    ]
+  },
+  "Evening Grosbeak": {
+    "L0": [
+      "stout conical bill",
+      "compact rounded body",
+      "short thick neck",
+      "medium length tail",
+      "broad wings"
+    ],
+    "L1": [
+      {
+        "text": "massive pale lime-green bill",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "bright yellow forehead and eyebrow stripe",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "vibrant yellow underparts and lower back",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "prominent white secondary wing patches",
+        "parent": "broad wings"
+      },
+      {
+        "text": "deep black tail and flight feathers",
+        "parent": "medium length tail"
+      }
+    ]
+  },
+  "Pine Grosbeak": {
+    "L0": [
+      "stout conical bill",
+      "compact rounded body",
+      "short thick neck",
+      "medium length tail",
+      "broad wings"
+    ],
+    "L1": [
+      {
+        "text": "short stubby bill with curved culmen",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "dull rose-red plumage in males",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "two distinct white wing bars",
+        "parent": "broad wings"
+      },
+      {
+        "text": "grayish underparts with faint streaking",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "dark tail with slightly notched tip",
+        "parent": "medium length tail"
+      }
+    ]
+  },
+  "Rose breasted Grosbeak": {
+    "L0": [
+      "stout conical bill",
+      "compact rounded body",
+      "short neck",
+      "medium length tail"
+    ],
+    "L1": [
+      {
+        "text": "pale ivory-colored bill",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "vibrant triangular patch of red on white chest",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "solid black head and upper back",
+        "parent": "short neck"
+      },
+      {
+        "text": "white wing patches visible on folded wings",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "black tail with white outer corners",
+        "parent": "medium length tail"
+      }
+    ]
+  },
+  "Pigeon Guillemot": {
+    "L0": [
+      "compact rounded body",
+      "short stiff tail",
+      "sharp pointed bill",
+      "short wings",
+      "upright posture"
+    ],
+    "L1": [
+      {
+        "text": "solid dark charcoal plumage with distinct white wing patch",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "bright red feet and legs",
+        "parent": "upright posture"
+      },
+      {
+        "text": "vivid red interior of mouth visible when slightly open",
+        "parent": "sharp pointed bill"
+      },
+      {
+        "text": "white oval patch contrasting with black secondary feathers",
+        "parent": "short wings"
+      },
+      {
+        "text": "short black tail feathers lacking white edges",
+        "parent": "short stiff tail"
+      }
+    ]
+  },
+  "California Gull": {
+    "L0": [
+      "streamlined seabird body",
+      "long narrow pointed wings",
+      "webbed feet",
+      "medium-length straight bill",
+      "pale underbody"
+    ],
+    "L1": [
+      {
+        "text": "yellow bill featuring both red and black spots near the tip",
+        "parent": "medium-length straight bill"
+      },
+      {
+        "text": "dark greenish-gray legs and feet",
+        "parent": "webbed feet"
+      },
+      {
+        "text": "medium-gray mantle darker than smaller relatives",
+        "parent": "streamlined seabird body"
+      },
+      {
+        "text": "extensive black wingtip pattern with small white mirrors",
+        "parent": "long narrow pointed wings"
+      },
+      {
+        "text": "streaked brownish head plumage during non-breeding phase",
+        "parent": "pale underbody"
+      }
+    ]
+  },
+  "Glaucous winged Gull": {
+    "L0": [
+      "streamlined seabird body",
+      "long narrow pointed wings",
+      "webbed feet",
+      "medium-length straight bill",
+      "pale underbody"
+    ],
+    "L1": [
+      {
+        "text": "pale gray wingtips lacking distinct black markings",
+        "parent": "long narrow pointed wings"
+      },
+      {
+        "text": "stout yellow bill with prominent red spot on lower mandible",
+        "parent": "medium-length straight bill"
+      },
+      {
+        "text": "uniform light gray mantle blending into wingtips",
+        "parent": "streamlined seabird body"
+      },
+      {
+        "text": "pinkish-flesh colored legs",
+        "parent": "webbed feet"
+      },
+      {
+        "text": "mottled brownish-gray head and neck in non-breeding plumage",
+        "parent": "pale underbody"
+      }
+    ]
+  },
+  "Heermann Gull": {
+    "L0": [
+      "streamlined seabird body",
+      "long narrow pointed wings",
+      "medium-length straight bill",
+      "pale underbody"
+    ],
+    "L1": [
+      {
+        "text": "distinctive dark gray-brown overall plumage",
+        "parent": "streamlined seabird body"
+      },
+      {
+        "text": "bright red bill with a dark subterminal band",
+        "parent": "medium-length straight bill"
+      },
+      {
+        "text": "white head contrasting with dark body plumage",
+        "parent": "pale underbody"
+      },
+      {
+        "text": "dark gray wing feathers lacking white trailing edges",
+        "parent": "long narrow pointed wings"
+      },
+      {
+        "text": "dark slate-colored mantle and back",
+        "parent": "streamlined seabird body"
+      }
+    ]
+  },
+  "Herring Gull": {
+    "L0": [
+      "robust gull silhouette",
+      "long narrow pointed wings",
+      "stout bill with slight gonydeal angle",
+      "pale underbody",
+      "webbed feet"
+    ],
+    "L1": [
+      {
+        "text": "large heavy bill with prominent red spot on lower mandible",
+        "parent": "stout bill with slight gonydeal angle"
+      },
+      {
+        "text": "pale pinkish legs and feet",
+        "parent": "webbed feet"
+      },
+      {
+        "text": "medium-gray mantle contrasting with black wingtips",
+        "parent": "long narrow pointed wings"
+      },
+      {
+        "text": "large bulky head with sloping forehead profile",
+        "parent": "robust gull silhouette"
+      },
+      {
+        "text": "white head with faint gray streaking in non-breeding plumage",
+        "parent": "pale underbody"
+      }
+    ]
+  },
+  "Ivory Gull": {
+    "L0": [
+      "streamlined seabird body",
+      "long narrow pointed wings",
+      "webbed feet",
+      "medium-length straight bill",
+      "pale underbody"
+    ],
+    "L1": [
+      {
+        "text": "entirely white plumage lacking dark wingtips",
+        "parent": "pale underbody"
+      },
+      {
+        "text": "short black legs contrasting with white body",
+        "parent": "webbed feet"
+      },
+      {
+        "text": "thick bill with dark base and yellow-tipped end",
+        "parent": "medium-length straight bill"
+      },
+      {
+        "text": "rounded tail silhouette",
+        "parent": "streamlined seabird body"
+      },
+      {
+        "text": "uniform white wing surface without dark markings",
+        "parent": "long narrow pointed wings"
+      }
+    ]
+  },
+  "Ring billed Gull": {
+    "L0": [
+      "tapered aerodynamic silhouette",
+      "elongated angular wings",
+      "stout multi-colored bill",
+      "light-toned plumage patterns",
+      "webbed pedal structure"
+    ],
+    "L1": [
+      {
+        "text": "distinctive black band encircling the distal bill section",
+        "parent": "stout multi-colored bill"
+      },
+      {
+        "text": "bright chartreuse-yellow leg coloration",
+        "parent": "webbed pedal structure"
+      },
+      {
+        "text": "pale silver-gray mantle lacking dark slate tones",
+        "parent": "light-toned plumage patterns"
+      },
+      {
+        "text": "white wingtips featuring small distinct black mirrors",
+        "parent": "elongated angular wings"
+      },
+      {
+        "text": "compact head profile with slender neck proportions",
+        "parent": "tapered aerodynamic silhouette"
+      }
+    ]
+  },
+  "Slaty backed Gull": {
+    "L0": [
+      "streamlined seabird body",
+      "long narrow pointed wings",
+      "medium-length straight bill",
+      "pale underbody"
+    ],
+    "L1": [
+      {
+        "text": "very dark charcoal-gray mantle and upperwings",
+        "parent": "streamlined seabird body"
+      },
+      {
+        "text": "extensive white trailing edge on inner wing feathers",
+        "parent": "long narrow pointed wings"
+      },
+      {
+        "text": "thick yellow bill with prominent red subterminal spot",
+        "parent": "medium-length straight bill"
+      },
+      {
+        "text": "pinkish legs and feet",
+        "parent": "streamlined seabird body"
+      },
+      {
+        "text": "white wingtips with large distinct white mirrors",
+        "parent": "long narrow pointed wings"
+      }
+    ]
+  },
+  "Western Gull": {
+    "L0": [
+      "streamlined seabird body",
+      "long narrow pointed wings",
+      "webbed feet",
+      "medium-length straight bill",
+      "pale underbody"
+    ],
+    "L1": [
+      {
+        "text": "very dark slate-gray mantle and upperwings",
+        "parent": "streamlined seabird body"
+      },
+      {
+        "text": "heavy robust bill with prominent red spot on lower mandible",
+        "parent": "medium-length straight bill"
+      },
+      {
+        "text": "fleshy pink legs and feet",
+        "parent": "webbed feet"
+      },
+      {
+        "text": "broad wingtips with limited white spotting",
+        "parent": "long narrow pointed wings"
+      },
+      {
+        "text": "large bulky frame with thick neck",
+        "parent": "streamlined seabird body"
+      }
+    ]
+  },
+  "Anna Hummingbird": {
+    "L0": [
+      "iridescent plumage",
+      "needle-like slender bill",
+      "compact rounded body",
+      "rapidly tapering wing shape",
+      "short tail"
+    ],
+    "L1": [
+      {
+        "text": "extensive rose-pink throat and crown coverage",
+        "parent": "iridescent plumage"
+      },
+      {
+        "text": "straight black bill of moderate length",
+        "parent": "needle-like slender bill"
+      },
+      {
+        "text": "dull grayish-green underparts",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "rounded tail feathers without white tips",
+        "parent": "short tail"
+      },
+      {
+        "text": "darker metallic green back and flanks",
+        "parent": "iridescent plumage"
+      }
+    ]
+  },
+  "Ruby throated Hummingbird": {
+    "L0": [
+      "tiny compact body",
+      "extremely long needle-like bill",
+      "iridescent throat patch",
+      "rapidly beating narrow wings"
+    ],
+    "L1": [
+      {
+        "text": "vibrant metallic red throat patch lacking extended side whiskers",
+        "parent": "iridescent throat patch"
+      },
+      {
+        "text": "solid emerald green back and flanks without orange or rose coloration",
+        "parent": "tiny compact body"
+      },
+      {
+        "text": "straight black bill lacking downward curve",
+        "parent": "extremely long needle-like bill"
+      },
+      {
+        "text": "short tail that does not extend past wingtips when perched",
+        "parent": "tiny compact body"
+      },
+      {
+        "text": "uniform dark wing feathers without rufous base patches",
+        "parent": "rapidly beating narrow wings"
+      }
+    ]
+  },
+  "Rufous Hummingbird": {
+    "L0": [
+      "tiny compact body",
+      "long needle-like bill",
+      "iridescent throat patch",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "intense copper-orange plumage on back and flanks",
+        "parent": "tiny compact body"
+      },
+      {
+        "text": "fiery red-orange throat gorget",
+        "parent": "iridescent throat patch"
+      },
+      {
+        "text": "straight slender black bill",
+        "parent": "long needle-like bill"
+      },
+      {
+        "text": "tapered tail with rufous-edged feathers",
+        "parent": "tiny compact body"
+      }
+    ]
+  },
+  "Green Violetear": {
+    "L0": [
+      "iridescent plumage",
+      "slender needle-like bill",
+      "compact body silhouette",
+      "prominent auricular patch",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "vibrant emerald green body coloration",
+        "parent": "iridescent plumage"
+      },
+      {
+        "text": "deep violet-blue patch extending from the ear coverts",
+        "parent": "prominent auricular patch"
+      },
+      {
+        "text": "straight black bill of moderate length",
+        "parent": "slender needle-like bill"
+      },
+      {
+        "text": "broad tail with a dark subterminal band",
+        "parent": "compact body silhouette"
+      },
+      {
+        "text": "shimmering metallic green throat and chest",
+        "parent": "iridescent plumage"
+      }
+    ]
+  },
+  "Long tailed Jaeger": {
+    "L0": [
+      "hooked tip on short bill",
+      "pointed central tail feathers",
+      "dark upperwing patches",
+      "slender body profile"
+    ],
+    "L1": [
+      {
+        "text": "extremely elongated and thin central tail streamers",
+        "parent": "pointed central tail feathers"
+      },
+      {
+        "text": "small and slender bill lacking heavy base",
+        "parent": "hooked tip on short bill"
+      },
+      {
+        "text": "lack of white primary shafts on upperwing",
+        "parent": "dark upperwing patches"
+      },
+      {
+        "text": "light gray underparts with minimal dark barring",
+        "parent": "slender body profile"
+      }
+    ]
+  },
+  "Pomarine Jaeger": {
+    "L0": [
+      "hooked tip on stout bill",
+      "pointed central tail feathers",
+      "dark wing patches",
+      "broad-winged silhouette"
+    ],
+    "L1": [
+      {
+        "text": "broad, twisted, spoon-shaped central tail feathers",
+        "parent": "pointed central tail feathers"
+      },
+      {
+        "text": "heavy, robust bill with distinct dark tip",
+        "parent": "hooked tip on stout bill"
+      },
+      {
+        "text": "large, prominent white flashes at base of primary feathers",
+        "parent": "dark wing patches"
+      },
+      {
+        "text": "thick-set, bulky body profile",
+        "parent": "broad-winged silhouette"
+      }
+    ]
+  },
+  "Blue Jay": {
+    "L0": [
+      "prominent head crest",
+      "sturdy conical bill",
+      "long rounded tail",
+      "broad wings"
+    ],
+    "L1": [
+      {
+        "text": "erectable blue and white feathered crest",
+        "parent": "prominent head crest"
+      },
+      {
+        "text": "bold black collar encircling the throat",
+        "parent": "sturdy conical bill"
+      },
+      {
+        "text": "vibrant blue upperparts with white underbelly",
+        "parent": "broad wings"
+      },
+      {
+        "text": "long tail with distinct black cross-barring",
+        "parent": "long rounded tail"
+      },
+      {
+        "text": "black facial mask bordering the crest",
+        "parent": "prominent head crest"
+      }
+    ]
+  },
+  "Florida Jay": {
+    "L0": [
+      "sturdy medium-sized body",
+      "prominent rounded crestless head",
+      "stout dark bill",
+      "long graduated tail",
+      "broad rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "absence of black facial mask or throat patch",
+        "parent": "prominent rounded crestless head"
+      },
+      {
+        "text": "uniform dull blue back contrasting with gray underparts",
+        "parent": "sturdy medium-sized body"
+      },
+      {
+        "text": "lack of black crest or white wing bars",
+        "parent": "broad rounded wings"
+      },
+      {
+        "text": "solid blue tail without white terminal edges",
+        "parent": "long graduated tail"
+      },
+      {
+        "text": "plain dark bill lacking colorful base markings",
+        "parent": "stout dark bill"
+      }
+    ]
+  },
+  "Green Jay": {
+    "L0": [
+      "sturdy medium-sized body",
+      "prominent rounded crest",
+      "strong thick-based bill",
+      "long graduated tail",
+      "broad rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "vibrant lime-green back and wing coverts",
+        "parent": "sturdy medium-sized body"
+      },
+      {
+        "text": "black throat and facial mask with blue forehead patch",
+        "parent": "prominent rounded crest"
+      },
+      {
+        "text": "bright yellow outer tail feathers",
+        "parent": "long graduated tail"
+      },
+      {
+        "text": "distinctive yellow underparts",
+        "parent": "sturdy medium-sized body"
+      },
+      {
+        "text": "solid black bill contrasting with facial markings",
+        "parent": "strong thick-based bill"
+      }
+    ]
+  },
+  "Dark eyed Junco": {
+    "L0": [
+      "rounded compact body silhouette",
+      "short conical seed-cracking bill",
+      "distinctive white outer tail feathers",
+      "plain unstreaked plumage patches",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "intense dark charcoal or slate-colored head and breast",
+        "parent": "rounded compact body silhouette"
+      },
+      {
+        "text": "pale pinkish-white bill contrasting with dark face",
+        "parent": "short conical seed-cracking bill"
+      },
+      {
+        "text": "sharp color break between dark chest and white belly",
+        "parent": "plain unstreaked plumage patches"
+      },
+      {
+        "text": "prominent dark eye set against dark facial feathers",
+        "parent": "rounded compact body silhouette"
+      },
+      {
+        "text": "flashing white outer rectrices visible during flight",
+        "parent": "distinctive white outer tail feathers"
+      }
+    ]
+  },
+  "Tropical Kingbird": {
+    "L0": [
+      "upright perching posture",
+      "stout broad-based bill",
+      "long wings with pointed tips",
+      "slightly notched tail",
+      "distinctive facial mask pattern"
+    ],
+    "L1": [
+      {
+        "text": "vibrant lemon-yellow underparts",
+        "parent": "upright perching posture"
+      },
+      {
+        "text": "heavier and longer bill structure",
+        "parent": "stout broad-based bill"
+      },
+      {
+        "text": "olive-green wash across the back and wings",
+        "parent": "long wings with pointed tips"
+      },
+      {
+        "text": "deeply forked tail silhouette",
+        "parent": "slightly notched tail"
+      },
+      {
+        "text": "dark grayish-brown eye stripe without white throat contrast",
+        "parent": "distinctive facial mask pattern"
+      }
+    ]
+  },
+  "Gray Kingbird": {
+    "L0": [
+      "upright perching posture",
+      "large heavy-based bill",
+      "broad rounded wings",
+      "square-tipped tail",
+      "contrasting facial mask"
+    ],
+    "L1": [
+      {
+        "text": "uniform pale ash-gray upperparts",
+        "parent": "upright perching posture"
+      },
+      {
+        "text": "stout black bill lacking yellow-tinged base",
+        "parent": "large heavy-based bill"
+      },
+      {
+        "text": "white throat contrasting with gray breast",
+        "parent": "contrasting facial mask"
+      },
+      {
+        "text": "faint notch at the center of the tail tip",
+        "parent": "square-tipped tail"
+      },
+      {
+        "text": "absence of olive-green tones on back and wings",
+        "parent": "broad rounded wings"
+      }
+    ]
+  },
+  "Belted Kingfisher": {
+    "L0": [
+      "large heavy head",
+      "long dagger-like bill",
+      "compact stocky body",
+      "short tail",
+      "stout legs"
+    ],
+    "L1": [
+      {
+        "text": "prominent shaggy crest on crown",
+        "parent": "large heavy head"
+      },
+      {
+        "text": "solid slate-blue breast band",
+        "parent": "compact stocky body"
+      },
+      {
+        "text": "uniform slate-blue upperparts",
+        "parent": "compact stocky body"
+      },
+      {
+        "text": "white collar encircling the neck",
+        "parent": "large heavy head"
+      },
+      {
+        "text": "straight black bill lacking colorful base",
+        "parent": "long dagger-like bill"
+      }
+    ]
+  },
+  "Green Kingfisher": {
+    "L0": [
+      "large heavy dagger-shaped bill",
+      "compact body with large head",
+      "short tail",
+      "stout legs"
+    ],
+    "L1": [
+      {
+        "text": "dark metallic olive-green upperparts",
+        "parent": "compact body with large head"
+      },
+      {
+        "text": "white collar encircling the neck",
+        "parent": "compact body with large head"
+      },
+      {
+        "text": "slender bill lacking heavy serrated appearance",
+        "parent": "large heavy dagger-shaped bill"
+      },
+      {
+        "text": "white spotting on dark wing coverts",
+        "parent": "compact body with large head"
+      },
+      {
+        "text": "rufous chest band present in males",
+        "parent": "compact body with large head"
+      }
+    ]
+  },
+  "Pied Kingfisher": {
+    "L0": [
+      "large heavy dagger-shaped bill",
+      "compact body with large head",
+      "short tail",
+      "stout legs"
+    ],
+    "L1": [
+      {
+        "text": "monochromatic black and white plumage pattern",
+        "parent": "compact body with large head"
+      },
+      {
+        "text": "double black breast bands in males",
+        "parent": "compact body with large head"
+      },
+      {
+        "text": "long straight black bill lacking bright orange or red coloration",
+        "parent": "large heavy dagger-shaped bill"
+      },
+      {
+        "text": "prominent black eye stripe extending to the back of the head",
+        "parent": "compact body with large head"
+      },
+      {
+        "text": "black and white barred tail feathers",
+        "parent": "short tail"
+      }
+    ]
+  },
+  "Ringed Kingfisher": {
+    "L0": [
+      "large heavy dagger-like bill",
+      "compact body with large head",
+      "short tail",
+      "prominent crest on crown"
+    ],
+    "L1": [
+      {
+        "text": "massive bill with pale base and dark tip",
+        "parent": "large heavy dagger-like bill"
+      },
+      {
+        "text": "extensive deep chestnut underparts",
+        "parent": "compact body with large head"
+      },
+      {
+        "text": "slate-blue upperparts with white collar",
+        "parent": "compact body with large head"
+      },
+      {
+        "text": "short tail with white-barred dark feathers",
+        "parent": "short tail"
+      },
+      {
+        "text": "shaggy crest with slate-blue coloration",
+        "parent": "prominent crest on crown"
+      }
+    ]
+  },
+  "White breasted Kingfisher": {
+    "L0": [
+      "large heavy dagger-shaped bill",
+      "compact body with short tail",
+      "short legs",
+      "broad rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "vibrant red bill",
+        "parent": "large heavy dagger-shaped bill"
+      },
+      {
+        "text": "bright white throat and chest patch",
+        "parent": "compact body with short tail"
+      },
+      {
+        "text": "deep chocolate-brown head and underparts",
+        "parent": "compact body with short tail"
+      },
+      {
+        "text": "iridescent turquoise-blue mantle and wings",
+        "parent": "broad rounded wings"
+      },
+      {
+        "text": "bright red legs and feet",
+        "parent": "short legs"
+      }
+    ]
+  },
+  "Red legged Kittiwake": {
+    "L0": [
+      "compact rounded head silhouette",
+      "short thick bill",
+      "solid gray mantle and upperwings",
+      "white tail with shallow notch",
+      "dark eyes with prominent orbital ring"
+    ],
+    "L1": [
+      {
+        "text": "distinctive bright coral-red legs and feet",
+        "parent": "compact rounded head silhouette"
+      },
+      {
+        "text": "unusually short and stubby yellow bill",
+        "parent": "short thick bill"
+      },
+      {
+        "text": "dark gray wingtips lacking white mirrors",
+        "parent": "solid gray mantle and upperwings"
+      },
+      {
+        "text": "deeply set dark eye contrasting with pale face",
+        "parent": "dark eyes with prominent orbital ring"
+      },
+      {
+        "text": "lack of dark markings on the trailing edge of the wing",
+        "parent": "solid gray mantle and upperwings"
+      }
+    ]
+  },
+  "Horned Lark": {
+    "L0": [
+      "compact rounded body silhouette",
+      "short conical bill",
+      "streaked brownish dorsal plumage",
+      "relatively long hind claw",
+      "rounded wing shape"
+    ],
+    "L1": [
+      {
+        "text": "prominent black feather tufts extending from crown",
+        "parent": "compact rounded body silhouette"
+      },
+      {
+        "text": "distinctive black mask across forehead and eyes",
+        "parent": "compact rounded body silhouette"
+      },
+      {
+        "text": "bold yellow throat patch contrasting with black chest band",
+        "parent": "streaked brownish dorsal plumage"
+      },
+      {
+        "text": "sharp black facial markings framing a pale face",
+        "parent": "short conical bill"
+      },
+      {
+        "text": "dark central tail feathers contrasting with white outer edges",
+        "parent": "rounded wing shape"
+      }
+    ]
+  },
+  "Pacific Loon": {
+    "L0": [
+      "torpedo-shaped body silhouette",
+      "dagger-like pointed bill",
+      "low-profile neck carriage",
+      "dense plumage texture",
+      "set-back leg placement"
+    ],
+    "L1": [
+      {
+        "text": "silvery-gray nape contrasting with dark throat",
+        "parent": "low-profile neck carriage"
+      },
+      {
+        "text": "thin straight bill lacking heavy upward curvature",
+        "parent": "dagger-like pointed bill"
+      },
+      {
+        "text": "distinctive white flank patch visible above waterline",
+        "parent": "torpedo-shaped body silhouette"
+      },
+      {
+        "text": "solid dark throat patch lacking horizontal striping",
+        "parent": "dense plumage texture"
+      },
+      {
+        "text": "compact body profile with minimal tail projection",
+        "parent": "set-back leg placement"
+      }
+    ]
+  },
+  "Mallard": {
+    "L0": [
+      "broad flattened bill",
+      "compact rounded body",
+      "short legs positioned mid-body",
+      "broad rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "iridescent green head with narrow white neck ring",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "bright yellow bill color",
+        "parent": "broad flattened bill"
+      },
+      {
+        "text": "vibrant violet-blue wing patch bordered by white",
+        "parent": "broad rounded wings"
+      },
+      {
+        "text": "bright orange legs and feet",
+        "parent": "short legs positioned mid-body"
+      },
+      {
+        "text": "curled central tail feathers",
+        "parent": "compact rounded body"
+      }
+    ]
+  },
+  "Western Meadowlark": {
+    "L0": [
+      "stout conical bill",
+      "compact rounded body",
+      "short tail with white outer feathers",
+      "prominent yellow underparts",
+      "streaked brown and black upperparts"
+    ],
+    "L1": [
+      {
+        "text": "intense yellow coloration extending to the malar region",
+        "parent": "prominent yellow underparts"
+      },
+      {
+        "text": "distinct black V-shaped chest patch",
+        "parent": "prominent yellow underparts"
+      },
+      {
+        "text": "heavy dark brown streaking on flanks",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "bold white eyebrow stripe with yellow patch near the base of the bill",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "complex mottled pattern of light and dark brown on wings",
+        "parent": "streaked brown and black upperparts"
+      }
+    ]
+  },
+  "Hooded Merganser": {
+    "L0": [
+      "slender serrated bill",
+      "streamlined aquatic silhouette",
+      "distinctive head plumage",
+      "compact body shape"
+    ],
+    "L1": [
+      {
+        "text": "large retractable white-centered crest",
+        "parent": "distinctive head plumage"
+      },
+      {
+        "text": "short narrow dark bill",
+        "parent": "slender serrated bill"
+      },
+      {
+        "text": "dark brown flanks with vertical white stripes",
+        "parent": "compact body shape"
+      },
+      {
+        "text": "rounded body profile with short neck",
+        "parent": "streamlined aquatic silhouette"
+      }
+    ]
+  },
+  "Red breasted Merganser": {
+    "L0": [
+      "slender serrated bill",
+      "streamlined aquatic body",
+      "prominent head crest",
+      "distinctive wing patches"
+    ],
+    "L1": [
+      {
+        "text": "long thin bill colored entirely red",
+        "parent": "slender serrated bill"
+      },
+      {
+        "text": "shaggy double-pointed crest extending from back of head",
+        "parent": "prominent head crest"
+      },
+      {
+        "text": "rusty-colored breast patch with dark streaks",
+        "parent": "streamlined aquatic body"
+      },
+      {
+        "text": "large white wing patch divided by dark bars",
+        "parent": "distinctive wing patches"
+      }
+    ]
+  },
+  "Mockingbird": {
+    "L0": [
+      "slender body with long tail",
+      "slightly downcurved bill",
+      "prominent wing bars",
+      "rounded wing shape",
+      "long legs for ground movement"
+    ],
+    "L1": [
+      {
+        "text": "large white patches visible on wings during flight",
+        "parent": "prominent wing bars"
+      },
+      {
+        "text": "outer white tail feathers contrasting with dark central feathers",
+        "parent": "slender body with long tail"
+      },
+      {
+        "text": "uniform gray upperparts fading to white underparts",
+        "parent": "slender body with long tail"
+      },
+      {
+        "text": "thin black line extending from the eye to the bill",
+        "parent": "slightly downcurved bill"
+      },
+      {
+        "text": "dark gray legs and feet",
+        "parent": "long legs for ground movement"
+      }
+    ]
+  },
+  "Nighthawk": {
+    "L0": [
+      "extremely long pointed wings",
+      "cryptic mottled brown and gray plumage",
+      "very short and weak legs",
+      "tiny bill with wide gape",
+      "large dark eyes"
+    ],
+    "L1": [
+      {
+        "text": "prominent white wing bar visible during flight",
+        "parent": "extremely long pointed wings"
+      },
+      {
+        "text": "intricate black and white barring on underparts",
+        "parent": "cryptic mottled brown and gray plumage"
+      },
+      {
+        "text": "notched tail silhouette when perched",
+        "parent": "extremely long pointed wings"
+      },
+      {
+        "text": "white throat patch contrasting with dark chest",
+        "parent": "cryptic mottled brown and gray plumage"
+      },
+      {
+        "text": "flattened head profile with minimal visible neck",
+        "parent": "large dark eyes"
+      }
+    ]
+  },
+  "Clark Nutcracker": {
+    "L0": [
+      "stout conical bill",
+      "rounded wing silhouette",
+      "sturdy medium-length legs",
+      "short square-ended tail",
+      "dense plumage texture"
+    ],
+    "L1": [
+      {
+        "text": "long slender pointed bill adapted for probing",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "solid black flight feathers contrasting with gray body",
+        "parent": "rounded wing silhouette"
+      },
+      {
+        "text": "uniform ash-gray body coloration",
+        "parent": "dense plumage texture"
+      },
+      {
+        "text": "prominent white outer tail feathers visible in flight",
+        "parent": "short square-ended tail"
+      },
+      {
+        "text": "blackish legs and feet",
+        "parent": "sturdy medium-length legs"
+      }
+    ]
+  },
+  "White breasted Nuthatch": {
+    "L0": [
+      "compact rounded body silhouette",
+      "short tail with squared tip",
+      "long thin pointed bill",
+      "large dark eye",
+      "short sturdy legs"
+    ],
+    "L1": [
+      {
+        "text": "clean white face and throat contrasting with dark crown",
+        "parent": "compact rounded body silhouette"
+      },
+      {
+        "text": "slate gray upperparts with white wing edges",
+        "parent": "compact rounded body silhouette"
+      },
+      {
+        "text": "black cap extending from forehead to upper back",
+        "parent": "large dark eye"
+      },
+      {
+        "text": "chestnut-toned lower belly and undertail",
+        "parent": "short sturdy legs"
+      },
+      {
+        "text": "straight needle-like bill with slight upward tilt",
+        "parent": "long thin pointed bill"
+      }
+    ]
+  },
+  "Baltimore Oriole": {
+    "L0": [
+      "slender pointed bill",
+      "vibrant plumage coloration",
+      "rounded wing silhouette",
+      "medium-length tail",
+      "contrasting wing bars"
+    ],
+    "L1": [
+      {
+        "text": "solid black head and throat patch",
+        "parent": "vibrant plumage coloration"
+      },
+      {
+        "text": "intense flame-orange breast and belly",
+        "parent": "vibrant plumage coloration"
+      },
+      {
+        "text": "white wing bar edges on black coverts",
+        "parent": "contrasting wing bars"
+      },
+      {
+        "text": "entirely black back and mantle",
+        "parent": "rounded wing silhouette"
+      },
+      {
+        "text": "black tail with orange outer corners",
+        "parent": "medium-length tail"
+      }
+    ]
+  },
+  "Hooded Oriole": {
+    "L0": [
+      "slender pointed bill",
+      "vibrant yellow or orange plumage",
+      "contrasting black wing markings",
+      "long rounded tail"
+    ],
+    "L1": [
+      {
+        "text": "strongly decurved and thin bill profile",
+        "parent": "slender pointed bill"
+      },
+      {
+        "text": "extensive orange-yellow coloration on head and neck",
+        "parent": "vibrant yellow or orange plumage"
+      },
+      {
+        "text": "black throat patch extending to the upper chest",
+        "parent": "vibrant yellow or orange plumage"
+      },
+      {
+        "text": "two distinct white wing bars on dark wings",
+        "parent": "contrasting black wing markings"
+      },
+      {
+        "text": "narrower and more elongated tail silhouette",
+        "parent": "long rounded tail"
+      }
+    ]
+  },
+  "Orchard Oriole": {
+    "L0": [
+      "slender pointed bill",
+      "compact body silhouette",
+      "rounded wing shape",
+      "medium-length tail",
+      "vibrant plumage patches"
+    ],
+    "L1": [
+      {
+        "text": "deep chestnut underparts contrasting with black head",
+        "parent": "vibrant plumage patches"
+      },
+      {
+        "text": "smaller overall body size compared to larger relatives",
+        "parent": "compact body silhouette"
+      },
+      {
+        "text": "shorter and more delicate bill structure",
+        "parent": "slender pointed bill"
+      },
+      {
+        "text": "lack of extensive orange or yellow belly coloration",
+        "parent": "vibrant plumage patches"
+      },
+      {
+        "text": "narrow white wing bars on dark wings",
+        "parent": "rounded wing shape"
+      }
+    ]
+  },
+  "Scott Oriole": {
+    "L0": [
+      "slender pointed bill",
+      "vibrant yellow or orange plumage",
+      "contrasting black wing markings",
+      "medium length tail",
+      "compact songbird silhouette"
+    ],
+    "L1": [
+      {
+        "text": "deep lemon-yellow body contrasting with jet-black head and chest",
+        "parent": "vibrant yellow or orange plumage"
+      },
+      {
+        "text": "solid black back and throat patch",
+        "parent": "compact songbird silhouette"
+      },
+      {
+        "text": "single white wing bar on black wing coverts",
+        "parent": "contrasting black wing markings"
+      },
+      {
+        "text": "entirely black tail feathers",
+        "parent": "medium length tail"
+      },
+      {
+        "text": "sharply tapered and slightly decurved bill",
+        "parent": "slender pointed bill"
+      }
+    ]
+  },
+  "Ovenbird": {
+    "L0": [
+      "compact rounded body silhouette",
+      "stout pointed bill",
+      "prominent eye ring",
+      "streaked underparts",
+      "brownish dorsal plumage"
+    ],
+    "L1": [
+      {
+        "text": "distinctive orange crown stripe bordered by black lines",
+        "parent": "compact rounded body silhouette"
+      },
+      {
+        "text": "bold dark streaks covering white chest and flanks",
+        "parent": "streaked underparts"
+      },
+      {
+        "text": "bright white circular ring encircling the eye",
+        "parent": "prominent eye ring"
+      },
+      {
+        "text": "uniform olive-brown upperparts without wing bars",
+        "parent": "brownish dorsal plumage"
+      },
+      {
+        "text": "sturdy pinkish legs adapted for ground movement",
+        "parent": "compact rounded body silhouette"
+      }
+    ]
+  },
+  "Brown Pelican": {
+    "L0": [
+      "massive expandable throat pouch",
+      "long thick bill with hooked tip",
+      "large bulky body silhouette",
+      "broad expansive wingspan",
+      "short thick legs"
+    ],
+    "L1": [
+      {
+        "text": "dark brown and gray mottled plumage",
+        "parent": "large bulky body silhouette"
+      },
+      {
+        "text": "yellowish crown and white neck markings",
+        "parent": "large bulky body silhouette"
+      },
+      {
+        "text": "dull grayish-brown bill and pouch",
+        "parent": "massive expandable throat pouch"
+      },
+      {
+        "text": "darker primary and secondary flight feathers",
+        "parent": "broad expansive wingspan"
+      },
+      {
+        "text": "darker coloration on the bill base",
+        "parent": "long thick bill with hooked tip"
+      }
+    ]
+  },
+  "White Pelican": {
+    "L0": [
+      "massive expandable throat pouch",
+      "long broad wings",
+      "short thick legs",
+      "large heavy bill",
+      "bulky body silhouette"
+    ],
+    "L1": [
+      {
+        "text": "predominantly white plumage with black primary wing feathers",
+        "parent": "bulky body silhouette"
+      },
+      {
+        "text": "bright orange-yellow bill and pouch without dark pigmentation",
+        "parent": "massive expandable throat pouch"
+      },
+      {
+        "text": "prominent vertical horn-like plate on upper bill during breeding",
+        "parent": "large heavy bill"
+      },
+      {
+        "text": "bright orange legs and feet",
+        "parent": "short thick legs"
+      },
+      {
+        "text": "extensive black wingtips visible during flight",
+        "parent": "long broad wings"
+      }
+    ]
+  },
+  "Western Wood Pewee": {
+    "L0": [
+      "upright perching posture",
+      "broad flattened bill base",
+      "long pointed wings",
+      "dull grayish-brown plumage",
+      "prominent wing bars"
+    ],
+    "L1": [
+      {
+        "text": "elongated primary feathers extending well down the tail",
+        "parent": "long pointed wings"
+      },
+      {
+        "text": "dark olive-gray chest band contrasting with pale belly",
+        "parent": "dull grayish-brown plumage"
+      },
+      {
+        "text": "distinctly pale lower mandible base",
+        "parent": "broad flattened bill base"
+      },
+      {
+        "text": "muted whitish wing bars",
+        "parent": "prominent wing bars"
+      },
+      {
+        "text": "slender silhouette with relatively large head",
+        "parent": "upright perching posture"
+      }
+    ]
+  },
+  "Sayornis": {
+    "L0": [
+      "upright posture",
+      "broad flat bill",
+      "rounded tail silhouette",
+      "subtle plumage coloration",
+      "prominent dark eye"
+    ],
+    "L1": [
+      {
+        "text": "distinctive tail-flicking stance",
+        "parent": "upright posture"
+      },
+      {
+        "text": "short bristles at the base of the bill",
+        "parent": "broad flat bill"
+      },
+      {
+        "text": "slightly notched tail tip",
+        "parent": "rounded tail silhouette"
+      },
+      {
+        "text": "uniform dusky gray or brownish-gray body tones",
+        "parent": "subtle plumage coloration"
+      },
+      {
+        "text": "lack of bold eye-ring or facial markings",
+        "parent": "prominent dark eye"
+      }
+    ]
+  },
+  "American Pipit": {
+    "L0": [
+      "slender ground-dwelling silhouette",
+      "thin pointed bill",
+      "long tail with white outer feathers",
+      "streaked brownish plumage",
+      "elongated hind claw"
+    ],
+    "L1": [
+      {
+        "text": "dull grayish-brown upperparts with faint streaking",
+        "parent": "streaked brownish plumage"
+      },
+      {
+        "text": "prominent pale eye-ring contrasting with dark lores",
+        "parent": "slender ground-dwelling silhouette"
+      },
+      {
+        "text": "dark brown legs and feet",
+        "parent": "elongated hind claw"
+      },
+      {
+        "text": "fine dark streaks concentrated on the chest and flanks",
+        "parent": "streaked brownish plumage"
+      },
+      {
+        "text": "narrow bill with yellowish base to the lower mandible",
+        "parent": "thin pointed bill"
+      }
+    ]
+  },
+  "Whip poor Will": {
+    "L0": [
+      "cryptic mottled brown plumage",
+      "extremely short and weak legs",
+      "very wide flat bill with bristles",
+      "long rounded wings",
+      "large dark eyes"
+    ],
+    "L1": [
+      {
+        "text": "distinct white throat patch bordered by dark collar",
+        "parent": "cryptic mottled brown plumage"
+      },
+      {
+        "text": "broad white tips on outer tail feathers",
+        "parent": "long rounded wings"
+      },
+      {
+        "text": "intricate black and gray streaking on dorsal surface",
+        "parent": "cryptic mottled brown plumage"
+      },
+      {
+        "text": "prominent rictal bristles surrounding base of bill",
+        "parent": "very wide flat bill with bristles"
+      },
+      {
+        "text": "rounded wing shape with muted brown barring",
+        "parent": "long rounded wings"
+      }
+    ]
+  },
+  "Horned Puffin": {
+    "L0": [
+      "compact rotund body",
+      "large colorful laterally compressed bill",
+      "short rounded wings",
+      "upright posture",
+      "distinctive facial markings"
+    ],
+    "L1": [
+      {
+        "text": "prominent fleshy black horn-like projection above the eye",
+        "parent": "distinctive facial markings"
+      },
+      {
+        "text": "bright yellow-orange bill base transitioning to red tip",
+        "parent": "large colorful laterally compressed bill"
+      },
+      {
+        "text": "solid black upperparts contrasting with white underparts",
+        "parent": "compact rotund body"
+      },
+      {
+        "text": "bright orange-red feet and legs",
+        "parent": "upright posture"
+      },
+      {
+        "text": "white face patch extending behind the eye",
+        "parent": "distinctive facial markings"
+      }
+    ]
+  },
+  "Common Raven": {
+    "L0": [
+      "large robust dark-plumaged body",
+      "heavy curved bill with thick base",
+      "stout legs and feet",
+      "broad wings with finger-like primary feathers"
+    ],
+    "L1": [
+      {
+        "text": "entirely black plumage lacking white neck patches",
+        "parent": "large robust dark-plumaged body"
+      },
+      {
+        "text": "wedge-shaped tail silhouette visible in flight",
+        "parent": "large robust dark-plumaged body"
+      },
+      {
+        "text": "prominent shaggy throat feathers",
+        "parent": "heavy curved bill with thick base"
+      },
+      {
+        "text": "uniformly dark black feathers across the entire nape",
+        "parent": "large robust dark-plumaged body"
+      }
+    ]
+  },
+  "White necked Raven": {
+    "L0": [
+      "stout heavy-duty bill",
+      "large bulky body silhouette",
+      "broad rounded wingtips",
+      "wedge-shaped tail",
+      "all-black plumage"
+    ],
+    "L1": [
+      {
+        "text": "prominent white patch at the base of the hindneck",
+        "parent": "all-black plumage"
+      },
+      {
+        "text": "exceptionally deep and massive bill structure",
+        "parent": "stout heavy-duty bill"
+      },
+      {
+        "text": "shorter tail length relative to total body size",
+        "parent": "wedge-shaped tail"
+      },
+      {
+        "text": "shorter and broader wing profile",
+        "parent": "broad rounded wingtips"
+      }
+    ]
+  },
+  "American Redstart": {
+    "L0": [
+      "small slender songbird silhouette",
+      "thin pointed insectivorous bill",
+      "rounded wing shape",
+      "long tail with rounded edges",
+      "distinctive contrasting plumage patches"
+    ],
+    "L1": [
+      {
+        "text": "vibrant orange-red wing and tail base patches",
+        "parent": "distinctive contrasting plumage patches"
+      },
+      {
+        "text": "glossy black upperparts in males",
+        "parent": "small slender songbird silhouette"
+      },
+      {
+        "text": "white belly contrasting with dark breast",
+        "parent": "distinctive contrasting plumage patches"
+      },
+      {
+        "text": "broad orange-red band across the spread tail",
+        "parent": "long tail with rounded edges"
+      },
+      {
+        "text": "delicate needle-like beak structure",
+        "parent": "thin pointed insectivorous bill"
+      }
+    ]
+  },
+  "Geococcyx": {
+    "L0": [
+      "elongated slender body silhouette",
+      "prominent erectile head crest",
+      "long graduated tail feathers",
+      "stout slightly decurved bill",
+      "strong muscular legs"
+    ],
+    "L1": [
+      {
+        "text": "streaked brown and white plumage pattern",
+        "parent": "elongated slender body silhouette"
+      },
+      {
+        "text": "distinctive patch of bare orange-red skin behind the eye",
+        "parent": "prominent erectile head crest"
+      },
+      {
+        "text": "broad white tips on outer tail feathers",
+        "parent": "long graduated tail feathers"
+      },
+      {
+        "text": "dark brown upper mandible with lighter lower mandible",
+        "parent": "stout slightly decurved bill"
+      },
+      {
+        "text": "large zygodactyl foot structure",
+        "parent": "strong muscular legs"
+      }
+    ]
+  },
+  "Loggerhead Shrike": {
+    "L0": [
+      "stout hooked bill",
+      "prominent dark facial mask",
+      "compact rounded body",
+      "long graduated tail",
+      "contrasting wing patches"
+    ],
+    "L1": [
+      {
+        "text": "thick black mask extending across the bridge of the bill",
+        "parent": "prominent dark facial mask"
+      },
+      {
+        "text": "solid black bill lacking a pale base",
+        "parent": "stout hooked bill"
+      },
+      {
+        "text": "dark gray upperparts with minimal white edging on scapulars",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "shorter tail length relative to total body size",
+        "parent": "long graduated tail"
+      },
+      {
+        "text": "smaller white wing mirrors restricted to primary feathers",
+        "parent": "contrasting wing patches"
+      }
+    ]
+  },
+  "Great Grey Shrike": {
+    "L0": [
+      "stout hooked bill",
+      "prominent dark facial mask",
+      "rounded wings",
+      "long graduated tail",
+      "compact upright posture"
+    ],
+    "L1": [
+      {
+        "text": "large bill with pale base on lower mandible",
+        "parent": "stout hooked bill"
+      },
+      {
+        "text": "narrow facial mask that does not meet over the forehead",
+        "parent": "prominent dark facial mask"
+      },
+      {
+        "text": "white wing patch visible during flight",
+        "parent": "rounded wings"
+      },
+      {
+        "text": "extensive white outer tail feathers",
+        "parent": "long graduated tail"
+      },
+      {
+        "text": "pale grey upperparts with lighter underbody",
+        "parent": "compact upright posture"
+      }
+    ]
+  },
+  "Baird Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "streaked brownish plumage",
+      "short rounded wings",
+      "notched tail"
+    ],
+    "L1": [
+      {
+        "text": "prominent ochre-colored central crown stripe",
+        "parent": "streaked brownish plumage"
+      },
+      {
+        "text": "distinctive dark malar stripes framing a buffy throat",
+        "parent": "streaked brownish plumage"
+      },
+      {
+        "text": "fine black streaking across the upper breast",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "pale buffy wash across the face and supercilium",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "relatively small and slender bill profile",
+        "parent": "conical seed-cracking bill"
+      }
+    ]
+  },
+  "Black throated Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short to medium length tail",
+      "streaked or patterned plumage",
+      "distinctive facial markings"
+    ],
+    "L1": [
+      {
+        "text": "solid black triangular patch covering throat and chin",
+        "parent": "distinctive facial markings"
+      },
+      {
+        "text": "prominent white eyebrow and malar stripes framing dark face",
+        "parent": "distinctive facial markings"
+      },
+      {
+        "text": "uniform gray chest and flanks lacking brown streaks",
+        "parent": "streaked or patterned plumage"
+      },
+      {
+        "text": "small dark gray bill contrasting with white facial stripes",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "plain unstreaked brownish-gray back and wings",
+        "parent": "streaked or patterned plumage"
+      }
+    ]
+  },
+  "Brewer Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "rounded wing silhouette",
+      "streaked brownish dorsal plumage",
+      "short-to-medium length tail",
+      "distinct facial pattern"
+    ],
+    "L1": [
+      {
+        "text": "very small and slender bill",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "plain grayish-brown breast lacking central dark spot",
+        "parent": "streaked brownish dorsal plumage"
+      },
+      {
+        "text": "finely streaked crown with a pale central stripe",
+        "parent": "distinct facial pattern"
+      },
+      {
+        "text": "lack of bold white or black facial stripes",
+        "parent": "distinct facial pattern"
+      },
+      {
+        "text": "narrowly notched tail tip",
+        "parent": "short-to-medium length tail"
+      }
+    ]
+  },
+  "Chipping Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "rounded wing silhouette",
+      "streaked or mottled brown plumage",
+      "short to medium length tail",
+      "distinct facial patterning"
+    ],
+    "L1": [
+      {
+        "text": "solid bright chestnut crown patch",
+        "parent": "distinct facial patterning"
+      },
+      {
+        "text": "sharp black eye-line extending through the lores",
+        "parent": "distinct facial patterning"
+      },
+      {
+        "text": "unstreaked plain gray underparts",
+        "parent": "streaked or mottled brown plumage"
+      },
+      {
+        "text": "small slender bill lacking heavy dark coloration",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "white supercilium contrasting with the dark crown",
+        "parent": "distinct facial patterning"
+      }
+    ]
+  },
+  "Clay colored Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short-to-medium length tail",
+      "streaked brownish plumage",
+      "distinctive facial markings"
+    ],
+    "L1": [
+      {
+        "text": "pale gray collar contrasting with brown nape",
+        "parent": "distinctive facial markings"
+      },
+      {
+        "text": "dark brown lateral crown stripes bordering a pale central stripe",
+        "parent": "distinctive facial markings"
+      },
+      {
+        "text": "plain buffy-brown breast lacking central spot or heavy streaks",
+        "parent": "streaked brownish plumage"
+      },
+      {
+        "text": "small delicate bill with light pinkish-brown tone",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "prominent pale supercilium extending above the eye",
+        "parent": "distinctive facial markings"
+      }
+    ]
+  },
+  "House Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short neck",
+      "streaked or patterned plumage",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "stout, blunt, and unstreaked bill",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "prominent black throat and chest patch",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "solid gray crown bordered by chestnut-brown nape",
+        "parent": "short neck"
+      },
+      {
+        "text": "lack of distinct facial stripes or eye-rings",
+        "parent": "streaked or patterned plumage"
+      },
+      {
+        "text": "single bold white wing bar on dark brown wing coverts",
+        "parent": "short rounded wings"
+      }
+    ]
+  },
+  "Field Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short neck with distinct head shape",
+      "streaked or patterned plumage",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "distinctive pinkish-colored bill",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "plain unstreaked buffy-brown breast",
+        "parent": "streaked or patterned plumage"
+      },
+      {
+        "text": "prominent white eye ring",
+        "parent": "short neck with distinct head shape"
+      },
+      {
+        "text": "rufous-colored crown and ear patch",
+        "parent": "short neck with distinct head shape"
+      },
+      {
+        "text": "grayish face and neck sides",
+        "parent": "compact rounded body"
+      }
+    ]
+  },
+  "Fox Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "rounded wing silhouette",
+      "streaked or patterned plumage",
+      "short neck and compact body"
+    ],
+    "L1": [
+      {
+        "text": "heavy dark brown triangular spots on breast",
+        "parent": "streaked or patterned plumage"
+      },
+      {
+        "text": "thick reddish-brown or rust-colored upperparts",
+        "parent": "streaked or patterned plumage"
+      },
+      {
+        "text": "stout and relatively thick bill base",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "prominent gray or reddish-brown cheek patch",
+        "parent": "short neck and compact body"
+      },
+      {
+        "text": "distinctive rufous-toned tail feathers",
+        "parent": "rounded wing silhouette"
+      }
+    ]
+  },
+  "Grasshopper Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short pointed tail",
+      "streaked brownish plumage",
+      "prominent eye ring or facial markings"
+    ],
+    "L1": [
+      {
+        "text": "unstreaked buffy breast and flanks",
+        "parent": "streaked brownish plumage"
+      },
+      {
+        "text": "flat-crowned head profile with large bill",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "yellow patch at the bend of the wing",
+        "parent": "streaked brownish plumage"
+      },
+      {
+        "text": "yellow spot between the eye and bill",
+        "parent": "prominent eye ring or facial markings"
+      },
+      {
+        "text": "short tail with sharply pointed rectrices",
+        "parent": "short pointed tail"
+      }
+    ]
+  },
+  "Harris Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "rounded wing shape",
+      "streaked or patterned dorsal plumage",
+      "short to medium length tail",
+      "compact body silhouette"
+    ],
+    "L1": [
+      {
+        "text": "solid black face mask extending from forehead to throat",
+        "parent": "compact body silhouette"
+      },
+      {
+        "text": "distinctive pink-colored bill",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "heavy black bib patch on the upper chest",
+        "parent": "compact body silhouette"
+      },
+      {
+        "text": "grayish-brown mottled back with dark central streaks",
+        "parent": "streaked or patterned dorsal plumage"
+      },
+      {
+        "text": "prominent dark gray crown contrasting with lighter facial edges",
+        "parent": "compact body silhouette"
+      }
+    ]
+  },
+  "Henslow Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short pointed tail",
+      "streaked plumage pattern",
+      "distinct facial markings"
+    ],
+    "L1": [
+      {
+        "text": "olive-green wash on head and nape",
+        "parent": "distinct facial markings"
+      },
+      {
+        "text": "heavy dark malar stripe and lateral throat stripe",
+        "parent": "distinct facial markings"
+      },
+      {
+        "text": "rufous-colored wing coverts and back feathers",
+        "parent": "streaked plumage pattern"
+      },
+      {
+        "text": "short, sharply pointed tail feathers",
+        "parent": "short pointed tail"
+      },
+      {
+        "text": "pale, relatively large and thick-based bill",
+        "parent": "conical seed-cracking bill"
+      }
+    ]
+  },
+  "Le Conte Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "short rounded wings",
+      "streaked brownish plumage",
+      "stout body silhouette",
+      "notched tail feathers"
+    ],
+    "L1": [
+      {
+        "text": "vivid orange-buff face and breast",
+        "parent": "streaked brownish plumage"
+      },
+      {
+        "text": "distinctive gray cheek patch bordered by dark lines",
+        "parent": "stout body silhouette"
+      },
+      {
+        "text": "fine dark streaking on creamy white flanks",
+        "parent": "streaked brownish plumage"
+      },
+      {
+        "text": "sharp white central crown stripe",
+        "parent": "stout body silhouette"
+      },
+      {
+        "text": "narrow pointed tail feathers",
+        "parent": "notched tail feathers"
+      }
+    ]
+  },
+  "Lincoln Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "rounded wing shape",
+      "streaked plumage pattern",
+      "short neck and compact body",
+      "brownish dorsal coloration"
+    ],
+    "L1": [
+      {
+        "text": "fine, sharp, dark streaks on a buff-colored chest",
+        "parent": "streaked plumage pattern"
+      },
+      {
+        "text": "distinctive buffy wash across the upper breast",
+        "parent": "short neck and compact body"
+      },
+      {
+        "text": "grayish face with a prominent buffy malar stripe",
+        "parent": "brownish dorsal coloration"
+      },
+      {
+        "text": "small, delicate, dark-tipped bill",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "narrow, dark eye-line bordered by pale eyebrow",
+        "parent": "brownish dorsal coloration"
+      }
+    ]
+  },
+  "Nelson Sharp tailed Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short rounded wings",
+      "streaked plumage patterns",
+      "short tail"
+    ],
+    "L1": [
+      {
+        "text": "bright orange-buff face patch bordered by dark gray",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "fine dark streaking on a creamy buff breast",
+        "parent": "streaked plumage patterns"
+      },
+      {
+        "text": "pointed, stiff-looking tail feathers",
+        "parent": "short tail"
+      },
+      {
+        "text": "distinctive dark crown stripes separated by a pale median line",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "small, slender, and delicate bill shape",
+        "parent": "conical seed-cracking bill"
+      }
+    ]
+  },
+  "Savannah Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "streaked plumage pattern",
+      "short pointed tail",
+      "brown and buff earth-toned coloration"
+    ],
+    "L1": [
+      {
+        "text": "yellowish wash on the supercilium near the eye",
+        "parent": "brown and buff earth-toned coloration"
+      },
+      {
+        "text": "fine dark brown breast streaking against a white background",
+        "parent": "streaked plumage pattern"
+      },
+      {
+        "text": "short and notched tail silhouette",
+        "parent": "short pointed tail"
+      },
+      {
+        "text": "small and slender bill shape",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "prominent pale median crown stripe",
+        "parent": "compact rounded body"
+      }
+    ]
+  },
+  "Seaside Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short pointed tail",
+      "streaked plumage pattern"
+    ],
+    "L1": [
+      {
+        "text": "large heavy bill with dark gray coloration",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "uniform olive-gray dorsal coloration lacking bold crown stripes",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "distinctive bright yellow patch in front of the eye",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "stiff pointed tail feathers with narrow shape",
+        "parent": "short pointed tail"
+      },
+      {
+        "text": "faint blurry streaking on the chest and flanks",
+        "parent": "streaked plumage pattern"
+      }
+    ]
+  },
+  "Song Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "rounded wing silhouette",
+      "streaked or patterned plumage",
+      "short neck and compact body"
+    ],
+    "L1": [
+      {
+        "text": "prominent dark central breast spot",
+        "parent": "streaked or patterned plumage"
+      },
+      {
+        "text": "heavy brown malar stripe extending from the bill",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "dense brown streaking on white underparts",
+        "parent": "streaked or patterned plumage"
+      },
+      {
+        "text": "rounded tail with slightly graduated feathers",
+        "parent": "short neck and compact body"
+      },
+      {
+        "text": "grayish eyebrow stripe contrasting with brown crown",
+        "parent": "short neck and compact body"
+      }
+    ]
+  },
+  "Tree Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "streaked brownish dorsal plumage",
+      "short tail with squared or slightly notched tip"
+    ],
+    "L1": [
+      {
+        "text": "solid chestnut-brown crown patch",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "distinct black spot on white cheek patch",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "bicolored bill with dark upper and lighter lower mandible",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "prominent white wing bar contrasting with dark wing coverts",
+        "parent": "streaked brownish dorsal plumage"
+      },
+      {
+        "text": "unstreaked grayish-white underparts",
+        "parent": "compact rounded body"
+      }
+    ]
+  },
+  "Vesper Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "streaked brownish plumage",
+      "rounded wing shape",
+      "short to medium length tail",
+      "distinctive facial markings"
+    ],
+    "L1": [
+      {
+        "text": "prominent white outer tail feathers visible during flight",
+        "parent": "short to medium length tail"
+      },
+      {
+        "text": "distinct chestnut-colored patch at the bend of the wing",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "bold white eye-ring contrasting with dark cheek patch",
+        "parent": "distinctive facial markings"
+      },
+      {
+        "text": "fine dark streaking across the chest and flanks",
+        "parent": "streaked brownish plumage"
+      },
+      {
+        "text": "pale pinkish-toned legs and feet",
+        "parent": "conical seed-cracking bill"
+      }
+    ]
+  },
+  "White crowned Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "rounded compact body shape",
+      "streaked or patterned plumage",
+      "short rounded wings",
+      "prominent facial markings"
+    ],
+    "L1": [
+      {
+        "text": "bold alternating black and white vertical crown stripes",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "plain gray breast and throat lacking central spots or streaks",
+        "parent": "streaked or patterned plumage"
+      },
+      {
+        "text": "solid pinkish-orange bill color",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "smooth unstreaked grayish-brown back",
+        "parent": "rounded compact body shape"
+      },
+      {
+        "text": "lack of dark eye-line or mustache markings",
+        "parent": "prominent facial markings"
+      }
+    ]
+  },
+  "White throated Sparrow": {
+    "L0": [
+      "conical seed-cracking bill",
+      "compact rounded body",
+      "short neck",
+      "streaked brown and gray plumage",
+      "medium-length tail"
+    ],
+    "L1": [
+      {
+        "text": "distinctive bright white patch on the throat",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "vivid yellow spot between the eye and the bill",
+        "parent": "conical seed-cracking bill"
+      },
+      {
+        "text": "bold black and white striped pattern on the crown",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "grayish breast lacking heavy central dark spots",
+        "parent": "streaked brown and gray plumage"
+      },
+      {
+        "text": "dark eye line bordered by white supercilium",
+        "parent": "short neck"
+      }
+    ]
+  },
+  "Cape Glossy Starling": {
+    "L0": [
+      "compact sturdy body",
+      "short square-ended tail",
+      "conical pointed bill",
+      "strong dark legs",
+      "iridescent plumage"
+    ],
+    "L1": [
+      {
+        "text": "intense metallic blue-green sheen over entire body",
+        "parent": "iridescent plumage"
+      },
+      {
+        "text": "striking pale yellow eye contrasting with dark face",
+        "parent": "compact sturdy body"
+      },
+      {
+        "text": "deep violet-blue belly patch",
+        "parent": "iridescent plumage"
+      },
+      {
+        "text": "slightly elongated tail feathers",
+        "parent": "short square-ended tail"
+      },
+      {
+        "text": "stout black bill with sharp culmen",
+        "parent": "conical pointed bill"
+      }
+    ]
+  },
+  "Bank Swallow": {
+    "L0": [
+      "slender aerodynamic body",
+      "long pointed wings",
+      "short flat triangular bill",
+      "small feet",
+      "forked tail silhouette"
+    ],
+    "L1": [
+      {
+        "text": "distinct dark brown band across white chest",
+        "parent": "slender aerodynamic body"
+      },
+      {
+        "text": "uniform brown upperparts lacking iridescent sheen",
+        "parent": "slender aerodynamic body"
+      },
+      {
+        "text": "plain brown wing coverts without white or buffy edges",
+        "parent": "long pointed wings"
+      },
+      {
+        "text": "shallowly notched tail lacking long outer streamers",
+        "parent": "forked tail silhouette"
+      },
+      {
+        "text": "bright white throat contrasting with dark chest band",
+        "parent": "slender aerodynamic body"
+      }
+    ]
+  },
+  "Barn Swallow": {
+    "L0": [
+      "slender aerodynamic body",
+      "long pointed wings",
+      "short flat triangular bill",
+      "forked tail silhouette"
+    ],
+    "L1": [
+      {
+        "text": "deeply forked tail with elongated outer streamers",
+        "parent": "forked tail silhouette"
+      },
+      {
+        "text": "iridescent dark blue upperparts",
+        "parent": "slender aerodynamic body"
+      },
+      {
+        "text": "rusty-red throat and forehead patches",
+        "parent": "slender aerodynamic body"
+      },
+      {
+        "text": "narrow dark breast band separating throat from pale underparts",
+        "parent": "slender aerodynamic body"
+      },
+      {
+        "text": "pointed wing tips extending beyond tail base",
+        "parent": "long pointed wings"
+      }
+    ]
+  },
+  "Cliff Swallow": {
+    "L0": [
+      "sleek aerodynamic body",
+      "long pointed wings",
+      "short flat triangular bill",
+      "small delicate feet",
+      "forked or notched tail"
+    ],
+    "L1": [
+      {
+        "text": "prominent creamy white forehead patch",
+        "parent": "sleek aerodynamic body"
+      },
+      {
+        "text": "distinctive chestnut-colored rump patch",
+        "parent": "sleek aerodynamic body"
+      },
+      {
+        "text": "square-shaped tail silhouette",
+        "parent": "forked or notched tail"
+      },
+      {
+        "text": "dark throat patch contrasting with pale underparts",
+        "parent": "sleek aerodynamic body"
+      },
+      {
+        "text": "iridescent dark blue back and crown",
+        "parent": "long pointed wings"
+      }
+    ]
+  },
+  "Tree Swallow": {
+    "L0": [
+      "sleek aerodynamic silhouette",
+      "long pointed wings",
+      "short flat triangular bill",
+      "forked or notched tail",
+      "small delicate feet"
+    ],
+    "L1": [
+      {
+        "text": "iridescent blue-green upperparts",
+        "parent": "sleek aerodynamic silhouette"
+      },
+      {
+        "text": "solid white underparts extending to the face",
+        "parent": "sleek aerodynamic silhouette"
+      },
+      {
+        "text": "lack of dark throat patch or breast band",
+        "parent": "short flat triangular bill"
+      },
+      {
+        "text": "moderately notched tail lacking long outer streamers",
+        "parent": "forked or notched tail"
+      },
+      {
+        "text": "uniform dark wing coloration without pale edges",
+        "parent": "long pointed wings"
+      }
+    ]
+  },
+  "Scarlet Tanager": {
+    "L0": [
+      "stout conical bill",
+      "compact rounded body",
+      "short neck",
+      "medium length tail"
+    ],
+    "L1": [
+      {
+        "text": "intense fire-red plumage contrasting with jet black wings",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "solid black wing feathers",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "solid black tail feathers",
+        "parent": "medium length tail"
+      },
+      {
+        "text": "pale horn-colored bill lacking heavy pigmentation",
+        "parent": "stout conical bill"
+      }
+    ]
+  },
+  "Summer Tanager": {
+    "L0": [
+      "stout conical bill",
+      "compact rounded body",
+      "medium-length tail",
+      "solid-colored plumage"
+    ],
+    "L1": [
+      {
+        "text": "uniform rose-red coloration across entire body",
+        "parent": "solid-colored plumage"
+      },
+      {
+        "text": "lack of black wing or tail feathers",
+        "parent": "solid-colored plumage"
+      },
+      {
+        "text": "pale yellowish-horn bill color",
+        "parent": "stout conical bill"
+      },
+      {
+        "text": "absence of contrasting dark eye-mask or wing-bars",
+        "parent": "compact rounded body"
+      }
+    ]
+  },
+  "Artic Tern": {
+    "L0": [
+      "slender pointed wings",
+      "deeply forked tail",
+      "sharp narrow bill",
+      "sleek aerodynamic silhouette",
+      "contrasting head plumage"
+    ],
+    "L1": [
+      {
+        "text": "translucent gray primary feathers with minimal dark trailing edge",
+        "parent": "slender pointed wings"
+      },
+      {
+        "text": "extremely long tail streamers extending well beyond wingtips",
+        "parent": "deeply forked tail"
+      },
+      {
+        "text": "solid blood-red bill lacking a dark terminal tip",
+        "parent": "sharp narrow bill"
+      },
+      {
+        "text": "very short legs giving a low-profile stance",
+        "parent": "sleek aerodynamic silhouette"
+      },
+      {
+        "text": "uniform dark black cap extending from forehead to nape",
+        "parent": "contrasting head plumage"
+      }
+    ]
+  },
+  "Black Tern": {
+    "L0": [
+      "slender pointed wings",
+      "forked tail silhouette",
+      "sharp narrow bill",
+      "lightweight aerodynamic frame"
+    ],
+    "L1": [
+      {
+        "text": "deep charcoal gray plumage covering head and underparts",
+        "parent": "lightweight aerodynamic frame"
+      },
+      {
+        "text": "short dark bill lacking bright orange or red coloration",
+        "parent": "sharp narrow bill"
+      },
+      {
+        "text": "dark slate gray wing coverts with lighter gray flight feathers",
+        "parent": "slender pointed wings"
+      },
+      {
+        "text": "shallowly notched tail lacking elongated outer streamers",
+        "parent": "forked tail silhouette"
+      }
+    ]
+  },
+  "Caspian Tern": {
+    "L0": [
+      "slender aerodynamic silhouette",
+      "long pointed angular wings",
+      "forked tail structure",
+      "pointed bill shape",
+      "white underparts"
+    ],
+    "L1": [
+      {
+        "text": "exceptionally thick and heavy bill",
+        "parent": "pointed bill shape"
+      },
+      {
+        "text": "vibrant deep red bill coloration",
+        "parent": "pointed bill shape"
+      },
+      {
+        "text": "large robust body size compared to smaller counterparts",
+        "parent": "slender aerodynamic silhouette"
+      },
+      {
+        "text": "broad wing surface area with dark gray primary undersides",
+        "parent": "long pointed angular wings"
+      },
+      {
+        "text": "relatively short and shallowly notched tail",
+        "parent": "forked tail structure"
+      }
+    ]
+  },
+  "Common Tern": {
+    "L0": [
+      "slender pointed wings",
+      "deeply forked tail",
+      "sharp narrow bill",
+      "sleek aerodynamic silhouette"
+    ],
+    "L1": [
+      {
+        "text": "orange-red bill with a distinct black tip",
+        "parent": "sharp narrow bill"
+      },
+      {
+        "text": "medium-length legs showing bright orange-red coloration",
+        "parent": "sleek aerodynamic silhouette"
+      },
+      {
+        "text": "outer tail feathers extending well beyond wingtips at rest",
+        "parent": "deeply forked tail"
+      },
+      {
+        "text": "dark gray primary feathers contrasting with lighter gray wing coverts",
+        "parent": "slender pointed wings"
+      },
+      {
+        "text": "solid black cap extending from forehead to nape",
+        "parent": "sleek aerodynamic silhouette"
+      }
+    ]
+  },
+  "Elegant Tern": {
+    "L0": [
+      "slender aerodynamic silhouette",
+      "deeply forked tail",
+      "pointed narrow wings",
+      "elongated sharp bill",
+      "black crown plumage"
+    ],
+    "L1": [
+      {
+        "text": "long drooping orange-yellow bill with slight downward curve",
+        "parent": "elongated sharp bill"
+      },
+      {
+        "text": "shaggy black crest extending to the nape",
+        "parent": "black crown plumage"
+      },
+      {
+        "text": "pale gray mantle and upperwings",
+        "parent": "slender aerodynamic silhouette"
+      },
+      {
+        "text": "long wings extending well beyond the tail tip at rest",
+        "parent": "pointed narrow wings"
+      },
+      {
+        "text": "deeply notched tail with long outer feathers",
+        "parent": "deeply forked tail"
+      }
+    ]
+  },
+  "Forsters Tern": {
+    "L0": [
+      "slender aerodynamic silhouette",
+      "deeply forked tail",
+      "long pointed wings",
+      "sharp slender bill",
+      "contrasting dark crown"
+    ],
+    "L1": [
+      {
+        "text": "orange-based bill with distinct black tip",
+        "parent": "sharp slender bill"
+      },
+      {
+        "text": "pale gray flight feathers lacking dark trailing edge",
+        "parent": "long pointed wings"
+      },
+      {
+        "text": "elongated outer tail feathers with white outer edges",
+        "parent": "deeply forked tail"
+      },
+      {
+        "text": "white rump contrasting with light gray back",
+        "parent": "slender aerodynamic silhouette"
+      },
+      {
+        "text": "black eye patch fading during non-breeding phase",
+        "parent": "contrasting dark crown"
+      }
+    ]
+  },
+  "Least Tern": {
+    "L0": [
+      "slender aerodynamic silhouette",
+      "deeply forked tail",
+      "long pointed wings",
+      "sharp pointed bill",
+      "white underparts"
+    ],
+    "L1": [
+      {
+        "text": "distinctive white forehead patch contrasting with black crown",
+        "parent": "slender aerodynamic silhouette"
+      },
+      {
+        "text": "very small overall body size compared to other members",
+        "parent": "slender aerodynamic silhouette"
+      },
+      {
+        "text": "bright yellow bill with black tip",
+        "parent": "sharp pointed bill"
+      },
+      {
+        "text": "short tail with shallow fork",
+        "parent": "deeply forked tail"
+      },
+      {
+        "text": "pale gray upperwings with dark outer primary feathers",
+        "parent": "long pointed wings"
+      },
+      {
+        "text": "bright yellow legs and feet",
+        "parent": "white underparts"
+      }
+    ]
+  },
+  "Green tailed Towhee": {
+    "L0": [
+      "stout conical seed-cracking bill",
+      "rounded wing shape",
+      "long tail with rounded tip",
+      "prominent ground-dwelling posture"
+    ],
+    "L1": [
+      {
+        "text": "vibrant olive-green edges on wing feathers",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "distinctive bright rufous crown patch",
+        "parent": "stout conical seed-cracking bill"
+      },
+      {
+        "text": "uniform gray throat and breast lacking dark spotting",
+        "parent": "prominent ground-dwelling posture"
+      },
+      {
+        "text": "white chin patch bordered by dark malar stripes",
+        "parent": "stout conical seed-cracking bill"
+      },
+      {
+        "text": "plain olive-gray tail lacking white outer corners",
+        "parent": "long tail with rounded tip"
+      }
+    ]
+  },
+  "Brown Thrasher": {
+    "L0": [
+      "long slender downward-curved bill",
+      "elongated tail",
+      "streaked underparts",
+      "sturdy legs for ground movement"
+    ],
+    "L1": [
+      {
+        "text": "rich rufous-brown upperparts",
+        "parent": "elongated tail"
+      },
+      {
+        "text": "prominent white wing bars with black borders",
+        "parent": "elongated tail"
+      },
+      {
+        "text": "bold dark brown streaks on cream-colored chest",
+        "parent": "streaked underparts"
+      },
+      {
+        "text": "bright yellow iris contrasting with dark facial features",
+        "parent": "long slender downward-curved bill"
+      },
+      {
+        "text": "noticeably longer bill length relative to head size",
+        "parent": "long slender downward-curved bill"
+      }
+    ]
+  },
+  "Sage Thrasher": {
+    "L0": [
+      "slender body silhouette",
+      "long graduated tail",
+      "downward curved bill",
+      "streaked underparts",
+      "prominent eye"
+    ],
+    "L1": [
+      {
+        "text": "relatively short and stubby bill compared to others",
+        "parent": "downward curved bill"
+      },
+      {
+        "text": "dense dark brown spotting on chest and flanks",
+        "parent": "streaked underparts"
+      },
+      {
+        "text": "two distinct thin white wing bars",
+        "parent": "slender body silhouette"
+      },
+      {
+        "text": "yellow iris contrasting with dark facial markings",
+        "parent": "prominent eye"
+      },
+      {
+        "text": "shorter tail length relative to total body size",
+        "parent": "long graduated tail"
+      }
+    ]
+  },
+  "Black capped Vireo": {
+    "L0": [
+      "stout hooked bill",
+      "compact rounded body",
+      "short rounded wings",
+      "prominent facial markings",
+      "solid-colored upperparts"
+    ],
+    "L1": [
+      {
+        "text": "bold white spectacles contrasting with dark crown",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "solid black cap extending to the eye",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "vibrant olive-green back and wings",
+        "parent": "solid-colored upperparts"
+      },
+      {
+        "text": "bright white underparts with yellow-washed flanks",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "thick gray bill with slight terminal hook",
+        "parent": "stout hooked bill"
+      }
+    ]
+  },
+  "Blue headed Vireo": {
+    "L0": [
+      "stout hooked bill",
+      "compact rounded body",
+      "short rounded wings",
+      "plain unstreaked plumage",
+      "prominent facial markings"
+    ],
+    "L1": [
+      {
+        "text": "slate-gray head contrasting with olive-green back",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "bold white spectacles surrounding the eye",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "distinct white wing bars on dark flight feathers",
+        "parent": "short rounded wings"
+      },
+      {
+        "text": "clean white throat and underparts",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "thick bill with pale lower mandible",
+        "parent": "stout hooked bill"
+      }
+    ]
+  },
+  "Philadelphia Vireo": {
+    "L0": [
+      "stout hooked bill",
+      "compact rounded body",
+      "solid colored upperparts",
+      "distinctive facial markings",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "bicolored bill with dark upper mandible and pale lower mandible",
+        "parent": "stout hooked bill"
+      },
+      {
+        "text": "yellowish wash concentrated on the throat and breast",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "olive-gray back lacking bold wing bars",
+        "parent": "solid colored upperparts"
+      },
+      {
+        "text": "dark eye-line contrasting with a pale supercilium",
+        "parent": "distinctive facial markings"
+      },
+      {
+        "text": "absence of white or yellow spectacles around the eye",
+        "parent": "distinctive facial markings"
+      }
+    ]
+  },
+  "Red eyed Vireo": {
+    "L0": [
+      "stout hooked bill",
+      "compact rounded body",
+      "prominent facial markings",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "distinctive dark red iris visible at close range",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "bold black-bordered white eyebrow stripe",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "olive-green back contrasting with clean white underparts",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "lack of wing bars or shoulder patches",
+        "parent": "short rounded wings"
+      },
+      {
+        "text": "slender gray crown with dark lateral stripes",
+        "parent": "compact rounded body"
+      }
+    ]
+  },
+  "Warbling Vireo": {
+    "L0": [
+      "stout hooked bill",
+      "compact rounded body",
+      "short rounded wings",
+      "plain plumage texture",
+      "prominent facial markings"
+    ],
+    "L1": [
+      {
+        "text": "lack of bold eye rings or distinct spectacles",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "faint white supercilium extending above the eye",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "dull olive-gray upperparts without wing bars",
+        "parent": "plain plumage texture"
+      },
+      {
+        "text": "pale yellow-washed flanks contrasting with white belly",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "uniform grayish-brown bill color",
+        "parent": "stout hooked bill"
+      }
+    ]
+  },
+  "White eyed Vireo": {
+    "L0": [
+      "stout hooked bill",
+      "compact rounded body",
+      "short tail",
+      "prominent facial markings"
+    ],
+    "L1": [
+      {
+        "text": "vivid white iris contrasting with dark pupil",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "bright yellow spectacles surrounding the eye",
+        "parent": "prominent facial markings"
+      },
+      {
+        "text": "distinctive yellow wash on the flanks",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "two bold white wing bars on dark wings",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "thick bill with pale base",
+        "parent": "stout hooked bill"
+      }
+    ]
+  },
+  "Yellow throated Vireo": {
+    "L0": [
+      "stout hooked bill",
+      "compact rounded body",
+      "short tail",
+      "prominent eye ring or spectacles"
+    ],
+    "L1": [
+      {
+        "text": "vibrant lemon-yellow throat and upper breast",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "bold yellow spectacles encircling the eye",
+        "parent": "prominent eye ring or spectacles"
+      },
+      {
+        "text": "two distinct white wing bars on dark wings",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "thick gray-blue bill base",
+        "parent": "stout hooked bill"
+      },
+      {
+        "text": "bright olive-green back and crown",
+        "parent": "compact rounded body"
+      }
+    ]
+  },
+  "Bay breasted Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed insectivorous bill",
+      "slender legs",
+      "rounded wing shape",
+      "short tail"
+    ],
+    "L1": [
+      {
+        "text": "rich chestnut-brown patches on throat, breast, and flanks",
+        "parent": "small compact body"
+      },
+      {
+        "text": "prominent creamy-buff patch on the side of the neck",
+        "parent": "small compact body"
+      },
+      {
+        "text": "bold white wing bars on dark gray wings",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "dark mask extending from the bill across the eye",
+        "parent": "thin pointed insectivorous bill"
+      },
+      {
+        "text": "distinctive black forehead contrasting with chestnut crown",
+        "parent": "small compact body"
+      }
+    ]
+  },
+  "Black and white Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wing shape",
+      "short tail",
+      "distinctive facial markings"
+    ],
+    "L1": [
+      {
+        "text": "bold longitudinal black and white body streaking",
+        "parent": "small compact body"
+      },
+      {
+        "text": "fine needle-like bill lacking bright yellow or blue tones",
+        "parent": "thin pointed bill"
+      },
+      {
+        "text": "black wings featuring two prominent white wing bars",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "white outer tail feathers with black centers",
+        "parent": "short tail"
+      },
+      {
+        "text": "striking black and white striped crown and cheek pattern",
+        "parent": "distinctive facial markings"
+      }
+    ]
+  },
+  "Black throated Blue Warbler": {
+    "L0": [
+      "small compact body",
+      "thin needle-like bill",
+      "rounded wing shape",
+      "short tail",
+      "bright plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "deep indigo blue upperparts",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "solid black throat and side patches",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "distinctive white wing patch on folded wing",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "clean white underbelly contrasting with dark sides",
+        "parent": "small compact body"
+      },
+      {
+        "text": "black facial mask extending from bill to ear coverts",
+        "parent": "thin needle-like bill"
+      }
+    ]
+  },
+  "Blue winged Warbler": {
+    "L0": [
+      "small compact body",
+      "thin needle-like bill",
+      "rounded wing shape",
+      "short tail",
+      "bright plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "vibrant yellow underparts and crown",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "bold black eye line extending from bill",
+        "parent": "small compact body"
+      },
+      {
+        "text": "distinctive blue-gray wing bars on dark wings",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "sharp pointed bill lacking heavy curvature",
+        "parent": "thin needle-like bill"
+      },
+      {
+        "text": "white outer tail feather patches",
+        "parent": "short tail"
+      }
+    ]
+  },
+  "Canada Warbler": {
+    "L0": [
+      "small compact body",
+      "thin needle-like bill",
+      "rounded wing shape",
+      "bright plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "bold black necklace of streaks across yellow chest",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "prominent white eye-ring connected to yellow lores",
+        "parent": "small compact body"
+      },
+      {
+        "text": "uniform slate-gray upperparts without wing bars",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "sharp pointed bill lacking base coloration",
+        "parent": "thin needle-like bill"
+      },
+      {
+        "text": "solid yellow underparts extending from throat to vent",
+        "parent": "bright plumage patterns"
+      }
+    ]
+  },
+  "Cape May Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wing shape",
+      "short tail",
+      "distinctive facial patterns"
+    ],
+    "L1": [
+      {
+        "text": "bright yellow rump patch",
+        "parent": "small compact body"
+      },
+      {
+        "text": "prominent chestnut-colored ear patch",
+        "parent": "distinctive facial patterns"
+      },
+      {
+        "text": "bold white wing bars",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "heavy black streaking on yellow underparts",
+        "parent": "small compact body"
+      },
+      {
+        "text": "slightly decurved thin bill",
+        "parent": "thin pointed bill"
+      },
+      {
+        "text": "yellowish collar on the nape",
+        "parent": "distinctive facial patterns"
+      }
+    ]
+  },
+  "Cerulean Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wings",
+      "short tail",
+      "distinctive facial markings"
+    ],
+    "L1": [
+      {
+        "text": "vibrant sky-blue upperparts",
+        "parent": "small compact body"
+      },
+      {
+        "text": "narrow dark blue band across white chest",
+        "parent": "small compact body"
+      },
+      {
+        "text": "two bold white wing bars on blue background",
+        "parent": "rounded wings"
+      },
+      {
+        "text": "fine dark streaks along white flanks",
+        "parent": "small compact body"
+      },
+      {
+        "text": "delicate needle-like black bill",
+        "parent": "thin pointed bill"
+      }
+    ]
+  },
+  "Chestnut sided Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed insectivorous bill",
+      "rounded wing shape",
+      "short to medium length tail",
+      "distinctive facial and body patterning"
+    ],
+    "L1": [
+      {
+        "text": "bold chestnut-colored streaks along the white flanks",
+        "parent": "distinctive facial and body patterning"
+      },
+      {
+        "text": "bright yellow crown patch",
+        "parent": "distinctive facial and body patterning"
+      },
+      {
+        "text": "black malar stripe bordering a white cheek",
+        "parent": "distinctive facial and body patterning"
+      },
+      {
+        "text": "white eye ring contrasting with dark facial mask",
+        "parent": "small compact body"
+      },
+      {
+        "text": "yellow-green back with black streaking",
+        "parent": "rounded wing shape"
+      }
+    ]
+  },
+  "Golden winged Warbler": {
+    "L0": [
+      "small compact body",
+      "thin needle-like bill",
+      "rounded wing shape",
+      "short tail with distinct corners",
+      "bright plumage patches"
+    ],
+    "L1": [
+      {
+        "text": "vivid yellow wing-coverts forming a bold patch",
+        "parent": "bright plumage patches"
+      },
+      {
+        "text": "sharp black throat patch contrasting with white cheeks",
+        "parent": "small compact body"
+      },
+      {
+        "text": "bold black eye-stripe extending through the face",
+        "parent": "small compact body"
+      },
+      {
+        "text": "grayish-blue upperparts with dark wing feathers",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "fine pointed bill optimized for gleaning",
+        "parent": "thin needle-like bill"
+      }
+    ]
+  },
+  "Hooded Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wing shape",
+      "short tail",
+      "bright plumage coloration"
+    ],
+    "L1": [
+      {
+        "text": "bold black hood encircling a bright yellow face",
+        "parent": "bright plumage coloration"
+      },
+      {
+        "text": "large dark eyes set within the yellow facial patch",
+        "parent": "small compact body"
+      },
+      {
+        "text": "olive-green upperparts contrasting with vivid yellow underparts",
+        "parent": "bright plumage coloration"
+      },
+      {
+        "text": "white outer tail feathers visible during flight",
+        "parent": "short tail"
+      },
+      {
+        "text": "delicate needle-like bill structure",
+        "parent": "thin pointed bill"
+      }
+    ]
+  },
+  "Kentucky Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wing shape",
+      "bright plumage patches"
+    ],
+    "L1": [
+      {
+        "text": "bold black facial mask extending from bill to ear coverts",
+        "parent": "small compact body"
+      },
+      {
+        "text": "distinctive yellow spectacles encircling the eye",
+        "parent": "small compact body"
+      },
+      {
+        "text": "uniform olive-green back without wing bars or streaks",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "solid yellow underparts lacking chest spots or streaks",
+        "parent": "bright plumage patches"
+      },
+      {
+        "text": "delicate needle-like bill adapted for gleaning",
+        "parent": "thin pointed bill"
+      }
+    ]
+  },
+  "Magnolia Warbler": {
+    "L0": [
+      "small compact body",
+      "thin needle-like bill",
+      "rounded wing shape",
+      "distinctive facial and body markings"
+    ],
+    "L1": [
+      {
+        "text": "broad white wing bars forming a large patch",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "bold black mask extending from the eye",
+        "parent": "distinctive facial and body markings"
+      },
+      {
+        "text": "bright yellow underparts with heavy black streaks on sides",
+        "parent": "distinctive facial and body markings"
+      },
+      {
+        "text": "white tail band visible across the middle of the dark tail feathers",
+        "parent": "small compact body"
+      },
+      {
+        "text": "prominent white eyebrow stripe contrasting with dark crown",
+        "parent": "distinctive facial and body markings"
+      },
+      {
+        "text": "fine pointed bill suited for gleaning",
+        "parent": "thin needle-like bill"
+      }
+    ]
+  },
+  "Mourning Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wing shape",
+      "short tail",
+      "bright plumage patches"
+    ],
+    "L1": [
+      {
+        "text": "dense black patch covering the upper chest",
+        "parent": "bright plumage patches"
+      },
+      {
+        "text": "slate-gray hood extending from crown to throat",
+        "parent": "small compact body"
+      },
+      {
+        "text": "lack of white or yellow eye-ring markings",
+        "parent": "small compact body"
+      },
+      {
+        "text": "uniform olive-green back without wing bars",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "delicate needle-like bill structure",
+        "parent": "thin pointed bill"
+      }
+    ]
+  },
+  "Myrtle Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wing shape",
+      "short tail",
+      "distinctive facial patterns"
+    ],
+    "L1": [
+      {
+        "text": "bright yellow rump patch visible on lower back",
+        "parent": "small compact body"
+      },
+      {
+        "text": "yellow patches on the flanks",
+        "parent": "small compact body"
+      },
+      {
+        "text": "white throat contrasting with dark cheek mask",
+        "parent": "distinctive facial patterns"
+      },
+      {
+        "text": "two distinct white wing bars",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "dark gray upperparts with black streaking",
+        "parent": "small compact body"
+      }
+    ]
+  },
+  "Nashville Warbler": {
+    "L0": [
+      "small slender body",
+      "thin pointed bill",
+      "rounded wing shape",
+      "bright plumage patches",
+      "distinctive facial patterns"
+    ],
+    "L1": [
+      {
+        "text": "prominent white eye ring",
+        "parent": "distinctive facial patterns"
+      },
+      {
+        "text": "solid gray head contrasting with olive back",
+        "parent": "distinctive facial patterns"
+      },
+      {
+        "text": "bright yellow throat and underparts",
+        "parent": "bright plumage patches"
+      },
+      {
+        "text": "lack of wing bars or tail spots",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "delicate needle-like beak for gleaning",
+        "parent": "thin pointed bill"
+      }
+    ]
+  },
+  "Orange crowned Warbler": {
+    "L0": [
+      "small compact body",
+      "thin needle-like bill",
+      "rounded wing shape",
+      "short tail",
+      "uniform plumage tone"
+    ],
+    "L1": [
+      {
+        "text": "olive-green overall coloration lacking bold wing bars",
+        "parent": "uniform plumage tone"
+      },
+      {
+        "text": "faint dark streaking on underparts",
+        "parent": "small compact body"
+      },
+      {
+        "text": "broken eye ring with diffuse yellow face",
+        "parent": "small compact body"
+      },
+      {
+        "text": "dull orange patch on crown often concealed",
+        "parent": "small compact body"
+      },
+      {
+        "text": "plain olive wings without white patches or bars",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "slender pointed bill lacking distinct color contrast",
+        "parent": "thin needle-like bill"
+      }
+    ]
+  },
+  "Palm Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed insectivorous bill",
+      "rounded wing shape",
+      "short tail feathers",
+      "distinctive eye ring or stripe"
+    ],
+    "L1": [
+      {
+        "text": "rufous-colored crown patch",
+        "parent": "small compact body"
+      },
+      {
+        "text": "yellowish-olive underparts with heavy brown streaking",
+        "parent": "small compact body"
+      },
+      {
+        "text": "yellow undertail coverts contrasting with duller belly",
+        "parent": "short tail feathers"
+      },
+      {
+        "text": "faint pale supercilium above the eye",
+        "parent": "distinctive eye ring or stripe"
+      },
+      {
+        "text": "dark brown wings with two indistinct wing bars",
+        "parent": "rounded wing shape"
+      }
+    ]
+  },
+  "Pine Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wings",
+      "short tail",
+      "distinctive facial markings"
+    ],
+    "L1": [
+      {
+        "text": "uniform olive-yellow upperparts",
+        "parent": "small compact body"
+      },
+      {
+        "text": "two prominent white wing bars",
+        "parent": "rounded wings"
+      },
+      {
+        "text": "faint dark streaking on the yellow breast",
+        "parent": "small compact body"
+      },
+      {
+        "text": "broken white eye ring",
+        "parent": "distinctive facial markings"
+      },
+      {
+        "text": "white patches on the outer tail feathers",
+        "parent": "short tail"
+      },
+      {
+        "text": "dull yellow throat blending into a paler belly",
+        "parent": "thin pointed bill"
+      }
+    ]
+  },
+  "Prairie Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed insectivorous bill",
+      "rounded wing shape",
+      "bright plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "vibrant yellow underparts with distinct black streaks on flanks",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "prominent black facial markings including a crescent under the eye",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "olive-green back featuring bold chestnut-colored patch",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "short tail with noticeable white outer tail feathers",
+        "parent": "small compact body"
+      },
+      {
+        "text": "delicate needle-like bill structure",
+        "parent": "thin pointed insectivorous bill"
+      }
+    ]
+  },
+  "Prothonotary Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wing shape",
+      "short tail",
+      "bright plumage patches"
+    ],
+    "L1": [
+      {
+        "text": "intense golden-orange head and breast",
+        "parent": "bright plumage patches"
+      },
+      {
+        "text": "contrasting slate-blue wings lacking wing bars",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "prominent white patches on outer tail feathers",
+        "parent": "short tail"
+      },
+      {
+        "text": "dark black eye surrounded by a large yellow face patch",
+        "parent": "small compact body"
+      },
+      {
+        "text": "stout dark bill suited for probing",
+        "parent": "thin pointed bill"
+      }
+    ]
+  },
+  "Swainson Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wing shape",
+      "short tail",
+      "distinctive facial patterns"
+    ],
+    "L1": [
+      {
+        "text": "plain olive-brown upperparts lacking wing bars or streaks",
+        "parent": "small compact body"
+      },
+      {
+        "text": "long heavy-based bill compared to typical thin-billed counterparts",
+        "parent": "thin pointed bill"
+      },
+      {
+        "text": "broad dark eye-stripe contrasting with a wide pale eyebrow",
+        "parent": "distinctive facial patterns"
+      },
+      {
+        "text": "uniform brownish-gray crown without dark caps or markings",
+        "parent": "distinctive facial patterns"
+      },
+      {
+        "text": "pale yellowish-white underparts without breast spots or flank streaks",
+        "parent": "small compact body"
+      }
+    ]
+  },
+  "Tennessee Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed insectivorous bill",
+      "rounded wing shape",
+      "short tail",
+      "bright plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "plain olive-green back lacking wing bars or streaks",
+        "parent": "small compact body"
+      },
+      {
+        "text": "sharp needle-like bill lacking base bristles",
+        "parent": "thin pointed insectivorous bill"
+      },
+      {
+        "text": "distinctive white eyebrow stripe above a dark eye line",
+        "parent": "small compact body"
+      },
+      {
+        "text": "unmarked pale gray underparts transitioning to white",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "plain gray crown contrasting with olive mantle",
+        "parent": "bright plumage patterns"
+      }
+    ]
+  },
+  "Wilson Warbler": {
+    "L0": [
+      "small compact body",
+      "thin needle-like bill",
+      "rounded wing shape",
+      "bright plumage patterns",
+      "short thin legs"
+    ],
+    "L1": [
+      {
+        "text": "prominent glossy black crown patch",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "vibrant yellow forehead and eyebrow area",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "uniform olive-green back and wings",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "lack of wing bars or tail spots",
+        "parent": "small compact body"
+      },
+      {
+        "text": "delicate pointed bill suited for gleaning",
+        "parent": "thin needle-like bill"
+      }
+    ]
+  },
+  "Worm eating Warbler": {
+    "L0": [
+      "small compact body",
+      "thin pointed bill",
+      "rounded wing shape",
+      "short tail",
+      "bright plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "prominent black stripes on a buff-colored crown",
+        "parent": "bright plumage patterns"
+      },
+      {
+        "text": "black eye-line extending from the bill to the nape",
+        "parent": "small compact body"
+      },
+      {
+        "text": "plain olive-brown wings lacking wing bars",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "unmarked buffy underparts",
+        "parent": "small compact body"
+      },
+      {
+        "text": "sharp needle-like bill without facial mask",
+        "parent": "thin pointed bill"
+      }
+    ]
+  },
+  "Yellow Warbler": {
+    "L0": [
+      "small compact body",
+      "thin needle-like bill",
+      "rounded wing shape",
+      "short tail",
+      "bright plumage patches"
+    ],
+    "L1": [
+      {
+        "text": "uniform golden-yellow overall body coloration",
+        "parent": "bright plumage patches"
+      },
+      {
+        "text": "fine reddish-brown vertical streaks on breast and flanks",
+        "parent": "small compact body"
+      },
+      {
+        "text": "yellowish-green edges on dark flight feathers",
+        "parent": "rounded wing shape"
+      },
+      {
+        "text": "yellow patches on inner tail feathers",
+        "parent": "short tail"
+      },
+      {
+        "text": "plain face lacking bold eye-lines or facial masks",
+        "parent": "thin needle-like bill"
+      }
+    ]
+  },
+  "Northern Waterthrush": {
+    "L0": [
+      "slender pointed bill",
+      "dark brown upperparts",
+      "prominent pale eyebrow stripe",
+      "heavily streaked underparts",
+      "frequent tail-bobbing silhouette"
+    ],
+    "L1": [
+      {
+        "text": "yellowish or buff-toned eyebrow stripe",
+        "parent": "prominent pale eyebrow stripe"
+      },
+      {
+        "text": "dense dark brown streaking across the throat",
+        "parent": "heavily streaked underparts"
+      },
+      {
+        "text": "uniform dark brown coloration on the flanks",
+        "parent": "dark brown upperparts"
+      },
+      {
+        "text": "shorter and more slender bill structure",
+        "parent": "slender pointed bill"
+      },
+      {
+        "text": "compact posture with consistent tail-bobbing stance",
+        "parent": "frequent tail-bobbing silhouette"
+      }
+    ]
+  },
+  "Louisiana Waterthrush": {
+    "L0": [
+      "compact rounded body",
+      "stout pointed bill",
+      "prominent facial stripe",
+      "streaked underparts",
+      "short tail with frequent upward motion"
+    ],
+    "L1": [
+      {
+        "text": "bright white supercilium extending behind the eye",
+        "parent": "prominent facial stripe"
+      },
+      {
+        "text": "unstreaked clean white throat",
+        "parent": "streaked underparts"
+      },
+      {
+        "text": "sparse dark brown flank streaking",
+        "parent": "streaked underparts"
+      },
+      {
+        "text": "pale pinkish-buff wash on the rear flanks",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "large heavy bill with pale base",
+        "parent": "stout pointed bill"
+      }
+    ]
+  },
+  "Bohemian Waxwing": {
+    "L0": [
+      "crested head silhouette",
+      "black eye mask",
+      "short stout bill",
+      "smooth silky plumage texture",
+      "square-tipped tail"
+    ],
+    "L1": [
+      {
+        "text": "prominent white and yellow wing markings",
+        "parent": "smooth silky plumage texture"
+      },
+      {
+        "text": "cinnamon-toned undertail coverts",
+        "parent": "smooth silky plumage texture"
+      },
+      {
+        "text": "grayish-brown body coloration",
+        "parent": "smooth silky plumage texture"
+      },
+      {
+        "text": "bright yellow terminal tail band",
+        "parent": "square-tipped tail"
+      },
+      {
+        "text": "darker throat patch extending to the upper chest",
+        "parent": "black eye mask"
+      }
+    ]
+  },
+  "Cedar Waxwing": {
+    "L0": [
+      "sleek crested head silhouette",
+      "black facial mask",
+      "smooth silky plumage texture",
+      "yellow terminal tail band",
+      "short stout bill"
+    ],
+    "L1": [
+      {
+        "text": "pale yellow belly fading into brownish breast",
+        "parent": "smooth silky plumage texture"
+      },
+      {
+        "text": "absence of white or yellow wing patches",
+        "parent": "smooth silky plumage texture"
+      },
+      {
+        "text": "soft tan coloration on head and upper chest",
+        "parent": "sleek crested head silhouette"
+      },
+      {
+        "text": "narrow black mask bordered by thin white line",
+        "parent": "black facial mask"
+      },
+      {
+        "text": "under-tail coverts appearing white",
+        "parent": "yellow terminal tail band"
+      }
+    ]
+  },
+  "American Three toed Woodpecker": {
+    "L0": [
+      "stiff pointed tail feathers",
+      "chisel-shaped sturdy bill",
+      "upright vertical posture",
+      "contrasting plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "horizontal white and black barring on flanks",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "solid black back with central white ladder-like striping",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "small yellow crown patch in males",
+        "parent": "upright vertical posture"
+      },
+      {
+        "text": "absence of red or white facial stripes",
+        "parent": "upright vertical posture"
+      },
+      {
+        "text": "proportionately short and narrow bill",
+        "parent": "chisel-shaped sturdy bill"
+      }
+    ]
+  },
+  "Pileated Woodpecker": {
+    "L0": [
+      "stiff pointed tail feathers",
+      "chisel-shaped sturdy bill",
+      "clinging zygodactyl feet",
+      "upright vertical posture",
+      "contrasting plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "prominent triangular red crest on crown",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "large crow-sized body silhouette",
+        "parent": "upright vertical posture"
+      },
+      {
+        "text": "bold white facial stripes against black head",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "solid black back and wings lacking white barring",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "exceptionally long and heavy dark bill",
+        "parent": "chisel-shaped sturdy bill"
+      }
+    ]
+  },
+  "Red bellied Woodpecker": {
+    "L0": [
+      "stiff pointed tail feathers",
+      "chisel-shaped sturdy bill",
+      "climbing-adapted zygodactyl feet",
+      "upright vertical posture",
+      "contrasting plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "fine black and white horizontal barring across back and wings",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "red nape extending from crown to base of neck",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "faint reddish wash on the central underbelly",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "medium-sized frame significantly smaller than large crested varieties",
+        "parent": "upright vertical posture"
+      },
+      {
+        "text": "straight dark bill lacking heavy ivory or white coloration",
+        "parent": "chisel-shaped sturdy bill"
+      }
+    ]
+  },
+  "Red cockaded Woodpecker": {
+    "L0": [
+      "stiff pointed tail feathers",
+      "chisel-shaped sturdy bill",
+      "climbing-adapted zygodactyl feet",
+      "contrasting plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "large white cheek patch bordered by black",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "horizontal black and white barred back",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "small inconspicuous red streak behind the eye",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "short straight bill lacking heavy curvature",
+        "parent": "chisel-shaped sturdy bill"
+      },
+      {
+        "text": "solid black cap extending to the nape",
+        "parent": "contrasting plumage patterns"
+      }
+    ]
+  },
+  "Red headed Woodpecker": {
+    "L0": [
+      "stiff pointed tail feathers",
+      "chisel-shaped sturdy bill",
+      "upright clinging posture",
+      "contrasting plumage patterns"
+    ],
+    "L1": [
+      {
+        "text": "solid crimson head and neck covering entire crown and throat",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "large stark white wing patches visible in flight",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "solid black back and tail contrasting with white underparts",
+        "parent": "contrasting plumage patterns"
+      },
+      {
+        "text": "medium-length bill lacking complex facial stripes or crests",
+        "parent": "chisel-shaped sturdy bill"
+      },
+      {
+        "text": "absence of barred or spotted patterns on wings and flanks",
+        "parent": "contrasting plumage patterns"
+      }
+    ]
+  },
+  "Downy Woodpecker": {
+    "L0": [
+      "stiff pointed tail feathers",
+      "chisel-shaped bill",
+      "upright clinging posture",
+      "distinctive facial pattern markings",
+      "strong zygodactyl feet"
+    ],
+    "L1": [
+      {
+        "text": "exceptionally short and stubby bill length",
+        "parent": "chisel-shaped bill"
+      },
+      {
+        "text": "broad white stripe down the center of the back",
+        "parent": "distinctive facial pattern markings"
+      },
+      {
+        "text": "small overall body size relative to other species",
+        "parent": "upright clinging posture"
+      },
+      {
+        "text": "black spots on outer white tail feathers",
+        "parent": "stiff pointed tail feathers"
+      },
+      {
+        "text": "lack of bold red or yellow patches on the head or belly",
+        "parent": "distinctive facial pattern markings"
+      }
+    ]
+  },
+  "Bewick Wren": {
+    "L0": [
+      "upright cocked tail posture",
+      "short rounded wings",
+      "slender slightly decurved bill",
+      "brownish plumage with barring",
+      "prominent eye stripe"
+    ],
+    "L1": [
+      {
+        "text": "long tail with white outer tail feather tips",
+        "parent": "upright cocked tail posture"
+      },
+      {
+        "text": "clean white eyebrow stripe contrasting with dark crown",
+        "parent": "prominent eye stripe"
+      },
+      {
+        "text": "plain grayish-brown back lacking heavy streaking or spotting",
+        "parent": "brownish plumage with barring"
+      },
+      {
+        "text": "unmarked white underparts transitioning to light gray flanks",
+        "parent": "brownish plumage with barring"
+      },
+      {
+        "text": "fine dark horizontal bars visible on the tail feathers",
+        "parent": "upright cocked tail posture"
+      }
+    ]
+  },
+  "Cactus Wren": {
+    "L0": [
+      "small compact body",
+      "slightly decurved slender bill",
+      "short rounded wings",
+      "upward-cocked tail",
+      "brownish plumage with mottled patterns"
+    ],
+    "L1": [
+      {
+        "text": "prominent white stripe extending above the eye",
+        "parent": "small compact body"
+      },
+      {
+        "text": "heavily spotted and streaked breast and belly",
+        "parent": "brownish plumage with mottled patterns"
+      },
+      {
+        "text": "larger overall size compared to other small songbirds",
+        "parent": "small compact body"
+      },
+      {
+        "text": "distinctly barred black and white outer tail feathers",
+        "parent": "upward-cocked tail"
+      },
+      {
+        "text": "longer and more robust bill structure",
+        "parent": "slightly decurved slender bill"
+      }
+    ]
+  },
+  "Carolina Wren": {
+    "L0": [
+      "upward-cocked short tail",
+      "slender slightly decurved bill",
+      "compact rounded body",
+      "prominent barred wing and tail patterns",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "bold white eyebrow stripe extending behind the eye",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "rich reddish-brown upperparts",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "warm buff-orange wash on the underparts",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "long thin bill with slight downward curve",
+        "parent": "slender slightly decurved bill"
+      },
+      {
+        "text": "finely barred dark brown tail feathers",
+        "parent": "upward-cocked short tail"
+      }
+    ]
+  },
+  "House Wren": {
+    "L0": [
+      "compact rounded body",
+      "upward-cocked tail",
+      "thin slightly decurved bill",
+      "brownish plumage with dark barring",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "plain brown back lacking bold white streaks",
+        "parent": "brownish plumage with dark barring"
+      },
+      {
+        "text": "faint and indistinct pale eyebrow stripe",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "uniform grayish-brown underparts without heavy spotting",
+        "parent": "brownish plumage with dark barring"
+      },
+      {
+        "text": "relatively short tail compared to body length",
+        "parent": "upward-cocked tail"
+      },
+      {
+        "text": "fine dark barring on wings and tail",
+        "parent": "short rounded wings"
+      }
+    ]
+  },
+  "Marsh Wren": {
+    "L0": [
+      "upward-cocked tail silhouette",
+      "slender slightly downcurved bill",
+      "brownish mottled plumage",
+      "prominent eye stripe",
+      "short rounded wings"
+    ],
+    "L1": [
+      {
+        "text": "bold white supercilium contrasting with dark crown",
+        "parent": "prominent eye stripe"
+      },
+      {
+        "text": "distinctive white triangular patch on the back",
+        "parent": "brownish mottled plumage"
+      },
+      {
+        "text": "heavily barred tail feathers",
+        "parent": "upward-cocked tail silhouette"
+      },
+      {
+        "text": "dark brown crown with central pale streaks",
+        "parent": "brownish mottled plumage"
+      },
+      {
+        "text": "fine dark barring on the flanks and belly",
+        "parent": "brownish mottled plumage"
+      }
+    ]
+  },
+  "Rock Wren": {
+    "L0": [
+      "small compact body",
+      "slender slightly decurved bill",
+      "short rounded wings",
+      "upward-cocked tail",
+      "brownish mottled plumage"
+    ],
+    "L1": [
+      {
+        "text": "pale gray-brown base color with dense fine dark spotting",
+        "parent": "brownish mottled plumage"
+      },
+      {
+        "text": "prominent white-tipped tail feathers visible from below",
+        "parent": "upward-cocked tail"
+      },
+      {
+        "text": "distinctive pale supercilium extending behind the eye",
+        "parent": "small compact body"
+      },
+      {
+        "text": "long thin bill lacking heavy base or bold facial stripes",
+        "parent": "slender slightly decurved bill"
+      },
+      {
+        "text": "uniform grayish-brown wing coverts without distinct bars",
+        "parent": "short rounded wings"
+      }
+    ]
+  },
+  "Winter Wren": {
+    "L0": [
+      "compact rounded body",
+      "short upright tail",
+      "thin slightly decurved bill",
+      "brownish mottled plumage",
+      "prominent legs"
+    ],
+    "L1": [
+      {
+        "text": "extremely short tail length relative to body size",
+        "parent": "short upright tail"
+      },
+      {
+        "text": "dark reddish-brown overall coloration",
+        "parent": "brownish mottled plumage"
+      },
+      {
+        "text": "dense dark barring on flanks and belly",
+        "parent": "brownish mottled plumage"
+      },
+      {
+        "text": "very small body size with rounded silhouette",
+        "parent": "compact rounded body"
+      },
+      {
+        "text": "faint pale eyebrow stripe above the eye",
+        "parent": "brownish mottled plumage"
+      }
+    ]
+  },
+  "Common Yellowthroat": {
+    "L0": [
+      "small rounded body",
+      "thin pointed bill",
+      "rounded tail",
+      "bright yellow throat and chest",
+      "olive-toned upperparts"
+    ],
+    "L1": [
+      {
+        "text": "prominent black facial mask extending from bill to ear coverts",
+        "parent": "small rounded body"
+      },
+      {
+        "text": "white border line above the black mask",
+        "parent": "small rounded body"
+      },
+      {
+        "text": "delicate dark needle-like beak",
+        "parent": "thin pointed bill"
+      },
+      {
+        "text": "plain olive-brown tail lacking white outer feathers",
+        "parent": "rounded tail"
+      },
+      {
+        "text": "vivid yellow breast transitioning to pale buff flanks",
+        "parent": "bright yellow throat and chest"
+      }
+    ]
+  }
+}

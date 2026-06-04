@@ -1,287 +1,300 @@
-bipedal bird stance
-nocturnal behavior
-has a beak
-aquatic bird habitat
-has a beak
-aquatic bird lifestyle
-has a beak
-aquatic bird lifestyle
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-aquatic bird habitat
-has feathers
-has feathers
-bipedal bird stance
-bipedal bird stance
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has a beak
-has feathers
-has feathers
-has feathers
-has aquatic waterfowl body shape
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-aquatic bird habitat
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has a beak
-has feathers
-has feathers
-has feathers
-has a beak
-has a beak
-has feathers
-has feathers
-has feathers
-has feathers
-aquatic bird habitat
-has feathers
-bipedal bird stance
-has feathers
-has feathers
-has a beak
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has a beak
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has a beak
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has a beak
-has feathers
-has feathers
-aquatic bird habitat
-has feathers
-bipedal bird stance
-has feathers
-has feathers
-has feathers
-has feathers
-aquatic bird habitat
-aquatic bird habitat
-aquatic bird habitat
-aquatic bird habitat
-has a beak
-has a beak
-has feathers
-has feathers
-has feathers
-has feathers
-aquatic bird habitat
-has feathers
-has feathers
-has a beak
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-aquatic bird habitat
-perches on trees
-aquatic body structure
-bipedal bird stance
-has a broad bill
-bipedal bird stance
-bipedal bird stance
-bipedal bird stance
-has feathers
-has feathers
-has feathers
-bipedal bird stance
-humming flight capability
-has a beak
-has a beak
-has a beak
-has a beak
-has a beak
-has a beak
-has feathers
-has feathers
-has feathers
-nocturnal behavior
-has feathers
-has feathers
-has feathers
-has feathers
-aquatic bird habitat
-has feathers
-has a streamlined body
-has feathers
-has feathers
-bipedal bird stance
-has a beak
-aquatic bird habitat
-aquatic bird habitat
-aquatic bird habitat
-aquatic bird habitat
-aquatic bird habitat
-aquatic bird habitat
-aquatic bird habitat
-aquatic bird habitat
-aquatic bird habitat
-has feathers
-aquatic bird habitat
-aquatic bird habitat
-has long legs
-has a streamlined body
-aquatic bird habitat
-has a beak
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-bipedal bird stance
-has feathered plumage
-has a beak
-bipedal bird stance
-has feathers
-aquatic hunting behavior
-bipedal bird stance
-bipedal bird stance
-bipedal bird stance
-bipedal bird stance
-bipedal stance
-bipedal bird stance
-has a beak
-has feathers
-has a beak
-has feathers
-has a beak
-aquatic bird habitat
-has feathers
-has feathers
-aquatic bird habitat
-has a beak
-aquatic bird habitat
-bipedal bird stance
-aquatic bird habitat
-has feathers
-has feathers
-has feathers
-has feathers
-bipedal bird stance
-bipedal bird stance
-has a beak
-has a beak
-has feathers
-has a beak
-has a beak
-has a beak
-aquatic bird habitat
-aquatic bird habitat
-has a beak
-has a beak
-has a beak
-has a beak
-has a beak
-has a beak
-has a beak
-has a beak
-has feathers
-has feathers
-has a beak
-has a beak
-has feathers
-has feathers
-has a beak
-has feathers
-has feathers
-aquatic bird habitat
-bipedal bird stance
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-bipedal bird stance
-bipedal bird stance
-bipedal bird stance
-bipedal bird stance
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has a beak
-bipedal bird stance
-aquatic bird habitat
-aquatic bird habitat
-has a beak
-has a beak
-has a beak
-has a beak
-has a beak
-has a beak
-has webbed feet
-has feathers
-has feathers
-has feathers
-has a beak
-has feathers
-aquatic bird habitat
-has a beak
-climbing ability
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-has feathers
-bipedal bird stance
-has feathers
-has feathers
-has feathers
-has webbed feet
-has feathers
-aquatic bird habitat
-has feathers
-has feathers
-has a beak
-has feathers
-bipedal bird stance
+compact passerine silhouette
+bicolored plumage pattern
+smooth silky plumage texture
+broad flattened bill
+bicolored plumage pattern
+prominent head crest
+medium length tail
+short notched tail
+medium length tail
+sturdy medium-length legs
+bicolored plumage pattern
+bicolored plumage pattern
+small compact body
+distinctive facial and body markings
+prominent facial markings
+rounded wing shape
+rounded wing shape
+compact rounded body
+webbed pedal structure
+vibrant ventral coloration
+compact rounded body
+upright posture
+short stubby bill
+upright posture
+compact body with short tail
+broad flattened bill
+sharp pointed bill
+distinctive facial and body patterning
+white underparts
+long graduated tail
+small compact body
+square-tipped tail
+bright plumage patches
+compact body silhouette
+long rounded wings
+small compact body
+bicolored plumage pattern
+compact rounded body silhouette
+bicolored plumage pattern
+smooth silky plumage texture
+compact rounded body
+compact rounded body
+bicolored plumage pattern
+bicolored plumage pattern
+short slender legs
+elongated neck
+long legs for ground movement
+solid gray mantle and upperwings
+large webbed feet
+prominent eye ring
+compact body with large head
+brownish mottled plumage
+streamlined seabird body
+medium length tail
+long thick bill with hooked tip
+iridescent plumage
+medium length tail
+bicolored plumage pattern
+compact body with short tail
+bicolored plumage pattern
+bicolored plumage pattern
+pointed wing shape
+iridescent plumage
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+brownish mottled plumage
+prominent yellow underparts
+compact rounded body
+bicolored plumage pattern
+sleek aerodynamic body
+compact rounded body
+bicolored plumage pattern
+bicolored plumage pattern
+upright posture
+sturdy medium-sized body
+compact rounded body
+broad flattened bill base
+bicolored plumage pattern
+broad flattened bill base
+compact body with large head
+massive expandable throat pouch
+compact rounded body
+compact rounded body
+bicolored plumage pattern
+slender pointed bill
+prominent head crest
+prominent head crest
+stout conical bill
+bicolored plumage pattern
+pointed bill shape
+compact body with large head
+compact rounded body
+small compact body
+bicolored plumage pattern
+distinctive eye ring or stripe
+iridescent throat patch
+bicolored plumage pattern
+small compact body
+thin needle-like bill
+thin needle-like bill
+upward-cocked short tail
+small slender songbird silhouette
+compact rounded body
+compact rounded body
+smooth silky plumage texture
+stout broad-based bill
+upward-cocked tail silhouette
+compact body silhouette
+compact rounded body
+contrasting plumage patterns
+bicolored plumage pattern
+bright plumage patches
+upright perching posture
+bicolored plumage pattern
+slender aerodynamic body
+bicolored plumage pattern
+solid-colored plumage
+prominent dark eye
+short flat triangular bill
+bicolored plumage pattern
+rounded wing shape
+extremely wide flattened bill
+streamlined seabird body
+bicolored plumage pattern
+stout pointed bill
+distinctive head plumage
+strong muscular legs
+slender serrated bill
+bicolored plumage pattern
+bicolored plumage pattern
+stout conical bill
+prominent wing bars
+small compact body
+bicolored plumage pattern
+rounded wing shape
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+solid colored upperparts
+bicolored plumage pattern
+uniform plumage tone
+bicolored plumage pattern
+slender aerodynamic silhouette
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+small rounded head
+stout conical bill
+bicolored plumage pattern
+streaked or patterned plumage
+bicolored plumage pattern
+compact rounded body
+thick neck and robust chest
+rounded wing shape
+distinctive facial patterns
+sleek aerodynamic body
+streaked or patterned plumage
+small rounded head
+bicolored plumage pattern
+bicolored plumage pattern
+compact rounded body
+large heavy head
+upright perching posture
+heavy curved bill with thick base
+contrasting plumage patterns
+smooth silky plumage texture
+short neck with distinct head shape
+broad wings
+uniform plumage tone
+bicolored plumage pattern
+bicolored plumage pattern
+rounded head profile
+compact rounded body
+bicolored plumage pattern
+bicolored plumage pattern
+streamlined aquatic silhouette
+bicolored plumage pattern
+streamlined seabird body
+compact body with large head
+short neck with distinct head shape
+slender aerodynamic body
+black crown plumage
+prominent crest on crown
+heavy hooked bill
+stout body silhouette
+bicolored plumage pattern
+short pointed tail
+broad flat bill
+slender serrated bill
+stout conical bill
+deeply forked tail
+pointed needle-like bill
+bicolored plumage pattern
+broad rounded wingtips
+slender pointed bill
+stout conical bill
+heavy conical bill
+compact body with large head
+bicolored plumage pattern
+stout heavy bill
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+compact songbird silhouette
+stout hooked bill
+prominent facial markings
+contrasting plumage patterns
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+compact rounded body
+compact rounded body
+bicolored plumage pattern
+bicolored plumage pattern
+compact stocky body
+streaked underparts
+bicolored plumage pattern
+bicolored plumage pattern
+conical pointed bill
+bicolored plumage pattern
+bicolored plumage pattern
+needle-like slender bill
+bicolored plumage pattern
+sharp pointed bill
+elongated slender body silhouette
+slender pointed bill
+patterned plumage texture
+bicolored plumage pattern
+stout hooked bill
+stout hooked bill
+stout hooked bill
+bicolored plumage pattern
+broad-winged silhouette
+sturdy legs
+prominent wing bars
+bicolored plumage pattern
+yellow terminal tail band
+dense plumage texture
+compact passerine silhouette
+stout hooked bill
+rounded wing shape
+small compact body
+upright perching posture
+compact stocky body
+large robust body
+small compact body
+streaked brownish plumage
+streaked underparts
+compact rounded body
+bicolored plumage pattern
+short thick bill
+thick heavy bill
+bicolored plumage pattern
+pointed bill shape
+iridescent plumage
+upright perching posture
+sturdy medium-sized body
+bicolored plumage pattern
+large heavy dagger-shaped bill
+small compact body
+bicolored plumage pattern
+bicolored plumage pattern
+compact rounded body
+streaked brownish plumage
+compact rounded body
+bicolored plumage pattern
+compact rounded body
+distinctive contrasting plumage patches
+small rounded body
+large heavy head
+compact rounded body
+bicolored plumage pattern
+bicolored plumage pattern
+short wedge-shaped tail
+compact body with large head
+contrasting wing bars
+bicolored plumage pattern
+bicolored plumage pattern
+bicolored plumage pattern
+long graduated tail
+streaked brownish plumage
+bicolored plumage pattern
+small compact body
+prominent eye ring or facial markings
+rounded wing shape
+distinctive facial patterns
+bicolored plumage pattern
+prominent pale eyebrow stripe

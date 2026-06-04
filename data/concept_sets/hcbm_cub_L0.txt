@@ -1,26 +1,283 @@
-aquatic bird habitat
-aquatic bird lifestyle
-aquatic body structure
-aquatic hunting behavior
-aquatic lifestyle
-bipedal bird stance
-bipedal stance
-can fly long distances
-capable of hovering
-climbing ability
-has a beak
-has a broad bill
-has a streamlined body
-has aquatic waterfowl body shape
-has feathered plumage
-has feathers
-has long legs
-has long wings
-has two legs
-has webbed feet
-humming flight capability
-is a ground-dwelling bird
-is a seabird
-is aquatic
-nocturnal behavior
-perches on trees
+bicolored plumage pattern
+black crown plumage
+black eye mask
+black facial mask
+bright plumage patches
+bright yellow throat and chest
+broad expansive wingspan
+broad flat bill
+broad flattened bill
+broad flattened bill base
+broad rounded wingtips
+broad wings
+broad-winged silhouette
+brown and buff earth-toned coloration
+brownish dorsal coloration
+brownish mottled plumage
+brownish upperparts and white underparts
+bulky body silhouette
+chisel-shaped bill
+climbing-adapted zygodactyl feet
+clinging zygodactyl feet
+compact body shape
+compact body silhouette
+compact body with large head
+compact body with short tail
+compact passerine silhouette
+compact rotund body
+compact rounded body
+compact rounded body silhouette
+compact songbird silhouette
+compact stocky body
+compact sturdy body
+compact upright posture
+conical pointed bill
+conical sharp-tipped bill
+contrasting black wing markings
+contrasting dark crown
+contrasting facial mask
+contrasting head plumage
+contrasting plumage patterns
+contrasting wing bars
+contrasting wing patches
+crested head silhouette
+dagger-like pointed bill
+dark eyes with prominent orbital ring
+dark plumage base
+dark upperparts
+dark upperwing patches
+dark wing patches
+deeply arched bill
+deeply forked tail
+deeply forked tail silhouette
+dense plumage texture
+dense water-resistant plumage
+distinctive contrasting plumage patches
+distinctive eye ring or facial pattern
+distinctive eye ring or stripe
+distinctive facial and body markings
+distinctive facial and body patterning
+distinctive facial mask pattern
+distinctive facial patterns
+distinctive head plumage
+distinctive wing patches
+downcurved pointed bill
+downward curved bill
+downward-curved slender bill
+dull grayish-brown plumage
+dull plumage coloration
+elongated neck
+elongated neck silhouette
+elongated sharp bill
+elongated slender body silhouette
+elongated tail feathers
+elongated tail structure
+extremely long narrow wingspan
+extremely wide flattened bill
+eyes positioned high on head
+forked tail structure
+frequent tail-bobbing silhouette
+heavy conical bill
+heavy curved bill with thick base
+heavy hooked bill
+hooked tip on bill
+hooked tip on long bill
+hooked tip on stout bill
+iridescent plumage
+iridescent throat patch
+large colorful laterally compressed bill
+large dark eyes
+large heavy dagger-shaped bill
+large heavy head
+large heavy-based bill
+large heavy-set body
+large robust body
+large robust dark-plumaged body
+large throat pouch structure
+large webbed feet
+lightweight aerodynamic frame
+lobate feet positioned far back
+lobed feet
+lobed feet positioned far back on body
+long dagger-like bill
+long graduated tail
+long graduated tail feathers
+long graduated tail with white spots
+long legs for ground movement
+long rounded wings
+long slender hooked bill
+long slender neck
+long stiff wings with rounded tips
+long tail relative to body
+long tail with rounded edges
+long tail with rounded tip
+long thick bill with hooked tip
+long thin pointed bill
+long wings with pointed tips
+low-profile neck carriage
+massive expandable throat pouch
+medium length tail
+medium-length straight bill
+needle-like slender bill
+notched tail feathers
+olive-toned upperparts
+pale underbody
+patterned plumage texture
+patterned plumage with spots and bars
+plain plumage texture
+plain unstreaked plumage
+plain unstreaked plumage patches
+pointed bill
+pointed bill shape
+pointed central tail feathers
+pointed narrow wings
+pointed needle-like bill
+pointed wing shape
+pointed wing silhouette
+prominent auricular patch
+prominent barred wing and tail patterns
+prominent crest on crown
+prominent dark eye
+prominent dark facial mask
+prominent erectile head crest
+prominent eye
+prominent eye ring
+prominent eye ring or facial markings
+prominent eye ring or spectacles
+prominent eye stripe
+prominent facial markings
+prominent facial stripe
+prominent ground-dwelling posture
+prominent head crest
+prominent legs
+prominent pale eye
+prominent pale eyebrow stripe
+prominent rounded crest
+prominent rounded crestless head
+prominent wing bars
+prominent yellow underparts
+proportionally large head
+rapidly beating narrow wings
+rapidly tapering wing shape
+relatively long hind claw
+robust body silhouette
+robust gull silhouette
+robust legs and feet
+rounded head profile
+rounded head silhouette
+rounded tail
+rounded wing shape
+set-back leg placement
+sharp narrow bill
+sharp pointed bill
+sharp slender bill
+short conical bill
+short conical seed-cracking bill
+short dark bill
+short flat triangular bill
+short inconspicuous legs
+short legs positioned mid-body
+short neck and compact body
+short neck profile
+short neck with distinct head shape
+short notched tail
+short pointed tail
+short slender legs
+short stiff tail
+short stiff wings
+short stout bill
+short stubby bill
+short stubby tail
+short tail feathers
+short tail with distinct corners
+short tail with frequent upward motion
+short tail with squared tip
+short tail with white outer feathers
+short thick bill
+short thick neck
+short wedge-shaped tail
+short wings
+sleek aerodynamic body
+sleek crested head silhouette
+slender aerodynamic body
+slender aerodynamic silhouette
+slender body profile
+slender body with long tail
+slender ground-dwelling silhouette
+slender pointed bill
+slender serrated bill
+slender slightly decurved bill
+slightly downcurved bill
+small compact body
+small feet
+small rounded body
+small rounded head
+small size
+small slender body
+small slender songbird silhouette
+smooth silky plumage texture
+solid black plumage
+solid colored upperparts
+solid gray mantle and upperwings
+solid-colored plumage
+square-tipped tail
+stiff pointed tail feathers
+stout bill with slight gonydeal angle
+stout body silhouette
+stout body with short tail
+stout broad-based bill
+stout chisel-shaped bill
+stout compact body
+stout conical bill
+stout dark bill
+stout heavy bill
+stout heavy-duty bill
+stout hooked bill
+stout legs
+stout legs positioned far back
+stout multi-colored bill
+stout pointed bill
+stout slightly decurved bill
+stout tubular nostrils on top of bill
+streaked brown and black upperparts
+streaked brownish plumage
+streaked or patterned plumage
+streaked underparts
+streamlined aquatic body
+streamlined aquatic silhouette
+streamlined seabird body
+striking wing pattern
+strong dark legs
+strong muscular legs
+strong thick-based bill
+strong zygodactyl feet
+sturdy legs
+sturdy legs for ground movement
+sturdy medium-length legs
+sturdy medium-sized body
+subtle plumage coloration
+tapered aerodynamic silhouette
+thick heavy bill
+thick neck and robust chest
+thin needle-like bill
+thin pointed insectivorous bill
+thin slightly decurved bill
+tiny bill with wide gape
+torpedo-shaped body silhouette
+uniform plumage tone
+upright clinging posture
+upright cocked tail posture
+upright perching posture
+upright posture
+upward-cocked short tail
+upward-cocked tail
+upward-cocked tail silhouette
+very short and weak legs
+very short legs
+very wide flat bill with bristles
+vibrant ventral coloration
+vibrant yellow or orange plumage
+webbed pedal structure
+white tail with shallow notch
+white underparts
+yellow terminal tail band
